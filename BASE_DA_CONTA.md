@@ -80,7 +80,7 @@ Ordem das estrelas: amarela → rosa → vermelha → Diamante (estrela com asas
 - **Ganho por dia:** 3 tarefas de 20 folhas (60 folhas) + cupons (3 do login e 2 das missões) × 60 folhas. Com check-in ≈ 360/dia, sem check-in ≈ 180/dia. **[você + eu]**
 - **Check-in:** 14/14, pode renovar ou não. **[você]**
 - **Loja:** Flame Spirit (cópia da Kotori) 1500 folhas, 50% off, limite 21; Boneca 6★ 2000 (limite 10); Divine Crystal 3000 (limite 5); Primal Amber 3000 (limite 3). Pacotes de diamante (4000 e 4800) ruins. **[print]**
-- **Projeção (corrigida):** minha conta anterior (2 cópias = 3000 folhas) estava **errada**. Segundo o GUIA_DRAGON_TRAVELER.md, os 2 slots do Diamante pedem cada um uma carta de **6★ amarelas**, que equivale a 2 cartas básicas de 5★. Logo, o Diamante da Kotori custa ~4 cartas da loja = **6000 folhas**, mais 6 bonecas. Com 178 + 14×360 ≈ 5200 (otimista) ou ≈ 2700 (pessimista), as folhas grátis não fecham sozinhas. Consistente com "Star Level Mismatch" e com os guias externos (18 cartas básicas por Diamante). **[GUIA + eu; confirmar abrindo o seletor 0/2]**
+- **Projeção (correção da correção):** o Diamante equivale a 4 cartas básicas (2 unidades de 6★ amarelas, como diz o GUIA_DRAGON_TRAVELER.md), mas **só 2 precisam ser Kotori**: cada unidade de 6★ amarelas = 1 Kotori 5★ + 1 slime dourado (5★). Então vale minha conta original: **2 cópias da Kotori = 3000 folhas** (ou 1 cópia + 1 slime Otherworldly), mais **2 slimes dourados** e 6 bonecas. A "correção" para 6000 folhas estava errada. **[você]**
 
 ## 6b. Otherworldly Slime (anúncio global oficial de 02/12/2026)
 
@@ -88,7 +88,7 @@ Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[font
 - Novo estágio de **Heart Trial: Otherworldly Slime**. Desbloqueia ao obter Kurumi, Tohka **ou** Kotori (você já tem Kurumi e Kotori).
 - Cada vitória dá **Otherworldly Slime Shards**. **60 fragmentos = 1 slime de 5★**. **2 slimes de 5★ = 1 slime de 6★** (na mochila).
 - O slime **pode substituir uma cópia de um luminar crossover** ao subir de estrela. Crossovers (Kurumi, Tohka, Kotori) **não** têm cópias em Heart Trials, Daily Specials etc.
-- Efeito para a Kotori: o Diamante pede ~4 cartas básicas (= 2 slimes de 6★ = 4 slimes de 5★ = **240 fragmentos**), em vez de 6000 folhas. As folhas do Hot Spring e os slimes se somam.
+- Efeito para a Kotori: o slime Otherworldly (60 fragmentos) vale uma cópia da Kotori, então pode substituir uma das 2 cópias exigidas (1500 folhas). As folhas do Hot Spring e os slimes se somam.
 - Falta saber: fragmentos por vitória, tentativas por dia, se você já tem o estágio liberado. **[?]**
 
 ## 6c. Slimes: seus prints (pastas heart trial ows e ss)
@@ -104,9 +104,14 @@ Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[font
 - Recompensas dão **"5-Star Slime Shards"** (item diferente: 60 = 1 slime SSR de 5★ **comum**, tem 0 agora). Prováveis substitutos de cópia SSR não-crossover (Fenrir, Siegfried, Melina) **[?]**.
 - Metas de progresso: 25.000 abates (você: 23.936, faltam 1.064) = 100 diamantes + 60 fragmentos; 30.000 abates = 100 diamantes + 60 fragmentos; 800 abates numa luta (melhor: 612) = 200 diamantes + 60 fragmentos + 180 bonecas; 200 e 300 abates numa luta já resgatados.
 
-**Conta atualizada da Kotori (4 cartas = 4 slimes de 5★ Otherworldly = 240 fragmentos, cada carta da loja = 1500 folhas):**
-- Cenário otimista: 3 cartas pelas folhas (4500) + 1 slime (faltam 23 fragmentos) = fechado até 02/01.
-- Cenário pessimista: 1 carta pelas folhas + 3 slimes (faltam ~143 fragmentos): depende do rendimento por dia, ainda desconhecido.
+**Atualização do usuário:** os slimes **dourados** (5-Star Slime Shards, do Slime Showdown) servem como a segunda carta: com uma Kotori 5★ + um slime dourado se forma a unidade de 6★. Por isso o Diamante precisa de **só 2 cópias da Kotori**. **[você]**
+**OWS (Otherworldly):** o Heart Trial tem 3 fases e a varredura é 1x por dia, então ganho **3 fragmentos por dia**. **[você]**
+
+**Conta final da Kotori (até 02/01):**
+- 2 cópias da Kotori: pelas folhas (1500 cada), ou 1 carta pelas folhas + 1 slime Otherworldly (37 fragmentos agora + 3/dia = 60 por volta do dia 8; sobram ~19 fragmentos no fim).
+- 2 slimes dourados = 120 fragmentos dourados: os marcos do Showdown (25.000 abates, 30.000 abates, 800 numa luta) dão 60 cada.
+- 6 bonecas de classe (você disse ter).
+- Cenário pessimista das folhas (~2700): 1 carta + 1 slime Otherworldly = 2 cópias. Cenário otimista: 3 cartas pelas folhas. Fecha nos dois.
 
 ## 7. Calendário (global oficial; o CN/TW tem 1 dia de diferença)
 
@@ -118,7 +123,7 @@ Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[font
 
 ## 8. Plano atual (provisório)
 
-1. **Hot Spring:** pegar tudo todo dia. Gastar folhas só na cópia da Kotori (1500 cada). O Diamante pede ~4 cartas (6000 folhas), então decidir na véspera se vale completar com pacotes, ver GUIA_DRAGON_TRAVELER.md.
+1. **Hot Spring:** pegar tudo todo dia. Gastar folhas só na cópia da Kotori (1500 cada). Kotori Diamante = 2 cópias (folhas ou slime Otherworldly) + 2 slimes dourados do Showdown. Não precisa de pacotes de diamante.
 2. **Tohka:** puxar com os tickets primeiro (não expiram), decidir depois se gasta diamantes.
 3. **Despertar Divino (1/5):** Kotori leva a 2/5. Depois Fenrir (via lobo SR) e Siegfried (cópias), pelo Shared Origin.
 4. Não fazer reset de estrela (500 diamantes). Ignorar Voucher e pacotes pagos.
