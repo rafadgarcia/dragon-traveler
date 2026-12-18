@@ -82,9 +82,19 @@ Ordem das estrelas: amarela → rosa → vermelha → Diamante (estrela com asas
 - **Loja:** Flame Spirit (cópia da Kotori) 1500 folhas, 50% off, limite 21; Boneca 6★ 2000 (limite 10); Divine Crystal 3000 (limite 5); Primal Amber 3000 (limite 3). Pacotes de diamante (4000 e 4800) ruins. **[print]**
 - **Projeção (corrigida):** minha conta anterior (2 cópias = 3000 folhas) estava **errada**. Segundo o GUIA_DRAGON_TRAVELER.md, os 2 slots do Diamante pedem cada um uma carta de **6★ amarelas**, que equivale a 2 cartas básicas de 5★. Logo, o Diamante da Kotori custa ~4 cartas da loja = **6000 folhas**, mais 6 bonecas. Com 178 + 14×360 ≈ 5200 (otimista) ou ≈ 2700 (pessimista), as folhas grátis não fecham sozinhas. Consistente com "Star Level Mismatch" e com os guias externos (18 cartas básicas por Diamante). **[GUIA + eu; confirmar abrindo o seletor 0/2]**
 
-## 7. Calendário (CN/TW; o global costuma seguir com poucos dias de diferença [?])
+## 6b. Otherworldly Slime (anúncio global oficial de 02/12/2026)
 
-- Tohka: banner de 18/12 05:00 a 03/01 04:59. **[fonte: anúncio CN]**
+Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[fonte oficial, lida por mim]**
+- Novo estágio de **Heart Trial: Otherworldly Slime**. Desbloqueia ao obter Kurumi, Tohka **ou** Kotori (você já tem Kurumi e Kotori).
+- Cada vitória dá **Otherworldly Slime Shards**. **60 fragmentos = 1 slime de 5★**. **2 slimes de 5★ = 1 slime de 6★** (na mochila).
+- O slime **pode substituir uma cópia de um luminar crossover** ao subir de estrela. Crossovers (Kurumi, Tohka, Kotori) **não** têm cópias em Heart Trials, Daily Specials etc.
+- Efeito para a Kotori: o Diamante pede ~4 cartas básicas (= 2 slimes de 6★ = 4 slimes de 5★ = **240 fragmentos**), em vez de 6000 folhas. As folhas do Hot Spring e os slimes se somam.
+- Falta saber: fragmentos por vitória, tentativas por dia, se você já tem o estágio liberado. **[?]**
+
+## 7. Calendário (global oficial; o CN/TW tem 1 dia de diferença)
+
+- **Global (UTC-6, anúncio de 02/12):** Kurumi 03/12 05:00 a 17/12 04:59 (já acabou). Hot Spring (Operation Hot Springs) 03/12 a **02/01 04:59 UTC-6** (≈ 07:59 em Brasília). Server-Wide Boost até 06/01. **[fonte oficial]**
+- Tohka (CN): banner de 18/12 05:00 a 03/01 04:59. No global deve acabar ~02/01 (sua tela: 14d). **[fonte CN + tela]**
 - Kurumi: banner de retorno de 25/12 a 03/01 (só tiros e bônus de estrela). Você ouviu que "fica mais 10 dias no final"; consistente com essa data. **[fonte + você]**
 - Evento da Tohka "Hora da Refeição da Princesa" 18/12 a 01/01. Torre de Babel Arcane/Sanctum 18/12 a 01/01. **[fonte]**
 - Ciclo CN: 3 banners TW, depois 1 CN-exclusivo. **[fonte]**
