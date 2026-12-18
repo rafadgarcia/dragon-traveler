@@ -108,10 +108,11 @@ Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[font
 **OWS (Otherworldly):** o Heart Trial tem 3 fases e a varredura é 1x por dia, então ganho **3 fragmentos por dia**. **[você]**
 
 **Conta final da Kotori (até 02/01):**
-- 2 cópias da Kotori: pelas folhas (1500 cada), ou 1 carta pelas folhas + 1 slime Otherworldly (37 fragmentos agora + 3/dia = 60 por volta do dia 8; sobram ~19 fragmentos no fim).
-- 2 slimes dourados = 120 fragmentos dourados: os marcos do Showdown (25.000 abates, 30.000 abates, 800 numa luta) dão 60 cada.
-- 6 bonecas de classe (você disse ter).
-- Cenário pessimista das folhas (~2700): 1 carta + 1 slime Otherworldly = 2 cópias. Cenário otimista: 3 cartas pelas folhas. Fecha nos dois.
+- O Diamante usa **2 Kotoris 6★**. Cada Kotori 6★ = **1 cópia da Kotori + 1 slime dourado**. Total: 2 cópias + 2 slimes dourados, mais 6 bonecas. **[você]**
+- As 2 cópias vêm das folhas (1500 cada) ou, no lugar de uma, de 1 slime Otherworldly (OWS).
+- OWS: 37 fragmentos hoje + 3 por dia = 60 em **8 dias** (61, sobra 1 fragmento). 
+- 2 slimes dourados = 120 fragmentos dourados: marcos do Showdown (25.000 abates, 30.000 abates, 800 numa luta) dão 60 cada.
+- Folhas pessimistas (~2700): 1 cópia pelas folhas + 1 pelo OWS = 2 cópias. Otimistas: 2 cópias só pelas folhas, e o OWS vira reserva (Tohka). Fecha nos dois.
 
 ## 7. Calendário (global oficial; o CN/TW tem 1 dia de diferença)
 
