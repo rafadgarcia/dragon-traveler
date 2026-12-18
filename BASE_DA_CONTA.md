@@ -91,6 +91,23 @@ Fonte: https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html **[font
 - Efeito para a Kotori: o Diamante pede ~4 cartas básicas (= 2 slimes de 6★ = 4 slimes de 5★ = **240 fragmentos**), em vez de 6000 folhas. As folhas do Hot Spring e os slimes se somam.
 - Falta saber: fragmentos por vitória, tentativas por dia, se você já tem o estágio liberado. **[?]**
 
+## 6c. Slimes: seus prints (pastas heart trial ows e ss)
+
+**Heart Trial "Otherworldly Slime"** **[print]**
+- Os 3 estágios (I, II, III; níveis recomendados 70, 50, 30) já foram limpos, progresso 100%.
+- Você tem **37 fragmentos** de "5-Star Otherworldly Slime Shards" (60 = 1 slime 5★). Faltam 23 para o primeiro slime.
+- Limites: 1 tentativa de desafio por dia (hoje 0/1), até 3 varreduras por dia ("Sweep 0/3"), e 6 tentativas totais de Heart Trial (0/6). A tela diz "Sweep Available Tomorrow".
+- Quanto cada vitória rende de fragmentos: **[?]** (cada estágio mostra 2 recompensas de 1 unidade, marcadas como já recebidas).
+
+**Slime Showdown** (minijogo de 90s; abas Forest Defense, Treasure Heist, Wild Rally, Slime Showdown) **[print]**
+- Limite diário e de varredura **já atingidos hoje**. Ranking 95. Diamantes agora: 90,38K (subiu de 87,88K).
+- Recompensas dão **"5-Star Slime Shards"** (item diferente: 60 = 1 slime SSR de 5★ **comum**, tem 0 agora). Prováveis substitutos de cópia SSR não-crossover (Fenrir, Siegfried, Melina) **[?]**.
+- Metas de progresso: 25.000 abates (você: 23.936, faltam 1.064) = 100 diamantes + 60 fragmentos; 30.000 abates = 100 diamantes + 60 fragmentos; 800 abates numa luta (melhor: 612) = 200 diamantes + 60 fragmentos + 180 bonecas; 200 e 300 abates numa luta já resgatados.
+
+**Conta atualizada da Kotori (4 cartas = 4 slimes de 5★ Otherworldly = 240 fragmentos, cada carta da loja = 1500 folhas):**
+- Cenário otimista: 3 cartas pelas folhas (4500) + 1 slime (faltam 23 fragmentos) = fechado até 02/01.
+- Cenário pessimista: 1 carta pelas folhas + 3 slimes (faltam ~143 fragmentos): depende do rendimento por dia, ainda desconhecido.
+
 ## 7. Calendário (global oficial; o CN/TW tem 1 dia de diferença)
 
 - **Global (UTC-6, anúncio de 02/12):** Kurumi 03/12 05:00 a 17/12 04:59 (já acabou). Hot Spring (Operation Hot Springs) 03/12 a **02/01 04:59 UTC-6** (≈ 07:59 em Brasília). Server-Wide Boost até 06/01. **[fonte oficial]**
