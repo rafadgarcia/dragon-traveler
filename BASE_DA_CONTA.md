@@ -80,7 +80,7 @@ Ordem das estrelas: amarela → rosa → vermelha → Diamante (estrela com asas
 - **Ganho por dia:** 3 tarefas de 20 folhas (60 folhas) + cupons (3 do login e 2 das missões) × 60 folhas. Com check-in ≈ 360/dia, sem check-in ≈ 180/dia. **[você + eu]**
 - **Check-in:** 14/14, pode renovar ou não. **[você]**
 - **Loja:** Flame Spirit (cópia da Kotori) 1500 folhas, 50% off, limite 21; Boneca 6★ 2000 (limite 10); Divine Crystal 3000 (limite 5); Primal Amber 3000 (limite 3). Pacotes de diamante (4000 e 4800) ruins. **[print]**
-- **Projeção:** Kotori Diamante = 2 cópias = 3000 folhas. Otimista (check-in renova): 178 + 14×360 ≈ 5200, 3 cópias. Pessimista: ≈ 2700, 1 cópia e faltam ~300. **[eu]**
+- **Projeção (corrigida):** minha conta anterior (2 cópias = 3000 folhas) estava **errada**. Segundo o GUIA_DRAGON_TRAVELER.md, os 2 slots do Diamante pedem cada um uma carta de **6★ amarelas**, que equivale a 2 cartas básicas de 5★. Logo, o Diamante da Kotori custa ~4 cartas da loja = **6000 folhas**, mais 6 bonecas. Com 178 + 14×360 ≈ 5200 (otimista) ou ≈ 2700 (pessimista), as folhas grátis não fecham sozinhas. Consistente com "Star Level Mismatch" e com os guias externos (18 cartas básicas por Diamante). **[GUIA + eu; confirmar abrindo o seletor 0/2]**
 
 ## 7. Calendário (CN/TW; o global costuma seguir com poucos dias de diferença [?])
 
@@ -91,7 +91,7 @@ Ordem das estrelas: amarela → rosa → vermelha → Diamante (estrela com asas
 
 ## 8. Plano atual (provisório)
 
-1. **Hot Spring:** pegar tudo todo dia. Gastar folhas só na cópia da Kotori (1500 cada). Meta: 2 cópias, 3 se o check-in renovar.
+1. **Hot Spring:** pegar tudo todo dia. Gastar folhas só na cópia da Kotori (1500 cada). O Diamante pede ~4 cartas (6000 folhas), então decidir na véspera se vale completar com pacotes, ver GUIA_DRAGON_TRAVELER.md.
 2. **Tohka:** puxar com os tickets primeiro (não expiram), decidir depois se gasta diamantes.
 3. **Despertar Divino (1/5):** Kotori leva a 2/5. Depois Fenrir (via lobo SR) e Siegfried (cópias), pelo Shared Origin.
 4. Não fazer reset de estrela (500 diamantes). Ignorar Voucher e pacotes pagos.
