@@ -1,4 +1,4 @@
-# Reserva F2P para Aibell
+# Economia da conta — último saldo confirmado em 31/12/2026\n\n**Estado mais recente:** 70,06K diamantes e 73 Mythic Summoning Tickets na captura EX; antes, o jogador informou 70K diamantes e 40 tickets limitados. Os tickets são moedas separadas. Não há data global confirmada para Aibell; abril de 2027 foi apenas estimativa.
 
 **31/12/2026 — aproximadamente 70.000 diamantes e 40 tickets de banner**, informados pelo jogador; tickets interpretados como limitados pelo contexto, sem horário de medição. Variação de aproximadamente +5.860 diamantes desde 30/12. A 300 diamantes por tiro: 273 tiros inteiros disponíveis e 100 diamantes restantes. Reserva equivalente a 82.000 diamantes. Para 900 tiros (18 garantias de 50, pity zerado), faltam 188.000 diamantes mantendo esses 40 tickets. Não somar presentes novamente ao saldo informado.
 
@@ -43,3 +43,4 @@ Print do jogador: 73 Mythic Summoning Tickets, 0 invocações no ciclo atual, di
 ## Atualização posterior — fim de dezembro de 2026
 
 Saldo informado no chat: **70.000 diamantes + 40 tickets limitados** (sem hora exata). Captura do banner EX depois disso: **70,06K diamantes + 73 Mythic Summoning Tickets**, 0 summons no ciclo. Não misturar tickets limitados com os EX. Aibell segue sem data anunciada/confirmada; abril de 2027 é apenas especulação anterior. Nenhuma compra de D2 foi confirmada. O jogador estima cerca de **80 dias de OWS por personagem** para esse avanço.
+

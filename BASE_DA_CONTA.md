@@ -1,4 +1,4 @@
-# Dragon Traveler: base da conta e do jogo
+# Dragon Traveler: base da conta e do jogo\n\n> **Estado atual (31/12/2026):** veja [resumo consolidado](ESTADO_ATUAL_CONTA.md) e [economia](ECONOMIA.md). A conta chegou ao nível 83/campanha 54-3; saldos confirmados mais recentes: 70,06K diamantes, 73 tickets EX e 40 tickets limitados (os dois tipos não se somam). Divine Awakening está 4/5 Diamond próprias. Aibell segue sem data oficial.
 
 > **Novo registro: capturas com data de arquivo 29/12/2026** · [Estado atual detalhado](ESTADO_ATUAL_CONTA.md): ~59.450 diamantes, trio DAL Diamond, Wyrmbone 605, classes III/15 (Archer III/16; Assassin/Mage III/1). Kotori concluída. Os registros abaixo permanecem como histórico.
 
@@ -230,3 +230,4 @@ Totais em diamantes com Kotori e descontando tickets. Sob taxa independente de 2
 - Guia de modos de jogo: https://dragontraveler.gg/blog/tutorial/dragon-traveler-content-guide-every-game-mode-feature-explained
 - Visão geral de IA do Google sobre Shared Origin (pista, não confirmada), print do usuário.
 - Reddit está bloqueado no navegador integrado; AllClash e rankings do TapTap não são legíveis por texto.
+

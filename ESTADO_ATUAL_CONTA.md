@@ -1,16 +1,16 @@
-# Estado da conta — capturas de 29/12/2026
+# Estado atual da conta — atualizado em 31/12/2026
 
 Fonte principal: Capturas/state, imagens 219–227. Data e horários abaixo vêm da última modificação dos arquivos (09h44–09h50), não de um relógio visível no jogo. Valores abreviados com K são aproximados. Informações do chat estão separadas das leituras desta pasta.
 
-## Resumo para consulta
+## Resumo atual\n\n- Atualização posterior confirmada no chat: nível 83, campanha 54-3, 70.000 diamantes e 40 tickets limitados. Captura EX depois disso: 70,06K diamantes e 73 Mythic Summoning Tickets; são categorias distintas.\n- Divine Awakening da Kurumi pede 5 Luminaries SSR+ em estrelas máximas; contador 4/5. Kurumi, Tohka, Kotori e Fenrir contam como Diamond próprias; estrelas via ressonância não contam.\n- Kurumi D1: +5% ATK. D2: +12% ATK ou +16% Attack Speed por 8 s ao ativar Punishment. Tohka D1: +5% HP. D2: +12% ATK por 2 s ao ganhar Awakening ou +250 Break por 4 s ao receber Blessing Buff. Nenhum D2 comprado. OWS estimado pelo jogador em 80 dias por personagem.\n- Aibell não tem data global confirmada; abril de 2027 é especulação, não anúncio.\n\n## Resumo para consulta
 
 - Jogador F2P e retornante, conforme relato. Objetivo principal: progressão PvE, incluindo conteúdo de um, dois e três times.
-- Reserva visível: aproximadamente **59.450 diamantes**, um pouco acima dos 59 mil informados no chat.
+- Saldo da captura base de 29/12: ≈59.450 diamantes. Para os valores mais novos, veja **Resumo atual** acima.
 - **Kurumi, Tohka e Kotori Diamond**. Kotori concluída; o planejamento de folhas/pacotes está encerrado.
 - Wyrmbone Ruins: **Floor 605 exibido**. A imagem não comprova que o andar 605 foi concluído.
 - Slime Showdown: recorde de **805**, confirmado por captura anterior no chat.
-- Nível de conta 82, servidor Perun 4 e melhor formação de aproximadamente 4,09M: última tela de perfil enviada no chat, não presente nesta pasta.
-- A tela anterior de perfil exibia Main storyline Dungeon 53-80. O arquivo histórico cita 54-1: falta uma captura atual da campanha para resolver a diferença.
+- A captura base de perfil mostrava nível 82 e cerca de 4,09M; atualização posterior do jogador: nível 83.
+- Captura antiga de perfil: Main Story 53-80. Atualização posterior do jogador: campanha 54-3.
 - Decisão atual: **zero diamantes em refresh de Dispatch**, mantendo as recompensas gratuitas. Guardar para uma futura personagem; Aibell é de interesse, sem data confirmada.
 
 ## Recursos visíveis
@@ -142,3 +142,4 @@ Arquivos originais preservados em Capturas/state. Este registro substitui númer
 - A tela Star Upgrade da Kurumi mostra Divine Awakening bloqueado até possuir **5 Luminaries SSR ou superior em estrelas máximas**. O contador está em **4/5**. Kurumi, Tohka, Kotori e Fenrir são as quatro Diamond próprias citadas; Oberonnie e Siegfried estão Diamond por ressonância e não contam nesse contador. Falta elevar uma quinta unidade de verdade. A tela não mostra ainda as missões subsequentes nem o custo exato de D1.
 - D1 consultado em referência externa: Kurumi recebe +5% ATK; Tohka +5% HP. D2 tem escolhas: Kurumi +12% ATK ou +16% Attack Speed por 8 s ao ativar Punishment; Tohka +12% ATK por 2 s ao ganhar Awakening ou +250 Break por 4 s ao receber Blessing Buff. Planejamento discutido: OWS levaria aproximadamente 80 dias por personagem, conforme estimativa do jogador; não houve gasto confirmado em D2.
 - Aibell: data global continua **sem confirmação**. Abril de 2027 foi apenas estimativa anterior, não calendário oficial. Não calcular contagem regressiva como fato.
+

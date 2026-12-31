@@ -30,3 +30,4 @@ Repositório pessoal para acompanhar a conta, planejar recursos e consultar buil
 - [Rascunho para Reddit](REDDIT_F2P_RASCUNHO.md)
 
 Os saldos e estados mudam com o tempo. Confira a data dentro de cada registro; valores antigos permanecem como histórico e não representam necessariamente o estado atual.
+
