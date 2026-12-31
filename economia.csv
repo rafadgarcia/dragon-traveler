@@ -9,4 +9,5 @@ data,hora,diamantes,precisao,gasto_kotori,tickets_vermelhos,tickets_ex,folhas,re
 2026-12-31,,70000,70 mil informado,,40,,,saldo informado; tickets tratados como limitados pelo contexto; horario nao informado
 2026-12-31,,70060,70.06K,73,,,captura banner EX; summons ciclo 0; tickets Mythic, saldo EX separado de tickets limitados
 2026-12-31,,71920,71.92K,10,,,captura evento login; +10 tickets limitados resgatados; saldo aproximado
-2026-12-31,,71970,71.97K,,55,,0,captura home; tickets Return Summon 55; outro contador 0 nao identificado; Return e Mythic abrem em 7 dias
+2026-12-31,,71970,71.97K,,55,,0,captura home; 55 tickets azuis; modalidade nao identificada; outro contador 0 nao identificado; Return e Mythic abrem em 7 dias
+
