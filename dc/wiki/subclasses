@@ -1,0 +1,748 @@
+Skip to content
+Dragon Traveler Wiki
+Sign in
+Home
+Database
+Characters
+Characters
+Talent Trees
+Subclasses
+Noble Phantasms
+Affection
+Oaths
+Wyrms
+Gear & Items
+Game Modes
+Reference
+Collection
+Toolbox
+Tier List
+Teams
+Events
+Codes
+Subclasses
+
+Updated 4d ago
+
+Export
+Report issue
+
+Every subclass with its class and effects, and how many characters recommend each one.
+
+Subclasses
+69
+Usage
+
+69 subclasses
+
+Filters
+Icon	
+Name
+	
+Class
+	
+Tier
+	Bonuses	Effect
+
+	
+
+Royal Guard
+
+	
+Guardian
+	
+Tier 1
+	
+PDEF +6%
+MDEF +6%
+	When HP first falls below 30%, restores HP equal to 9-15% of own dual defenses per second. (This effect lasts for 8s)
+
+	
+
+Shield Guard
+
+	
+Guardian
+	
+Tier 1
+	
+HP +6%
+	In battle, increases Physical Defense and Magic Defense by 6-10%.
+
+	
+
+Centurion
+
+	
+Guardian
+	
+Tier 2
+	
+MDEF +16.5%
+	For each Buff Status on self, increases own dual defense by 6-10.5%. (Up to 24-42% dual defense increase)
+
+	
+
+Martyr
+
+	
+Guardian
+	
+Tier 2
+	
+HP +11%
+	When receiving fatal damage, reduces the Attack of all enemies by 10-19%, and applies an additional 
+Attack Stat Debuff
+ to the damage source. (The Full Attack Reduction effect lasts for 8s.)
+
+	
+
+Standard Bearer
+
+	
+Guardian
+	
+Tier 2
+	
+HP +11%
+	In battle, increases own and nearby allies' dual defenses by 6-11.4%. (This effect cannot stack if carried by multiple Luminaries)
+
+	
+
+Veteran
+
+	
+Guardian
+	
+Tier 2
+	
+PDEF +16.5%
+	When applying any control status, there is a 32-50% chance to increase own 300-480 Critical Resistance and gain 1 random 
+Defense Stat Buff
+. (The Critical Resistance increase effect lasts for 3s.)
+
+	
+
+Avenger
+
+	
+Guardian
+	
+Tier 3
+	
+ATK +8%
+HP +8%
+	When dealing Damage, additionally inflicts 
+Adaptive Damage
+ equal to 4.5-8.1% of the bearer's Max HP.
+(The bearer's Physical and Magical Defense, as well as Damage Reduction, are reduced by 10% in battle)
+(DoT damage cannot trigger this effect)
+
+	
+
+Guardian
+
+	
+Guardian
+	
+Tier 3
+	
+HP +8%
+Damage Reduction +8%
+	When the HP of an Other Luminary first falls below 20%, immediately consumes 20% of current HP to grant it a Shield equal to 28-40.6% of self's max HP for 8s. (This effect can trigger up to 3 times per battle)
+
+	
+
+Lionheart Knight
+
+	
+Guardian
+	
+Tier 3
+	
+ATK +8%
+PDEF +16%
+	When applying any control status, additionally reduces the controlled target's 21-30% Attack. (This effect lasts for 10s.)
+
+	
+
+Templar
+
+	
+Guardian
+	
+Tier 3
+	
+PDEF +16%
+MDEF +16%
+	After accumulating damage equal to 70-52% of max HP, immediately gains 2 
+Defense Stat Buff
+.
+
+	
+
+Vanguard Warrior
+
+	
+Guardian
+	
+Tier 3
+	
+HP +8%
+MDEF +16%
+	When there are no allied melee Luminaries nearby, Physical and Magic Defense increases by 20-30.8%.
+
+	
+
+Acolyte
+
+	
+Priest
+	
+Tier 1
+	
+HP +6%
+	At the start of battle, gain 1 Overdrive Point and increase Max HP by 1-2%.
+(Energy Recovery Subclass effects do not stack when carried by multiple Luminaries)
+
+	
+
+Believer
+
+	
+Priest
+	
+Tier 1
+	
+MDEF +9%
+	Reduces enemy Overdrive Point Recovery Speed by 0.08-0.12point(s)/s.
+(Energy Reduction Subclass effects do not stack if carried by multiple Luminaries)
+
+	
+
+Medic
+
+	
+Priest
+	
+Tier 1
+	
+PDEF +9%
+	Increases Healing effects by 14-20%.
+
+	
+
+Cleric
+
+	
+Priest
+	
+Tier 2
+	
+PDEF +16.5%
+	When healing a target below 50% HP, generates a shield equal to 11-20% of own Max HP for 4s.
+(Can only trigger once per target every 6s.)
+
+	
+
+Fanatic
+
+	
+Priest
+	
+Tier 2
+	
+ATK +11%
+	At the start of battle, reduces enemy Overdrive Point Recovery Speed by 0.16-0.34 point(s)/s for 10s.
+(Energy Reduction Subclass effects do not stack if possessed by multiple Luminaries.)
+
+	
+
+Friar
+
+	
+Priest
+	
+Tier 2
+	
+HP +11%
+	Increases allied Overdrive Point Recovery Speed by 0.1-0.19 point(s)/s.
+(Energy Recovery Subclass effects do not stack if carried by multiple Luminaries)
+
+	
+
+Hermit
+
+	
+Priest
+	
+Tier 2
+	
+MDEF +16.5%
+	Heals the Luminary ally with lowest HP, restoring 3-5.7% of their Max HP per second.
+(Triggers every 10s and lasts 3s.)
+
+	
+
+Preacher
+
+	
+Priest
+	
+Tier 2
+	
+HP +11%
+	When an Overdrive is unleashed, increases Critical Hit by 300-525 for all frontline Luminary allies.
+(Lasts 6s.)
+
+	
+
+Bishop
+
+	
+Priest
+	
+Tier 3
+	
+ATK +8%
+Healing +8%
+	Heals all allied Luminaries with Buffs every second, restoring 1-1.9% of their Max HP.
+For each Buff the target has, this healing is increased by 25% (up to 100%).
+
+	
+
+Divine Officer
+
+	
+Priest
+	
+Tier 3
+	
+HP +8%
+MDEF +16%
+	When healing an allied unit, randomly grants an additional 
+Stat Buff
+.
+(Can only trigger once per target every 12-7.5s.)
+
+	
+
+Executor
+
+	
+Priest
+	
+Tier 3
+	
+ATK +8%
+HP +8%
+	At the start of battle, reduces enemy Overdrive Point Recovery Speed by 0.35-0.53 point(s)/s for 8s.
+(Energy Reduction Subclass effects do not stack if possessed by multiple Luminaries.)
+
+	
+
+High Priest
+
+	
+Priest
+	
+Tier 3
+	
+HP +8%
+PDEF +16%
+	Gains 1 Overdrive Point every 9.5-6.8s.
+(At the start of battle, gains 1 Overdrive Point.)
+(Energy Recovery Subclass effects do not stack if possessed by multiple Luminaries.)
+
+	
+
+Inquisitor
+
+	
+Priest
+	
+Tier 3
+	
+ATK +8%
+HP +8%
+	Inflicts random 
+Stat Debuff
+ with each instance of damage dealt to enemy units. (Can only trigger once per target every 12-7.5s.)
+
+	
+
+Rogue
+
+	
+Assassin
+	
+Tier 1
+	
+HP +6%
+	After every 7 basic attacks or skills used, the next attack deals additional damage equal to 100-148% of own Attack.
+
+	
+
+Thief
+
+	
+Assassin
+	
+Tier 1
+	
+ATK +6%
+	After 4 critical hits, the next attack deals additional damage equal to 80-120% of own Attack.
+
+	
+
+Marauder
+
+	
+Assassin
+	
+Tier 2
+	
+HP +11%
+	When using basic attacks, consumes 3-4.8% of current HP to deal additional physical damage equal to 12-19.2% of own current HP to the target.
+
+	
+
+Nightblade
+
+	
+Assassin
+	
+Tier 2
+	
+ATK +11%
+	For each enemy unit defeated, Attack increases by 13-20.2%.
+(Stacks up to 3 times.)
+
+	
+
+Scoundrel
+
+	
+Assassin
+	
+Tier 2
+	
+ATK +11%
+	When landing a critical hit, Attack increases by 1.8-2.7%.
+(Stacks up to 15 times.)
+(Loses 1 stack when failing to land a critical hit within 3s.)
+
+	
+
+Spy
+
+	
+Assassin
+	
+Tier 2
+	
+ATK +11%
+	When dealing damage to a Luminary, Attack increases by 5-7.7%.
+(Max Attack Increase: 25-38.5%.)
+
+	
+
+Executioner
+
+	
+Assassin
+	
+Tier 3
+	
+ATK +8%
+MDEF +16%
+	For each enemy unit defeated, gain 14-21.2% Attack and 6-8.7% Critical Damage (stacks up to 3 times).
+
+	
+
+Forest Bandit
+
+	
+Assassin
+	
+Tier 3
+	
+HP +8%
+PDEF +16%
+	Each time you deal damage, your Attack increases by 1.2-1.92%.
+(Stacks up to 20 times)
+
+	
+
+Masked Thief
+
+	
+Assassin
+	
+Tier 3
+	
+ATK +8%
+Crit +120
+	Each time you cast an Overdrive, gain 250-385 Critical Hit rate.
+(Stacks up to 4 times)
+
+	
+
+Outlaw
+
+	
+Assassin
+	
+Tier 3
+	
+HP +8%
+MDEF +16%
+	For each enemy Luminary below 60% HP, Attack Speed is increased by 36-54%.
+(Max Attack Speed Increase: 108-162%)
+
+	
+
+Shadow Dancer
+
+	
+Assassin
+	
+Tier 3
+	
+ATK +8%
+PDEF +16%
+	After using any skill, the next 3 basic attacks deal 78-118.5% bonus damage.
+
+	
+
+Fighter
+
+	
+Warrior
+	
+Tier 1
+	
+HP +6%
+	When HP drops below 60%, gains 9-15% Lifesteal
+
+	
+
+Swordsman
+
+	
+Warrior
+	
+Tier 1
+	
+ATK +6%
+	When dealing damage, ignores 6-10% of target's defenses. (Can stack up to 40%)
+
+	
+
+Arcane Duelist
+
+	
+Warrior
+	
+Tier 2
+	
+ATK +11%
+	Increases Attack by 6-10.5% per buff. (Up to 24-42%)
+
+	
+
+Champion
+
+	
+Warrior
+	
+Tier 2
+	
+ATK +11%
+	When dealing Damage, inflicts an Additional Attack equal to 26-44% of Attack as 
+Adaptive Damage
+.
+
+	
+
+Gladiator
+
+	
+Warrior
+	
+Tier 2
+	
+HP +11%
+	When attacking, reduce target's Defense and Special Defense by 9-18%.
+(If other Luminaries have this equipped, it does not stack)
+(Doesn't stack with Sword Master)
+
+	
+
+Knight
+
+	
+Warrior
+	
+Tier 2
+	
+HP +11%
+	After taking cumulative damage equal to 50-36.5% of max HP, immediately gains a random Attack Stat Buff.
+
+	
+
+Berserker
+
+	
+Warrior
+	
+Tier 3
+	
+HP +8%
+PDEF +16%
+	When dealing damage, additionally inflicts 
+Adaptive Damage
+ equal to 3.6-5.4% of self maximum HP.
+(DOT effects cannot trigger this effect)
+
+	
+
+Crusader
+
+	
+Warrior
+	
+Tier 3
+	
+HP +8%
+Break +120
+	Each time a skill is used, there is a 32-50% chance to increase Break by 300-480 and gain a random 
+Attack Stat Buff
+.
+(The Break increase lasts for 6s.)
+
+	
+
+Lord
+
+	
+Warrior
+	
+Tier 3
+	
+ATK +8%
+MDEF +16%
+	Gains 30-39% Overdrive Damage Boost for each buff on self when unleashing an Overdrive.
+(All of own buffs are consumed when Overdrive ends.)
+(Max: 120-156% Overdrive Damage Boost)
+
+	
+
+Sword Master
+
+	
+Warrior
+	
+Tier 3
+	
+PDEF +16%
+MDEF +16%
+	Each Basic Attack or skill reduces target's Defense and Resistance by 1.8-2.7%
+(Max reduction: 18-27%)
+(Effect clears when switching targets)
+(Cannot stack with Gladiator)
+
+	
+
+Vanguard
+
+	
+Warrior
+	
+Tier 3
+	
+PDEF +16%
+MDEF +16%
+	For each enemy Luminary damaged, increases Physical and Magic Defense by 6-8.7% (up to 30-43.5%)
+
+	
+
+Arrowslinger
+
+	
+Archer
+	
+Tier 1
+	
+ATK +6%
+	After every 5 Basic Attacks or skills, deal additional Damage equal to 65-105% of own Attack to the current target.
+
+	
+
+Tracker
+
+	
+Archer
+	
+Tier 1
+	
+HP +6%
+	When landing a critical hit, Attack increases by 1-1.4%.
+(Stacks up to 15 times.)
+(Loses 1 stack when failing to land a critical hit within 3s.)
+
+	
+
+Guerrilla
+
+	
+Archer
+	
+Tier 2
+	
+HP +11%
+	Upon landing a Basic Attack, deal additional physical Damage equal to 8-13.4% of the target's current HP.
+
+	
+
+Hunter
+
+	
+Archer
+	
+Tier 2
+	
+ATK +11%
+	Each time you deal damage, your Attack increases by 0.8-1.25%.
+(Stacks up to 20 times)
+
+1–50 of 69
+
+of 2
+
+GitHub
+Report Issue
+Suggest
+Changelog
+
+•
+
+Useful Links
+
+•
+
+Community Guidelines
+
+•
+
+Privacy Policy
+
+© 2026 Dragon Traveler Wiki
+
+•
+
+Unofficial fan project
+
+•
+
+Legal & Sources

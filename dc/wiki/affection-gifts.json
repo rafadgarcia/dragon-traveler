@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Dandelion",
+    "slug": "dandelion",
+    "resource_slug": "dandelion",
+    "points": 10,
+    "faction_slug": "elemental_echo",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Elven Biscuit",
+    "slug": "elven_biscuit",
+    "resource_slug": "elven_biscuit",
+    "points": 10,
+    "faction_slug": "wild_spirit",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Manna",
+    "slug": "manna",
+    "resource_slug": "manna",
+    "points": 10,
+    "faction_slug": "arcane_wisdom",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Wooden Training Sword",
+    "slug": "wooden_training_sword",
+    "resource_slug": "wooden_training_sword",
+    "points": 10,
+    "faction_slug": "sanctum_glory",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ritual Candle",
+    "slug": "ritual_candle",
+    "resource_slug": "ritual_candle",
+    "points": 10,
+    "faction_slug": "otherworld_return",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Cave Mushroom",
+    "slug": "cave_mushroom",
+    "resource_slug": "cave_mushroom",
+    "points": 10,
+    "faction_slug": "illusion_veil",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Fresh Apple",
+    "slug": "fresh_apple",
+    "resource_slug": "fresh_apple",
+    "points": 15,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Coral Ornament",
+    "slug": "coral_ornament",
+    "resource_slug": "coral_ornament",
+    "points": 20,
+    "faction_slug": "elemental_echo",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Fairy Dust",
+    "slug": "fairy_dust",
+    "resource_slug": "fairy_dust",
+    "points": 20,
+    "faction_slug": "wild_spirit",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ink and Quill",
+    "slug": "ink_and_quill",
+    "resource_slug": "ink_and_quill",
+    "points": 20,
+    "faction_slug": "arcane_wisdom",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "A Knight's Tale",
+    "slug": "a_knights_tale",
+    "resource_slug": "a_knights_tale",
+    "points": 20,
+    "faction_slug": "sanctum_glory",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Preservative",
+    "slug": "preservative",
+    "resource_slug": "preservative",
+    "points": 20,
+    "faction_slug": "otherworld_return",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Rotten Branch",
+    "slug": "rotten_branch",
+    "resource_slug": "rotten_branch",
+    "points": 20,
+    "faction_slug": "illusion_veil",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Banquet Cake",
+    "slug": "banquet_cake",
+    "resource_slug": "banquet_cake",
+    "points": 30,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Obsidian Arrowhead",
+    "slug": "obsidian_arrowhead",
+    "resource_slug": "obsidian_arrowhead",
+    "points": 50,
+    "faction_slug": "elemental_echo",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ring Casting Mold",
+    "slug": "ring_casting_mold",
+    "resource_slug": "ring_casting_mold",
+    "points": 50,
+    "faction_slug": "wild_spirit",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Potion Class Notes",
+    "slug": "potion_class_notes",
+    "resource_slug": "potion_class_notes",
+    "points": 50,
+    "faction_slug": "arcane_wisdom",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Griffin Doll",
+    "slug": "griffin_doll",
+    "resource_slug": "griffin_doll",
+    "points": 50,
+    "faction_slug": "sanctum_glory",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Graveyard Lily",
+    "slug": "graveyard_lily",
+    "resource_slug": "graveyard_lily",
+    "points": 50,
+    "faction_slug": "otherworld_return",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Forbidden Scroll",
+    "slug": "forbidden_scroll",
+    "resource_slug": "forbidden_scroll",
+    "points": 50,
+    "faction_slug": "illusion_veil",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Grilled Steak",
+    "slug": "grilled_steak",
+    "resource_slug": "grilled_steak",
+    "points": 75,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Amber Necklace",
+    "slug": "amber_necklace",
+    "resource_slug": "amber_necklace",
+    "points": 100,
+    "faction_slug": "elemental_echo",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Treant Sapling",
+    "slug": "treant_sapling",
+    "resource_slug": "treant_sapling",
+    "points": 100,
+    "faction_slug": "wild_spirit",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lilac and Gooseberry",
+    "slug": "lilac_and_gooseberry",
+    "resource_slug": "lilac_and_gooseberry",
+    "points": 100,
+    "faction_slug": "arcane_wisdom",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Stained Glass Window Decoration",
+    "slug": "stained_glass_window_decoration",
+    "resource_slug": "stained_glass_window_decoration",
+    "points": 100,
+    "faction_slug": "sanctum_glory",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Soul Bell",
+    "slug": "soul_bell",
+    "resource_slug": "soul_bell",
+    "points": 100,
+    "faction_slug": "otherworld_return",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Black Lotus",
+    "slug": "black_lotus",
+    "resource_slug": "black_lotus",
+    "points": 100,
+    "faction_slug": "illusion_veil",
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Luxury Tea Set",
+    "slug": "luxury_tea_set",
+    "resource_slug": "luxury_tea_set",
+    "points": 150,
+    "last_updated": 1796769187
+  }
+]

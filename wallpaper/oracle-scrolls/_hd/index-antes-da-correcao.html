@@ -1,0 +1,136 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Oracle Scrolls Wallpaper</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070a10;color:#fff;font-family:Arial,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}
+.bg,.figure{position:absolute;width:100%;height:100%;object-fit:cover}
+.bg{z-index:0}
+.figure{z-index:2;filter:drop-shadow(0 10px 28px #0008)}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,#060913aa,transparent 58%),linear-gradient(0deg,#050608cc,transparent 48%);z-index:1}
+.name{position:absolute;z-index:1;left:4vw;right:4vw;top:8vh;display:flex;justify-content:space-between;white-space:nowrap;font-size:min(16vw,30vh);font-weight:800;letter-spacing:.01em;text-transform:uppercase;color:transparent;background:linear-gradient(#fffdf6 20%,var(--tint) 70%,#ffffff22);background-clip:text;opacity:.52;text-shadow:0 0 40px color-mix(in srgb,var(--tint),transparent 68%)}
+.name span{opacity:0;transform:translateY(20%);animation:letter .75s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--n)*65ms + .25s)}
+@keyframes letter{to{opacity:1;transform:translateY(0)}}
+.ui{position:absolute;z-index:5;left:22px;top:22px;display:flex;gap:8px;opacity:.28;transition:opacity .2s}
+.ui:hover{opacity:1}
+.ui button{background:#111a;color:white;border:1px solid #fff5;padding:10px 14px;border-radius:10px;font-size:16px}
+.ui select{background:#111a;color:white;border:1px solid #fff5;padding:10px;border-radius:10px}
+.credit{position:absolute;z-index:4;bottom:4vh;left:4vw;font-size:clamp(14px,2vw,28px);text-shadow:0 2px 8px #000}
+.hidden{display:none}
+video.hidden{display:block;position:absolute;right:0;bottom:0;width:2px;height:2px;opacity:0;pointer-events:none}
+.msg{position:absolute;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);max-width:min(560px,86vw);background:#111d;border:1px solid #fff5;border-radius:10px;padding:16px 20px;font-size:16px;line-height:1.5}
+</style>
+<!-- Converte o verde da máscara em transparência: alpha = (verde - 0.02) / 0.96 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="mask" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 1.04167 0 0 -0.02083"/></filter></svg>
+<div class="scene" id="scene"><img class="bg hidden" id="bg" alt=""><div class="shade"></div><div class="name" id="name"></div><img class="figure hidden" id="figure" alt=""><canvas class="figure hidden" id="canvas"></canvas><video class="hidden" id="video" muted loop playsinline preload="auto"></video><div class="credit" id="credit"></div></div>
+<div class="ui" id="ui"><select id="who"></select><select id="pose"></select><button id="cycle">Cycle poses</button><button id="nametoggle"></button><button id="uihide" title="Tecla H ou duplo clique mostra de novo">Hide controls</button></div>
+<div class="msg hidden" id="msg" role="alert"></div>
+<script>
+const data=[
+  {"name": "Loki", "slug": "royal-routine", "poses": [{"n": 1, "video": "figure.mp4", "still": "figure.webp"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}, {"n": 4, "video": "idle4.mp4"}, {"n": 5, "video": "idle5.mp4"}]},
+  {"name": "Venus", "slug": "shrine-of-the-love-goddess", "poses": [{"n": 1, "video": "figure.mp4", "still": "figure.webp"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}, {"n": 4, "video": "idle4.mp4"}]},
+  {"name": "Cleopatra", "slug": "cleopatras-leisure-time", "poses": [{"n": 1, "video": "figure.mp4", "still": "figure.webp"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}]},
+  {"name": "Himiko", "slug": "mikos-exorcism-ritual", "poses": [{"n": 1, "video": "figure.mp4", "still": "figure.webp"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}, {"n": 4, "video": "idle4.mp4"}, {"n": 5, "video": "idle5.mp4"}, {"n": 6, "video": "idle6.mp4"}, {"n": 7, "video": "idle7.mp4"}]},
+  {"name": "Prometheus", "slug": "the-fire-thiefs-punishment", "poses": [{"n": "Abertura", "video": "figure.mp4", "still": "figure.webp"}, {"n": 1, "video": "idle1.mp4"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}, {"n": 4, "video": "idle4.mp4"}, {"n": 5, "video": "idle5.mp4"}]},
+  {"name": "Gaia", "slug": "gift-of-the-earth-mother", "poses": [{"n": 1, "video": "figure.mp4", "still": "figure.webp"}, {"n": 2, "video": "idle2.mp4"}, {"n": 3, "video": "idle3.mp4"}, {"n": 4, "video": "idle4.mp4"}, {"n": 5, "video": "idle5.mp4"}, {"n": 6, "video": "idle6.mp4"}]}
+];
+const tints=['#37c6bd','#ffb27d','#ffb443','#ff8a5c','#6f7dff','#ffd36a'];
+const $=id=>document.getElementById(id);
+const who=$('who'),pose=$('pose'),bg=$('bg'),figure=$('figure'),video=$('video'),canvas=$('canvas'),ctx=canvas.getContext('2d'),nameBox=$('name'),credit=$('credit'),msg=$('msg'),ui=$('ui');
+let idx=0,pidx=0,cycleTimer=null,loadToken=0,shownName='';
+
+data.forEach((x,i)=>who.add(new Option(x.name,i)));
+
+function loadImage(src){
+  return new Promise((ok,fail)=>{const im=new Image();im.onload=()=>ok(src);im.onerror=()=>fail(new Error(src));im.src=src});
+}
+function loadVideo(src){
+  return new Promise((ok,fail)=>{video.onloadeddata=()=>ok(src);video.onerror=()=>fail(new Error(src));video.src=src;video.load()});
+}
+
+// Reduz a fonte quando o nome não cabe na largura da tela.
+function fitName(){
+  nameBox.style.fontSize='';
+  const used=[...nameBox.children].reduce((s,c)=>s+c.offsetWidth,0);
+  if(used>nameBox.clientWidth)nameBox.style.fontSize=parseFloat(getComputedStyle(nameBox).fontSize)*nameBox.clientWidth/used*.98+'px';
+}
+function showName(d){
+  if(shownName===d.name)return;
+  shownName=d.name;
+  nameBox.innerHTML=[...d.name].map((c,i)=>'<span style="--n:'+i+'">'+c+'</span>').join('');
+  credit.textContent=d.name+' · '+d.slug.replaceAll('-',' ');
+  fitName();
+}
+
+// Metade de cima do vídeo = cor, metade de baixo = máscara. Não lê pixels do
+// canvas (getImageData), porque o navegador bloqueia essa leitura em file://.
+function drawFrame(){
+  const w=video.videoWidth,h=Math.floor(video.videoHeight/2);
+  if(!w||video.readyState<2)return;
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+  ctx.globalCompositeOperation='copy';
+  ctx.filter='url(#mask)';
+  ctx.drawImage(video,0,h,w,h,0,0,w,h);
+  ctx.filter='none';
+  ctx.globalCompositeOperation='source-in';
+  ctx.drawImage(video,0,0,w,h,0,0,w,h);
+}
+function startRender(token){
+  let last=-1;
+  (function frame(){
+    if(token!==loadToken)return;
+    if(video.currentTime!==last){last=video.currentTime;drawFrame()}
+    requestAnimationFrame(frame);
+  })();
+}
+
+// A cena anterior continua na tela até a nova carregar por completo.
+async function choose(){
+  const token=++loadToken,d=data[idx],p=d.poses[pidx];
+  who.value=idx;
+  pose.replaceChildren(...d.poses.map((x,i)=>new Option(typeof x.n==='number'?'Idle '+x.n:x.n,i)));
+  pose.value=pidx;
+  video.pause();
+  try{
+    let still='';
+    const media=loadVideo(d.name+'/'+p.video).catch(e=>{
+      // Sem o vídeo, a primeira pose ainda pode aparecer parada.
+      if(!p.still||token!==loadToken)throw e;
+      return loadImage(d.name+'/'+p.still).then(src=>{still=src});
+    });
+    const [room]=await Promise.all([loadImage(d.name+'/room.webp'),media]);
+    if(token!==loadToken)return;
+    document.documentElement.style.setProperty('--tint',tints[idx]);
+    bg.src=room;bg.classList.remove('hidden');
+    if(still)figure.src=still;else drawFrame();
+    canvas.classList.toggle('hidden',!!still);
+    figure.classList.toggle('hidden',!still);
+    msg.classList.add('hidden');
+    showName(d);
+    if(!still){video.play().catch(()=>{});startRender(token)}
+  }catch(e){
+    if(token!==loadToken)return;
+    msg.textContent='Não consegui carregar '+e.message+'. '+(location.protocol==='file:'?'Confira se o arquivo está na pasta, ao lado do index.html.':'O servidor local pode ter sido encerrado. Abra o index.html direto da pasta, com dois cliques.');
+    msg.classList.remove('hidden');
+  }
+}
+
+who.onchange=()=>{idx=+who.value;pidx=0;choose()};
+pose.onchange=()=>{pidx=+pose.value;choose()};
+$('cycle').onclick=e=>{
+  if(cycleTimer){clearInterval(cycleTimer);cycleTimer=null}
+  else cycleTimer=setInterval(()=>{pidx=(pidx+1)%data[idx].poses.length;choose()},8000);
+  e.target.textContent=cycleTimer?'Cycle poses: ON':'Cycle poses';
+};
+// O nome vale para todas as poses, e a escolha fica salva no navegador.
+let nameOn=true;
+try{nameOn=localStorage.getItem('oracleName')!=='off'}catch{}
+function applyName(){nameBox.style.visibility=credit.style.visibility=nameOn?'':'hidden';$('nametoggle').textContent=nameOn?'Nome: ON':'Nome: OFF'}
+$('nametoggle').onclick=()=>{nameOn=!nameOn;applyName();try{localStorage.setItem('oracleName',nameOn?'on':'off')}catch{}};
+applyName();
+$('uihide').onclick=()=>ui.classList.add('hidden');
+addEventListener('keydown',e=>{if(e.key.toLowerCase()==='h'&&e.target.tagName!=='SELECT')ui.classList.toggle('hidden')});
+$('scene').addEventListener('dblclick',()=>ui.classList.remove('hidden'));
+addEventListener('resize',fitName);
+// O navegador pausa o vídeo em segundo plano; retoma quando a página volta.
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&figure.classList.contains('hidden'))video.play().catch(()=>{})});
+choose();
+</script>
+</html>

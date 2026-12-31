@@ -1,0 +1,5522 @@
+[
+  {
+    "name": "Dwarven Axe",
+    "slug": "dwarven_axe",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Critical Resistance by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Critical Resistance by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Critical Resistance by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Critical Resistance by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Critical Resistance by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Critical Resistance by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Dwarven Codex",
+    "slug": "dwarven_codex",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 28%."
+      },
+      {
+        "level": 2,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 31%."
+      },
+      {
+        "level": 3,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 34%."
+      },
+      {
+        "level": 4,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 37%."
+      },
+      {
+        "level": 5,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 43%."
+      },
+      {
+        "level": 6,
+        "description": "Increases Bonus Damage of self-cast AoE skills by 49%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 44576.31,
+        "growth": 594
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 22288.15,
+        "growth": 29.7
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Dwarven Musket",
+    "slug": "dwarven_musket",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Crit Damage by 20%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Crit Damage by 22.5%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Crit Damage by 25%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Crit Damage by 27.5%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Crit Damage by 32.5%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Crit Damage by 37.5%. After each basic attack Critical Hit, has a 15% chance to additionally apply one random {stat_debuff} (can trigger only once every 8s)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Dwarven Warhammer",
+    "slug": "dwarven_warhammer",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Block by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Block by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Block by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Block by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Block by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Block by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Elven Greatshield",
+    "slug": "elven_greatshield",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "At the start of battle, increases Damage Reduction by 40%. Each time damage is taken from an active skill, Damage Reduction is decreased by 2%, down to a minimum of 8% Damage Reduction."
+      },
+      {
+        "level": 2,
+        "description": "At the start of battle, increases Damage Reduction by 44%. Each time damage is taken from an active skill, Damage Reduction is decreased by 2.2%, down to a minimum of 8.8% Damage Reduction."
+      },
+      {
+        "level": 3,
+        "description": "At the start of battle, increases Damage Reduction by 48%. Each time damage is taken from an active skill, Damage Reduction is decreased by 2.4%, down to a minimum of 9.6% Damage Reduction."
+      },
+      {
+        "level": 4,
+        "description": "At the start of battle, increases Damage Reduction by 52%. Each time damage is taken from an active skill, Damage Reduction is decreased by 2.6%, down to a minimum of 10.4% Damage Reduction."
+      },
+      {
+        "level": 5,
+        "description": "At the start of battle, increases Damage Reduction by 60%. Each time damage is taken from an active skill, Damage Reduction is decreased by 3%, down to a minimum of 12% Damage Reduction."
+      },
+      {
+        "level": 6,
+        "description": "At the start of battle, increases Damage Reduction by 68%. Each time damage is taken from an active skill, Damage Reduction is decreased by 3.4%, down to a minimum of 13.6% Damage Reduction."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1733.52,
+        "growth": 23.1
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Elven Quiver",
+    "slug": "elven_quiver",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Dodge by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Dodge by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Dodge by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Dodge by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Dodge by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Dodge by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Elven Shortsword",
+    "slug": "elven_shortsword",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Accuracy by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Accuracy by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Accuracy by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Accuracy by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Accuracy by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Accuracy by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Star Crystal Bow",
+    "slug": "star_crystal_bow",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Crit by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Crit by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Crit by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Crit by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Crit by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Crit by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Star Crystal Greathammer",
+    "slug": "star_crystal_greathammer",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 11% of the caster's Max HP."
+      },
+      {
+        "level": 2,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 12.5% of the caster's Max HP."
+      },
+      {
+        "level": 3,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 14% of the caster's Max HP."
+      },
+      {
+        "level": 4,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 15.5% of the caster's Max HP."
+      },
+      {
+        "level": 5,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 18.5% of the caster's Max HP."
+      },
+      {
+        "level": 6,
+        "description": "Each time an enemy unleashes an Overdrive, the bearer heals the allied Luminary or Wyrm with the lowest HP for 21.5% of the caster's Max HP."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Star Crystal Greatsword",
+    "slug": "star_crystal_greatsword",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Attack by 8.8% and Physical Defense and Magic Defense by 8.8%. For every 10s survived in this battle, additionally increases Attack by 4.4% and Physical Defense and Magic Defense by 4.4%, up to an additional 26.4%."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Attack by 9.6% and Physical Defense and Magic Defense by 9.6%. For every 10s survived in this battle, additionally increases Attack by 4.8% and Physical Defense and Magic Defense by 4.8%, up to an additional 28.8%."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Attack by 10.4% and Physical Defense and Magic Defense by 10.4%. For every 10s survived in this battle, additionally increases Attack by 5.2% and Physical Defense and Magic Defense by 5.2%, up to an additional 31.2%."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Attack by 11.2% and Physical Defense and Magic Defense by 11.2%. For every 10s survived in this battle, additionally increases Attack by 5.6% and Physical Defense and Magic Defense by 5.6%, up to an additional 33.6%."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Attack by 12.8% and Physical Defense and Magic Defense by 12.8%. For every 10s survived in this battle, additionally increases Attack by 6.4% and Physical Defense and Magic Defense by 6.4%, up to an additional 38.4%."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Attack by 14.4% and Physical Defense and Magic Defense by 14.4%. For every 10s survived in this battle, additionally increases Attack by 7.2% and Physical Defense and Magic Defense by 7.2%, up to an additional 43.2%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Star Crystal Spear",
+    "slug": "star_crystal_spear",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 65% chance to dispel one debuff from self."
+      },
+      {
+        "level": 2,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 70% chance to dispel one debuff from self."
+      },
+      {
+        "level": 3,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 75% chance to dispel one debuff from self."
+      },
+      {
+        "level": 4,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 80% chance to dispel one debuff from self."
+      },
+      {
+        "level": 5,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 90% chance to dispel one debuff from self."
+      },
+      {
+        "level": 6,
+        "description": "Each time a skill is cast, if affected by a debuff, has a 100% chance to dispel one debuff from self."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Sword of the Elf King",
+    "slug": "sword_of_the_elf_king",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": null,
+    "effects": [],
+    "skills": [
+      {
+        "level": 1,
+        "description": "In battle, increases Break by 400."
+      },
+      {
+        "level": 2,
+        "description": "In battle, increases Break by 450."
+      },
+      {
+        "level": 3,
+        "description": "In battle, increases Break by 500."
+      },
+      {
+        "level": 4,
+        "description": "In battle, increases Break by 550."
+      },
+      {
+        "level": 5,
+        "description": "In battle, increases Break by 650."
+      },
+      {
+        "level": 6,
+        "description": "In battle, increases Break by 750."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Death's Hood",
+    "slug": "deaths_hood",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "anubis_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 10% Damage Reduction."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Sand Shield] Additionally applies 2 stacks of {balance} to self and the target."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Each time [Heart's Balance] is triggered, casts [Sands of Solace] again."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 12.5% Damage Reduction."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 15% Damage Reduction."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 17.5% Damage Reduction."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 22.5% Damage Reduction."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "{balance} effect is enhanced, with each stack providing an additional 27.5% Damage Reduction."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 5695.86,
+        "growth": 75.9
+      },
+      {
+        "attr": 503,
+        "base": 5695.86,
+        "growth": 75.9
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1733.52,
+        "growth": 23.1
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2847.93,
+        "growth": 37.95
+      },
+      {
+        "attr": 503,
+        "base": 2847.93,
+        "growth": 37.95
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Sacred Solarflare Bow",
+    "slug": "sacred_solarflare_bow",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "apollo_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "For each 10 arrows launched by [Solar Arrow Stream], fires an additional penetrating arrow that cannot be blocked, dealing physical damage equal to 450% of Attack to enemies in a straight line (considered as Overdrive damage)."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "After entering the {grace} state, the next [Solar Arrow Stream] will ignore {deathrattle} stacks and will shoot 90 arrows."
+      },
+      {
+        "tier": "Peerless",
+        "description": "The first instance of basic attack damage dealt to each enemy applies an additional 4 stacks of {sigil_of_radiance}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "For each 10 arrows launched by [Solar Arrow Stream], fires an additional penetrating arrow that cannot be blocked, dealing physical damage equal to 540% of Attack to enemies in a straight line (considered as Overdrive damage)."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "For each 10 arrows launched by [Solar Arrow Stream], fires an additional penetrating arrow that cannot be blocked, dealing physical damage equal to 630% of Attack to enemies in a straight line (considered as Overdrive damage)."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "For each 10 arrows launched by [Solar Arrow Stream], fires an additional penetrating arrow that cannot be blocked, dealing physical damage equal to 720% of Attack to enemies in a straight line (considered as Overdrive damage)."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "The first instance of basic attack damage dealt to each enemy applies an additional 6 stacks of {sigil_of_radiance}."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "For each 10 arrows launched by [Solar Arrow Stream], fires an additional penetrating arrow that cannot be blocked, dealing physical damage equal to 900% of Attack to enemies in a straight line (considered as Overdrive damage)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Fist of Destruction",
+    "slug": "fist_of_destruction",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "ares_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When taking damage from Ranged Luminaries, increases own Damage Reduction by 40%. When dealing damage to Melee Luminaries, increases Bonus Damage by 40%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "If the current target is not changed for more than 15s, inflicts {silence} on the current target until the target is changed."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Every 30s, the [Deathless Domination] trigger count increases by 1. Each trigger permanently increases Damage Reduction by 35% and Bonus Damage by 35%."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When taking damage from Ranged Luminaries, increases own Damage Reduction by 48%. When dealing damage to Melee Luminaries, increases Bonus Damage by 48%."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "When taking damage from Ranged Luminaries, increases own Damage Reduction by 56%. When dealing damage to Melee Luminaries, increases Bonus Damage by 56%."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "If the current target is not changed for more than 13s, inflicts {silence} on the current target until the target is changed."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "When taking damage from Ranged Luminaries, increases own Damage Reduction by 72%. When dealing damage to Melee Luminaries, increases Bonus Damage by 72%."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "If the current target is not changed for more than 9s, inflicts {silence} on the current target until the target is changed."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 64388,
+        "growth": 858
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 32194,
+        "growth": 42.9
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Holy Sword of the Lake",
+    "slug": "holy_sword_of_the_lake",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "arthur_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases the damage dealt by [Bladestorm] and [Sword of the Covenant] by 75%. If [Bladestorm] successfully grants {fervor}, it resets the cooldown of [Bladestorm]."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Whenever applying {fervor}, has a 60% chance to additionally grant the target receiving {fervor} a random {stat_buff}."
+      },
+      {
+        "tier": "Peerless",
+        "description": "At the start of battle, grants the [Eternal King] skill to all Luminaries of the same faction."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases the damage dealt by [Bladestorm] and [Sword of the Covenant] by 90%. If [Bladestorm] successfully grants {fervor}, it resets the cooldown of [Bladestorm]."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "Whenever applying {fervor}, has a 75% chance to additionally grant the target receiving {fervor} a random {stat_buff}."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Increases the damage dealt by [Bladestorm] and [Sword of the Covenant] by 105%. If [Bladestorm] successfully grants {fervor}, it resets the cooldown of [Bladestorm]."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Whenever applying {fervor}, has a 100% chance to additionally grant the target receiving {fervor} a random {stat_buff}."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Increases the damage dealt by [Bladestorm] and [Sword of the Covenant] by 135%. If [Bladestorm] successfully grants {fervor}, it resets the cooldown of [Bladestorm]."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Original Sin Mystery Box: Lust",
+    "slug": "original_sin_mystery_box_lust",
+    "legacy_slug": "yuan_zui_mang_he_se_yu",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "asmodeus_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases own Crit Resist and Block by 300, and HP by 40%. In battle, [Hellfire] increases the target's HP by an additional 20%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "While on the battlefield, after an allied elite summon enters the battlefield, removes the [Next Overdrive Cost Up] effect from 1 random allied Luminary."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Any [Next Overdrive Cost Up] this unit receives becomes [Next Overdrive Cost Down]. This effect is removed after its first Overdrive. In battle, whenever an {summon} is defeated, permanently increases own Attack by 9%. Stacks up to 9 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases own Crit Resist and Block by 350, and HP by 45%. In battle, [Hellfire] increases the target's HP by an additional 20%."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "Increases own Crit Resist and Block by 400, and HP by 50%. In battle, [Hellfire] increases the target's HP by an additional 20%."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Any [Next Overdrive Cost Up] this unit receives becomes [Next Overdrive Cost Down]. This effect is removed after its first Overdrive. In battle, whenever an {summon} is defeated, permanently increases own Attack by 11%. Stacks up to 9 times."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Increases own Crit Resist and Block by 500, and HP by 60%. In battle, [Hellfire] increases the target's HP by an additional 20%."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Any [Next Overdrive Cost Up] this unit receives becomes [Next Overdrive Cost Down]. This effect is removed after its first Overdrive. In battle, whenever an {summon} is defeated, permanently increases own Attack by 15%. Stacks up to 9 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3714.69,
+        "growth": 49.5
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1857.35,
+        "growth": 24.75
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Aegis Shield",
+    "slug": "aegis_shield",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "athena_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "For the first 10s of battle, increases own Rage Regen Efficiency by 100%. When entering the {wild} state, removes all control effects and [Next Overdrive Cost Up] effects from self, and reduces Overdrive cooldown by 3s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When unleashing [Counter Helix], has a 35% chance to grant 1 random allied Sanctum Glory faction Luminary 1 {blessing_buff} status. When an allied Luminary enters the {grace} state, removes all {stat_debuff} and [Next Overdrive Cost Up] effects from them."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Life Link] Now activates when an allied Luminary's HP falls below 50%. Upon activation, increases the target's Damage Reduction by 100% for 5s, and additionally restores HP equal to 50% of the target's Max HP. When taking lethal damage for the first time, HP will not drop below 1, healing is disabled, and Taunts all enemies for 6s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "For the first 10s of battle, increases own Rage Regen Efficiency by 100%. When entering the {wild} state, removes all control effects and [Next Overdrive Cost Up] effects from self, and reduces Overdrive cooldown by 4s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When unleashing [Counter Helix], has a 40% chance to grant 1 random allied Sanctum Glory faction Luminary 1 {blessing_buff} status. When an allied Luminary enters the {grace} state, removes all {stat_debuff} and [Next Overdrive Cost Up] effects from them."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "[Life Link] Now activates when an allied Luminary's HP falls below 50%. Upon activation, increases the target's Damage Reduction by 150% for 5s, and additionally restores HP equal to 50% of the target's Max HP. When taking lethal damage for the first time, HP will not drop below 1, healing is disabled, and Taunts all enemies for 6s."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "[Life Link] Now activates when an allied Luminary's HP falls below 50%. Upon activation, increases the target's Damage Reduction by 250% for 5s, and additionally restores HP equal to 50% of the target's Max HP. When taking lethal damage for the first time, HP will not drop below 1, healing is disabled, and Taunts all enemies for 6s."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "When unleashing [Counter Helix], has a 50% chance to grant 1 random allied Sanctum Glory faction Luminary 1 {blessing_buff} status. When an allied Luminary enters the {grace} state, removes all {stat_debuff} and [Next Overdrive Cost Up] effects from them."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 303,
+        "base": 74293.85,
+        "growth": 990
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 303,
+        "base": 37146.92,
+        "growth": 49.5
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Jade Dragon Seal",
+    "slug": "jade_dragon_seal",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "azure_dragon_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When an ally Luminary with a shield provided by the Azure Dragon's skill unleashes an Overdrive, its Overdrive damage is increased by 20% and there is a 50% chance for the Luminary to gain an additional 1 stack of {awakening}."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "The shield provided by Azure Dragon's skill reduces Overdrive cooldown for the shield bearer by 1s both when applied and when shattered."
+      },
+      {
+        "tier": "Peerless",
+        "description": "After unleashing the Azure Dragon Formation, additionally provides a shield equal to 15% of Max HP to self and the ally Luminary with the highest Attack, excluding self, for 6s. During this shield's duration, shares 60% of Skysoar Dragon's Bonus Damage with the affected ally Luminary."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When an ally Luminary with a shield provided by the Azure Dragon's skill unleashes an Overdrive, its Overdrive damage is increased by 25% and there is a 50% chance for the Luminary to gain an additional 1 stack of {awakening}."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "When an ally Luminary with a shield provided by the Azure Dragon's skill unleashes an Overdrive, its Overdrive damage is increased by 30% and there is a 50% chance for the Luminary to gain an additional 1 stack of {awakening}."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "The shield provided by Azure Dragon's skill reduces Overdrive cooldown for the shield bearer by 1.2s both when applied and when shattered."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "When an ally Luminary with a shield provided by the Azure Dragon's skill unleashes an Overdrive, its Overdrive damage is increased by 40% and there is a 50% chance for the Luminary to gain an additional 1 stack of {awakening}."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "After unleashing the Azure Dragon Formation, additionally provides a shield equal to 15% of Max HP to self and the ally Luminary with the highest Attack, excluding self, for 6s. During this shield's duration, shares 80% of Skysoar Dragon's Bonus Damage with the affected ally Luminary."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 303,
+        "base": 56958.62,
+        "growth": 759
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 303,
+        "base": 28479.31,
+        "growth": 37.95
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Sheba's Plumed Crown",
+    "slug": "shebas_plumed_crown",
+    "legacy_slug": "shi_ba_yu_guan",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "bice_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Targets in the [Blessing] state receive 90% less healing, gain an extra 30% Attack and Attack Speed, and recover 200 Rage per second. When [Blessing] ends, restores all of the target's HP."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Soulbond Healing] removes [Next Overdrive Energy Cost Increased] from the target and applies [Next Overdrive Energy Cost -1]. At the start of battle, binds to the other allied Luminary with the highest Attack in the same column and faction as self; when casting [Shallow Burial], also selects the bound target."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Once per battle, before self or the bound target takes fatal damage, immediately triggers [Shallow Burial] once. [Stun Potion] base cooldown reduced by 3s, and it applies {binding} on hit."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Targets in the [Blessing] state receive 90% less healing, gain an extra 35% Attack and Attack Speed, and recover 200 Rage per second. When [Blessing] ends, restores all of the target's HP."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "Targets in the [Blessing] state receive 90% less healing, gain an extra 40% Attack and Attack Speed, and recover 200 Rage per second. When [Blessing] ends, restores all of the target's HP."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Once per battle, before self or the bound target takes fatal damage, immediately triggers [Shallow Burial] once. [Stun Potion] base cooldown reduced by 4s, and it applies {binding} on hit."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Targets in the [Blessing] state receive 90% less healing, gain an extra 60% Attack and Attack Speed, and recover 200 Rage per second. When [Blessing] ends, restores all of the target's HP."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Once per battle, before self or the bound target takes fatal damage, immediately triggers [Shallow Burial] once. [Stun Potion] base cooldown reduced by 6s, and it applies {binding} on hit."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3714.69,
+        "growth": 49.5
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1857.35,
+        "growth": 24.75
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Reminiscence of the Warborn Goddess",
+    "slug": "reminiscence_of_the_warborn_goddess",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "brynhild_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Upon gaining {radiant_ember}, the allied Luminary with the highest Attack, excluding self, exits {grace} and gains {morale}, {fervor}, and {radiant_ember}. Each stack of {radiant_ember} increases that Luminary's Attack based on [Tactical Shift]'s level."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "At the start of battle, gains 1 stack of {radiant_ember}. Each stack of {radiant_ember} reduces own Overdrive Energy Cost by 1 and increases Damage Reduction by 12%. While a self-applied shield is active, gains Control Immunity."
+      },
+      {
+        "tier": "Peerless",
+        "description": "For each stack of {radiant_ember}, ignores 4% of Physical Defense. While using an Overdrive, allied Luminaries possessing {radiant_ember} gain 4% Bonus Physical Damage every 0.1s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Ultimate",
+        "description": "At the start of battle, gains 1 stack of {radiant_ember}. Each stack of {radiant_ember} reduces own Overdrive Energy Cost by 1 and increases Damage Reduction by 14%. While a self-applied shield is active, gains Control Immunity."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "At the start of battle, gains 1 stack of {radiant_ember}. Each stack of {radiant_ember} reduces own Overdrive Energy Cost by 1 and increases Damage Reduction by 16%. While a self-applied shield is active, gains Control Immunity."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "For each stack of {radiant_ember}, ignores 5% of Physical Defense. While using an Overdrive, allied Luminaries possessing {radiant_ember} gain 4% Bonus Physical Damage every 0.1s."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "At the start of battle, gains 1 stack of {radiant_ember}. Each stack of {radiant_ember} reduces own Overdrive Energy Cost by 1 and increases Damage Reduction by 20%. While a self-applied shield is active, gains Control Immunity."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "For each stack of {radiant_ember}, ignores 7% of Physical Defense. While using an Overdrive, allied Luminaries possessing {radiant_ember} gain 4% Bonus Physical Damage every 0.1s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Legacy of the Overlord",
+    "slug": "legacy_of_the_overlord",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "caesar_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each stack of [Shield of Protection] additionally increases Shield Efficiency by 0.7% and both Physical Defense and Magic Defense by 0.7%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Luminous Barrier] can trigger {punishment} when dealing damage. When triggered this way, it inflicts {stun} on the target for 3s. When an ally triggers {punishment}, [Servant's Rally]'s cooldown is reduced by 1s. This effect can trigger once every 2s."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When [Unyielding Echo] triggers, gains 15 stacks of [Shield of Protection] and increases the Damage Reduction of all allied Luminaries by 60% for 8s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each stack of [Shield of Protection] additionally increases Shield Efficiency by 0.8% and both Physical Defense and Magic Defense by 0.8%."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "When [Unyielding Echo] triggers, gains 15 stacks of [Shield of Protection] and increases the Damage Reduction of all allied Luminaries by 70% for 8s."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "When [Unyielding Echo] triggers, gains 15 stacks of [Shield of Protection] and increases the Damage Reduction of all allied Luminaries by 80% for 8s."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Each stack of [Shield of Protection] additionally increases Shield Efficiency by 1.0% and both Physical Defense and Magic Defense by 1.0%."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "When [Unyielding Echo] triggers, gains 15 stacks of [Shield of Protection] and increases the Damage Reduction of all allied Luminaries by 100% for 8s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3714.69,
+        "growth": 49.5
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1857.35,
+        "growth": 24.75
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Molten Gold Crown",
+    "slug": "molten_gold_crown",
+    "legacy_slug": "rong_jin_wang_guan",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "crassus_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "At the start of battle, gains 2 stacks of {archons_authority}. Each stack of {archons_authority} increases Magic Defense Ignore by an additional 3%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Gravitational Star Core]'s first hit on each enemy can trigger {punishment}. When {punishment} is triggered, additionally deals true damage equal to 150% of Attack to the target."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When unleashing an Overdrive, increases own Overdrive Damage Boost by 25% for 12s. Stacks up to 6 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "At the start of battle, gains 2 stacks of {archons_authority}. Each stack of {archons_authority} increases Magic Defense Ignore by an additional 3.5%."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "When unleashing an Overdrive, increases own Overdrive Damage Boost by 30% for 12s. Stacks up to 6 times."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "At the start of battle, gains 2 stacks of {archons_authority}. Each stack of {archons_authority} increases Magic Defense Ignore by an additional 4%."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "When unleashing an Overdrive, increases own Overdrive Damage Boost by 40% for 12s. Stacks up to 6 times."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "At the start of battle, gains 2 stacks of {archons_authority}. Each stack of {archons_authority} increases Magic Defense Ignore by an additional 5%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 503,
+        "base": 4209.98,
+        "growth": 56.1
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 503,
+        "base": 2104.99,
+        "growth": 28.05
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Dragonbreath Greatsword",
+    "slug": "dragonbreath_greatsword",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "dvalin_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Damage Reduction efficiency when triggering Block is increased by 60%. After triggering Block, additionally regenerates 10% Rage."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Records the total healing received throughout the battle. While in the {wild} state, [Wyrmshade Execution] deals additional physical damage equal to 180% of this healing (up to a maximum of 600% of own Max HP), and [Domain of Wild Flames] deals additional physical damage equal to 30% of this healing (up to a maximum of 100% of own Max HP)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "While in the {wild} state, all {physical_defense_up} effects applied by skills become {major_physical_defense_up}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Block Damage Reduction efficiency increases by 70%. After triggering Block, additionally regenerates 10% Rage."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "Records the total healing received throughout the battle. While in the {wild} state, [Wyrmshade Execution] deals additional physical damage equal to 216% of this healing (up to a maximum of 750% of own Max HP), and [Domain of Wild Flames] deals additional physical damage equal to 36% of this healing (up to a maximum of 125% of own Max HP)."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Block Damage Reduction efficiency increases by 80%. After triggering Block, additionally regenerates 10% Rage."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Records the total healing received throughout the battle. While in the {wild} state, [Wyrmshade Execution] deals additional physical damage equal to 288% of this healing (up to a maximum of 1050% of own Max HP), and [Domain of Wild Flames] deals additional physical damage equal to 48% of this healing (up to a maximum of 175% of own Max HP)."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Block Damage Reduction efficiency increases by 100%. After triggering Block, additionally regenerates 10% Rage."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3714.69,
+        "growth": 49.5
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1857.35,
+        "growth": 24.75
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Bottled Homunculus",
+    "slug": "bottled_homunculus",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "faust_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Krul additionally inherits 30% of Attack and 30% of Physical Defense and Magic Defense."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Upon death, Krul does not disappear and gains a [Bunny Bomb]. While carrying the [Bunny Bomb], Krul gains an extra 100% Lifesteal and 100% Damage Reduction."
+      },
+      {
+        "tier": "Peerless",
+        "description": "After the battle starts, automatically summons Krul at the farthest enemy Luminary in the same column, dealing 1250% magic damage based on Faust's Attack to that enemy Luminary and inflicting {stun} for 3s and {damage_reduction_down}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Krul additionally inherits 36% of Attack and 36% of Physical Defense and Magic Defense."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "After the battle starts, automatically summons Krul at the farthest enemy Luminary in the same column, dealing 1500% magic damage based on Faust's Attack to that enemy Luminary and inflicting {stun} for 3s and {damage_reduction_down}."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Krul additionally inherits 42% of Attack and 42% of Physical Defense and Magic Defense."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "After the battle starts, automatically summons Krul at the farthest enemy Luminary in the same column, dealing 2000% magic damage based on Faust's Attack to that enemy Luminary and inflicting {stun} for 3s and {damage_reduction_down}."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Krul additionally inherits 54% of Attack and 54% of Physical Defense and Magic Defense."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 503,
+        "base": 4209.98,
+        "growth": 56.1
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 503,
+        "base": 2104.99,
+        "growth": 28.05
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Horn of Judgment",
+    "slug": "horn_of_judgment",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "gabriele_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "[Benediction] additionally grants a Damage Immunity effect for 3s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Each time [Celestial Awakening] is triggered, the consumption limit of {deathrattle} is increased to 10 stacks, and for each stack consumed, Overdrive Damage Boost is increased by 7.5%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When casting [Invictus], an additional slash is released at the enemy Luminary with the highest Attack. However, enemy units within both the original and additional range only take 20% of the additional slash's damage."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "[Benediction] additionally grants a Damage Immunity effect for 3.6s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "Each time [Celestial Awakening] is triggered, the consumption limit of {deathrattle} is increased to 10 stacks, and for each stack consumed, Overdrive Damage Boost is increased by 9%."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "[Benediction] additionally grants a Damage Immunity effect for 4.2s."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Each time [Celestial Awakening] is triggered, the consumption limit of {deathrattle} is increased to 10 stacks, and for each stack consumed, Overdrive Damage Boost is increased by 12%."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "When casting [Invictus], an additional slash is released at the enemy Luminary with the highest Attack. However, enemy units within both the original and additional range only take 30% of the additional slash's damage."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5695.86,
+        "growth": 75.9
+      },
+      {
+        "attr": 303,
+        "base": 47052.77,
+        "growth": 627
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2847.93,
+        "growth": 37.95
+      },
+      {
+        "attr": 303,
+        "base": 23526.38,
+        "growth": 31.35
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Lich Soul Box",
+    "slug": "lich_soul_box",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "gullveig_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When an enemy unit's HP first falls below 50%, applies {heal_block} to it."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "In battle, enemy units with {heal_block} or {healing_down} status suffer an additional 20% Attack reduction."
+      },
+      {
+        "tier": "Peerless",
+        "description": "The duration of allied {healing_down} and {heal_block} is extended to 12s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When an enemy unit's HP first falls below 60%, applies {heal_block} to it."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "In battle, enemy units with {heal_block} or {healing_down} status suffer an additional 25% Attack reduction."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "In battle, enemy units with {heal_block} or {healing_down} status suffer an additional 30% Attack reduction."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "In battle, enemy units with {heal_block} or {healing_down} status suffer an additional 40% Attack reduction."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "In battle, enemy units with {heal_block} or {healing_down} status suffer an additional 50% Attack reduction."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Sighing Spear",
+    "slug": "sighing_spear",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "hades_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Clones additionally inherit 40% of own Attack."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When other allied Luminaries gain {awakening} or {deathrattle}, has a 30% chance to grant them an additional stack."
+      },
+      {
+        "tier": "Peerless",
+        "description": "After dealing damage, if the target's HP is below 10%, immediately deducts 100% of the target's current HP. Each time the target takes damage from a Clone, the HP requirement to trigger this effect increases by 1% (up to a maximum of 20%)."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Clones additionally inherit 50% of own Attack."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When other allied Luminaries gain {awakening} or {deathrattle}, has a 40% chance to grant them an additional stack."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Clones additionally inherit 60% of own Attack."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "When other allied Luminaries gain {awakening} or {deathrattle}, has a 60% chance to grant them an additional stack."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "After dealing damage, if the target's HP is below 20%, immediately deducts 100% of the target's current HP. Each time the target takes damage from a Clone, the HP requirement to trigger this effect increases by 2% (up to a maximum of 40%)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6934.09,
+        "growth": 92.4
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Goddess Relief",
+    "slug": "goddess_relief",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "helveil_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When on the battlefield, for each {blessing_buff} ally Luminaries and Wyrms have, their Crit Resist is increased by an additional 450."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Spirit Shackles] Increases the shield granted to self by 75%, and during the Shield Formation duration, increases Damage Reduction of other ally Luminaries within the formation by 100%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Enemies taking damage from [Dark Shield] will lose HP equal to 40% of their Max HP over the next 5s (doesn't affect bosses and cannot exceed 200% of the caster's Max HP). Consecutive applications of this effect will only reset the duration and cannot stack."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When on the battlefield, for each {blessing_buff} ally Luminaries and Wyrms have, their Crit Resist is increased by an additional 540."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Spirit Shackles] Increases the shield granted to self by 90%, and during the Shield Formation duration, increases Damage Reduction of other ally Luminaries within the formation by 120%."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Enemies taking damage from [Dark Shield] will lose HP equal to 48% of their Max HP over the next 5s (doesn't affect bosses and cannot exceed 240% of the caster's Max HP). Consecutive applications of this effect will only reset the duration and cannot stack."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "When on the battlefield, for each {blessing_buff} ally Luminaries and Wyrms have, their Crit Resist is increased by an additional 720."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "[Spirit Shackles] Increases the shield granted to self by 120%, and during the Shield Formation duration, increases Damage Reduction of other ally Luminaries within the formation by 160%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3714.69,
+        "growth": 49.5
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1857.35,
+        "growth": 24.75
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Magic-Breaking Divine Arrow",
+    "slug": "magic_breaking_divine_arrow",
+    "legacy_slug": "po_mo_shen_shi",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "himiko_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each stack of [Swiftward] grants self an additional 5% Damage Reduction and Overdrive Damage Reduction. Gains 8 stacks of [Swiftward] at the start of battle. Gains 3 extra stacks of [Swiftward] when an enemy Luminary or Wyrm dies."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When [Amaterasu's Divine Arrow] consumes HP, removes [Next Overdrive Energy Cost Increased] from self and gains 5s of control immunity and 3 stacks of {awakening}; its other effects instead increase own Physical Defense Ignore by 28% for 10s."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Demon-Sealing Arrow] base damage increased by 20%, and it also deals true damage equal to 8% of the target's Max HP (up to 120% of own Attack; doubled for the enhanced version). When casting [Demon-Sealing Arrow], fires an extra Demon-Sealing Arrow at 1 random enemy with {binding}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each stack of [Swiftward] grants self an additional 6% Damage Reduction and Overdrive Damage Reduction. Gains 8 stacks of [Swiftward] at the start of battle. Gains 3 extra stacks of [Swiftward] when an enemy Luminary or Wyrm dies."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When [Amaterasu's Divine Arrow] consumes HP, removes [Next Overdrive Energy Cost Increased] from self and gains 5s of control immunity and 3 stacks of {awakening}; its other effects instead increase own Physical Defense Ignore by 32% for 10s."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "When [Amaterasu's Divine Arrow] consumes HP, removes [Next Overdrive Energy Cost Increased] from self and gains 5s of control immunity and 3 stacks of {awakening}; its other effects instead increase own Physical Defense Ignore by 40% for 10s."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Each stack of [Swiftward] grants self an additional 8% Damage Reduction and Overdrive Damage Reduction. Gains 8 stacks of [Swiftward] at the start of battle. Gains 3 extra stacks of [Swiftward] when an enemy Luminary or Wyrm dies."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "[Demon-Sealing Arrow] base damage increased by 35%, and it also deals true damage equal to 8% of the target's Max HP (up to 120% of own Attack; doubled for the enhanced version). When casting [Demon-Sealing Arrow], fires an extra Demon-Sealing Arrow at 1 random enemy with {binding}."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Dark Raven's Feather",
+    "slug": "dark_ravens_feather",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "huginn_muninn_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases damage dealt by 75% when attacking targets with higher current HP than self."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "While in the {wild} state, basic attack ricochet count is increased by 4."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Increases damage dealt by basic attack ricochets to 75%."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases damage dealt by 90% when attacking targets with higher current HP than self."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "Increases damage dealt by 105% when attacking targets with higher current HP than self."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Increases damage dealt by 120% when attacking targets with higher current HP than self."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Increases damage dealt by 150% when attacking targets with higher current HP than self."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Increases damage dealt by basic attack ricochets to 100%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6191.15,
+        "growth": 82.5
+      },
+      {
+        "attr": 303,
+        "base": 37146.92,
+        "growth": 495
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3095.58,
+        "growth": 41.25
+      },
+      {
+        "attr": 303,
+        "base": 18573.46,
+        "growth": 24.75
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Flaming Magic Pot",
+    "slug": "flaming_magic_pot",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "ifrit_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each time a skill is cast, consumes 1 stack of {awakening} to increase damage dealt by 27% for the skill's duration. The enhancement conditions for [Firestorm], [Frenzy], and [Endless Flames] are now based on stacks of {awakening} gained rather than held currently. The attack bonus of [Frenzy] can now stack 9 times."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When basic attacks critically hit, has a 60% chance to apply 1 stack of [Flamebrand] to the target."
+      },
+      {
+        "tier": "Peerless",
+        "description": "The damage taken by the same unit when hit by the second and subsequent fireballs of [Hexagram] is increased to 28%."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each time a skill is cast, consumes 1 stack of {awakening} to increase damage dealt by 33% for the skill's duration. The enhancement conditions for [Firestorm], [Frenzy], and [Endless Flames] are now based on stacks of {awakening} gained rather than held currently. The attack bonus of [Frenzy] can now stack 9 times."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When basic attacks critically hit, has a 70% chance to apply 1 stack of [Flamebrand] to the target."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "The damage taken by the same unit when hit by the second and subsequent fireballs of [Hexagram] is increased to 36%."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Each time a skill is cast, consumes 1 stack of {awakening} to increase damage dealt by 45% for the skill's duration. The enhancement conditions for [Firestorm], [Frenzy], and [Endless Flames] are now based on stacks of {awakening} gained rather than held currently. The attack bonus of [Frenzy] can now stack 9 times."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "When basic attacks critically hit, has a 90% chance to apply 1 stack of [Flamebrand] to the target."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 44576.31,
+        "growth": 594
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 22288.15,
+        "growth": 29.7
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Sunpiercer Sheath",
+    "slug": "sunpiercer_sheath",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "jing_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Dispels 1 buff from the target when [Phantom Blade Pursuit] triggers additional damage. If the target has no buffs, additionally inflicts {stun} for 1.5s. This {stun} effect can trigger on the same target only once every 6s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Endless Edge] removes the main target's shield and prevents them from gaining a shield for 9s (regardless of whether they are within the sword formation)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "In battle, increases Crit by 400. [Phantom Blade Pursuit]'s additional damage ignores an extra 15% of the target's Physical Defense if the target doesn't possess any buffs (this damage can exceed the stacking limit of Physical Defense Ignore effects)."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Dispels 1 buff from the target when [Phantom Blade Pursuit] triggers additional damage. If the target has no buffs, additionally inflicts {stun} for 2s. This {stun} effect can trigger on the same target only once every 6s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Endless Edge] removes the main target's shield and prevents them from gaining a shield for 12s (regardless of whether they are within the sword formation)."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "In battle, increases Crit by 480. [Phantom Blade Pursuit]'s additional damage ignores an extra 18% of the target's Physical Defense if the target doesn't possess any buffs (this damage can exceed the stacking limit of Physical Defense Ignore effects)."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Dispels 1 buff from the target when [Phantom Blade Pursuit] triggers additional damage. If the target has no buffs, additionally inflicts {stun} for 3s. This {stun} effect can trigger on the same target only once every 6s."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "In battle, increases Crit by 640. [Phantom Blade Pursuit]'s additional damage ignores an extra 24% of the target's Physical Defense if the target doesn't possess any buffs (this damage can exceed the stacking limit of Physical Defense Ignore effects)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Ringbound Demonblade",
+    "slug": "ringbound_demonblade",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "jormungandr_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "After [Ravaging Maw] deals damage, it can trigger the {punishment} effect. When {punishment} is triggered, the punished target additionally loses 6% of Max HP, lasting until the end of the battle, stacking up to 3 times (does not affect bosses)."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "One second after the battle starts, becomes Untargetable and increases own Attack by 80% for 10s. Each time the {punishment} effect triggers or when gaining a {blessing_buff} status, extends the above effect by 0.5s (only the Attack Boost is effective in 1v1 mode)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "While active, each time an allied Luminary gains a {blessing_buff} status, their next basic attack triggers Ravaging Maw on the target once (the damage source is considered Jormungandr)."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "After [Ravaging Maw] deals damage, it can trigger the {punishment} effect. When {punishment} is triggered, the punished target additionally loses 7.5% of Max HP, lasting until the end of the battle, stacking up to 3 times (does not affect bosses)."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "One second after the battle starts, becomes Untargetable and increases own Attack by 100% for 10s. Each time the {punishment} effect triggers or when gaining a {blessing_buff} status, extends the above effect by 0.5s (only the Attack Boost is effective in 1v1 mode)."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "After [Ravaging Maw] deals damage, it can trigger the {punishment} effect. When {punishment} is triggered, the punished target additionally loses 9% of Max HP, lasting until the end of the battle, stacking up to 3 times (does not affect bosses)."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "One second after the battle starts, becomes Untargetable and increases own Attack by 140% for 10s. Each time the {punishment} effect triggers or when gaining a {blessing_buff} status, extends the above effect by 0.5s (only the Attack Boost is effective in 1v1 mode)."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "After [Ravaging Maw] deals damage, it can trigger the {punishment} effect. When {punishment} is triggered, the punished target additionally loses 12% of Max HP, lasting until the end of the battle, stacking up to 3 times (does not affect bosses)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Embrace of Rebirth",
+    "slug": "embrace_of_rebirth",
+    "legacy_slug": "xin_sheng_zhi_yong",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "lilith_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "After casting [Shadowblade Dance], becomes untargetable for 3s. Chance to apply [Echo of Pain] increased by 30%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When applying [Echo of Pain], additionally steals 0.5s of the target's Overdrive cooldown and 2.4% of their Physical and Magic Defense (no effect on Bosses) for 8s, stacking up to 5 times."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Song of Extinction] can trigger {punishment}. When triggering {punishment}, reduces the target's HP by 4%, stacking up to 10 times. When entering or exiting the {wild} state, applies [Next Overdrive Energy Cost +1] to all enemy Luminaries."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "After casting [Shadowblade Dance], becomes untargetable for 3.5s. Chance to apply [Echo of Pain] increased by 30%."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When applying [Echo of Pain], additionally steals 0.5s of the target's Overdrive cooldown and 2.8% of their Physical and Magic Defense (does not work on Bosses) for 8s, stacking up to 5 times."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "After casting [Shadowblade Dance], becomes untargetable for 4s. The chance to apply [Echo of Pain] is increased by 30%."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "When applying [Echo of Pain], additionally steals 0.5s of the target's Overdrive cooldown and 3.6% of its Physical Defense and Magic Defense (does not work on Bosses) for 8s, stacking up to 5 times."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "[Song of Extinction] can trigger {punishment}. When triggering {punishment}, reduces the target's HP by 6%, stacking up to 10 times. When entering or exiting the {wild} state, applies [Next Overdrive Energy Cost +1] to all enemy Luminaries."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Horned Helm of Trickery",
+    "slug": "horned_helm_of_trickery",
+    "legacy_slug": "gui_ji_jiao_kui",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "loki_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases own Rage recovery efficiency by 30%. Targets marked by [Curse Blast] have their Physical Defense, Magic Defense, and Healing Received reduced by 45%. Increases own Penetration by {deathrattle} stacks × Attack on entry × 0.3%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Can trigger [Master of Deception] one additional time when taking fatal damage for the first time. Each time [Master of Deception] triggers, removes own [Next Overdrive Energy Cost Up] effect. Each time a mirror image is created, permanently increases own Overdrive Bonus Damage and Overdrive Damage Reduction by 20%, stacking up to 10 times."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Mirror Image basic attacks also deal True Damage equal to 20% of its Attack. Enhanced [Curse Blast] also dispels the target's Shield, enhanced [Otherworldly Twin] can hit untargetable units, and enhanced [Soul Chain] also applies {buff_block}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases own Rage recovery efficiency by 35%. Targets marked by [Curse Blast] have their Physical Defense, Magic Defense, and healing received reduced by 50%. Increases own Penetration by {deathrattle} stacks × Attack on entry × 0.3%."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "The first time taking fatal damage, can trigger [Master of Deception] one additional time. Each time [Master of Deception] triggers, removes own [Next Overdrive Energy Cost Up] effect. Each time a mirror image is created, permanently increases own Overdrive Damage Boost and Overdrive Damage Reduction by 24%, stacking up to 10 times."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Increases own Rage regeneration by 40%. Targets marked by [Curse Blast] have their Physical and Magic Defense and healing received reduced by 55%. Increases own Penetration by {deathrattle} stacks × Attack at deployment × 0.3%."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Can trigger [Master of Deception] one additional time upon taking fatal damage for the first time. Each time [Master of Deception] triggers, removes own [Next Overdrive Energy Cost Up] effect. Each time a mirror image is created, permanently increases own Overdrive Damage Boost and Overdrive Damage Reduction by 32%, stacking up to 10 times."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Increases own Rage recovery efficiency by 50%. Targets marked by [Curse Blast] have their Physical Defense, Magic Defense, and Healing Received reduced by 65%. Increases own Penetration by {deathrattle} stacks × Attack on entry × 0.3%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6934.09,
+        "growth": 92.4
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Serpent God's Warblade",
+    "slug": "serpent_gods_warblade",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "marylis_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Deals additional physical damage equal to 14% of the target's lost HP whenever dealing physical damage (up to a maximum of 280% of own Attack)."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "The skill type of [Blade Dance] changes to [Basic Attack], and in this battle, each time [Blade Dance] is cast, increases Attack, Physical Defense, and Magic Defense by 3%, stacking up to 20 times."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When HP is above 50%, [Blade Dance] grants 32% Bonus Damage. When HP is below 50%, [Blade Dance] grants 32% Lifesteal."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Deals additional physical damage equal to 17% of the target's lost HP whenever dealing physical damage (up to a maximum of 340% of own Attack)."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "The skill type of [Blade Dance] changes to [Basic Attack], and in this battle, each time [Blade Dance] is cast, increases Attack, Physical Defense, and Magic Defense by 3.6%, stacking up to 20 times."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "When HP is above 50%, [Blade Dance] grants 44% Bonus Damage. When HP is below 50%, [Blade Dance] grants 44% Lifesteal."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Deals additional physical damage equal to 23% of the target's lost HP whenever dealing physical damage (up to a maximum of 460% of own Attack)."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "The skill type of [Blade Dance] changes to [Basic Attack], and in this battle, each time [Blade Dance] is cast, increases Attack, Physical Defense, and Magic Defense by 4.8%, stacking up to 20 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 303,
+        "base": 44576.31,
+        "growth": 594
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 303,
+        "base": 22288.15,
+        "growth": 29.7
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Flask of the Well of Wisdom",
+    "slug": "flask_of_the_well_of_wisdom",
+    "legacy_slug": "zhi_hui_zhi_jing_shui_ping",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "mimir_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 15%. Each time this unit enters the {grace} status, gains 2s of control immunity and dispels three types of debuffs."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Gains 1 stack of [Shield of Wisdom] each time self casts [Timewheel] or consumes {awakening}. Each hit of the enhanced [Timewheel] deals additional true damage equal to 5% of the target's Max HP (up to 75% of own Attack)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Each stack of [Shield of Wisdom] grants the target an additional 3% Bonus Damage and Damage Reduction. Each time this unit gains a stack of [Shield of Wisdom], a random other allied Luminary also gains a stack."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 18%. Each time self enters the {grace} state, becomes immune to control for 2s and dispels 3 debuffs."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 21%. Each time self enters the {grace} status, gains control immunity for 2s and dispels three types of debuffs."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Each stack of [Shield of Wisdom] grants the target an additional 4% Bonus Damage and Damage Reduction. Each time self gains a stack of [Shield of Wisdom], another random allied Luminary also gains a stack."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 27%. Each time this unit enters the {grace} status, gains 2s of control immunity and dispels three types of debuffs."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Each stack of [Shield of Wisdom] grants the target an additional 6% Bonus Damage and Damage Reduction. Each time self gains a stack of [Shield of Wisdom], 1 random other allied Luminary also gains a stack."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5695.86,
+        "growth": 75.9
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2847.93,
+        "growth": 37.95
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Reins of the Undead Warhorse",
+    "slug": "reins_of_the_undead_warhorse",
+    "legacy_slug": "wang_ling_zhan_ma_de_jiang_sheng",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "mordred_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each time [Soul Sacrifice Annihilation] is cast, permanently increases Overdrive Damage by 50%. After dealing damage with a skill to a target without buffs, inflicts {chill} on the target."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "After an ally triggers {elemental_reaction}, reduces [Soul Sacrifice Annihilation] cooldown by 2s and reduces own next Overdrive Energy Cost by 1. Triggers at most once every 3s."
+      },
+      {
+        "tier": "Peerless",
+        "description": "After the battle starts, gains 10 stacks of {deathrattle}. Damage dealt ignores 25% of Magic Defense. When taking fatal damage for the first time, immediately casts [Soul Sacrifice Annihilation], and HP will not drop below 1."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each time [Soul Sacrifice Annihilation] is cast, permanently increases Overdrive Damage by 60%. After dealing damage with a skill to a target without buffs, inflicts {chill} on the target."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "After an ally triggers {elemental_reaction}, reduces [Soul Sacrifice Annihilation] cooldown by 2.5s and reduces own next Overdrive Energy Cost by 1. Triggers at most once every 3s."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Each time [Soul Sacrifice Annihilation] is cast, permanently increases Overdrive Damage by 70%. After dealing damage with a skill to a target without buffs, inflicts {chill} on the target."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "After an ally triggers {elemental_reaction}, reduces [Soul Sacrifice Annihilation] cooldown by 3.5s and reduces own next Overdrive Energy Cost by 1. Triggers at most once every 3s."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Each time [Soul Sacrifice Annihilation] is cast, permanently increases Overdrive Damage by 90%. After dealing damage with a skill to a target without buffs, inflicts {chill} on the target."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5695.86,
+        "growth": 75.9
+      },
+      {
+        "attr": 303,
+        "base": 52005.69,
+        "growth": 693
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2847.93,
+        "growth": 37.95
+      },
+      {
+        "attr": 303,
+        "base": 26002.85,
+        "growth": 34.65
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Great Hat of the Stars",
+    "slug": "great_hat_of_the_stars",
+    "legacy_slug": "qun_xing_da_mao",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "morgana_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When consuming [Elemental Alchemy], additionally applies 1 random {stat_debuff} to 2 random enemies (Luminaries first)."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Phantom Star of the Tides] additionally prevents units it hits from gaining [Next Overdrive Energy Cost Reduced] for 2.5s. During [Elemental Symphony], becomes immune to control and casts [Phantom Star of the Tides] on 1 random unit (Luminaries first) every second."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Removes the trigger limit of [Elemental Alchemy]'s Level 4 effect. When it restores Overdrive points, fires a missile at every ally, restoring HP equal to 25% of own Max HP and permanently increasing their Bonus Damage by 10%, stacking up to 12 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When consuming [Elemental Alchemy], additionally applies 1 random {stat_debuff} to 3 random enemies (Luminaries first)."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Phantom Star of the Tides] additionally prevents units it hits from gaining [Next Overdrive Energy Cost Reduced] for 3.5s. During [Elemental Symphony], becomes immune to control and casts [Phantom Star of the Tides] on 1 random unit (Luminaries first) every second."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Removes the trigger limit of [Elemental Alchemy]'s Level 4 effect. When it restores Overdrive points, fires a missile at every ally, restoring HP equal to 25% of own Max HP and permanently increasing their Bonus Damage by 12%, stacking up to 12 times."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "[Phantom Star of the Tides] additionally prevents units it hits from gaining [Next Overdrive Energy Cost Reduced] for 5s. During [Elemental Symphony], becomes immune to control and casts [Phantom Star of the Tides] on 1 random unit (Luminaries first) every second."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Removes the trigger limit of [Elemental Alchemy]'s Level 4 effect. When it restores Overdrive points, fires a missile at every ally, restoring HP equal to 25% of own Max HP and permanently increasing their Bonus Damage by 16%, stacking up to 12 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Crimson Venom Blossom",
+    "slug": "crimson_venom_blossom",
+    "legacy_slug": "xing_hong_du_rui",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "ningrose_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 15%. [Death Lash] can trigger {punishment}. When {punishment} is triggered, additionally inflicts {buff_block} on the target."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "At the start of battle, inflicts {withering_thorn} on the enemy Luminary or Wyrm with the highest Attack in the same column. Damage dealt by {withering_thorn} is increased by 100%. Targets afflicted with {withering_thorn} have their Bonus Damage reduced by 80%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Corrupted Javelin] deals additional true damage equal to 200% of the target's Attack to targets without buffs (up to 400% of own Attack). Each time [Corrupted Javelin] is cast, increases own Attack by 30% for 10s. Stacks up to 3 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 18%. [Death Lash] can trigger {punishment}. When {punishment} is triggered, additionally inflicts {buff_block} on the target."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 21%. [Death Lash] can trigger {punishment}. When {punishment} is triggered, additionally inflicts {buff_block} on the target."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "[Corrupted Javelin] deals additional true damage equal to 200% of the target's Attack to targets without buffs (up to 400% of own Attack). Each time [Corrupted Javelin] is cast, increases own Attack by 36% for 10s. Stacks up to 3 times."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "[Corrupted Javelin] deals additional true damage equal to 200% of the target's Attack to targets without buffs (up to 400% of own Attack). Each time [Corrupted Javelin] is cast, increases own Attack by 48% for 10s. Stacks up to 3 times."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Increases own Physical Defense Ignore by 27%. [Death Lash] can trigger {punishment}. When {punishment} is triggered, additionally inflicts {buff_block} on the target."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 47052.77,
+        "growth": 627
+      },
+      {
+        "attr": 403,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 23526.38,
+        "growth": 31.35
+      },
+      {
+        "attr": 403,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Holy Sword Fragment",
+    "slug": "holy_sword_fragment",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "ophelia_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "At the start of battle, applies {sanctuary} to all allied units of the same faction, and increases Magic Defense of all allies by 20%, lasting 12s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When carries {sanctuary}, gains Immunity to the [Next Overdrive Cost Up] effect. When applying {sanctuary} to an ally Luminary in the {grace} Status, additionally clears their [Next Overdrive Cost Up] effect."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Each time {sanctuary} is granted, provides a shield equal to 30% of own Max HP (can only trigger once every 3s), lasting for 6s, and additionally grants {magic_defense_up} to the {sanctuary} target."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "At the start of battle, applies {sanctuary} to all allied units of the same faction, and increases Magic Defense of all allies by 30%, lasting 12s."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "Each time {sanctuary} is granted, provides a shield equal to 36% of own Max HP (can only trigger once every 3s), lasting for 6s, and additionally grants {magic_defense_up} to the {sanctuary} target."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "At the start of battle, applies {sanctuary} to all allied units of the same faction, and increases Magic Defense of all allies by 40%, lasting 12s."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "At the start of battle, applies {sanctuary} to all allied units of the same faction, and increases Magic Defense of all allies by 60%, lasting 12s."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Each time {sanctuary} is granted, provides a shield equal to 48% of own Max HP (can only trigger once every 3s), lasting for 6s, and additionally grants {magic_defense_up} to the {sanctuary} target."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Artemis's Sorrow",
+    "slug": "artemiss_sorrow",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "orion_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "While in the [Full Focus] state, reduces Crit by 1,500, increases Attack Speed by 200%, and Attack by 50%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Extends the duration of the [Magicrystal Arrow] {stun} effect to 7s and extends the time for continuously attacking the target and increasing own attack range to 20s."
+      },
+      {
+        "tier": "Peerless",
+        "description": "While in the [Full Focus] state, Arrow Gust can deal damage to targets in the Untargetable status (but will not prioritize targets in the Untargetable status). Each basic attack release increases the damage taken by the current target from Arrow Gust by 15%, up to 300%. This effect resets upon exiting the [Full Focus] state."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "While in the [Full Focus] state, reduces Crit by 1,500, increases Attack Speed by 240%, and Attack by 60%."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "While in the [Full Focus] state, reduces Crit by 1,500, increases Attack Speed by 280%, and Attack by 70%."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "Extends the duration of the [Magicrystal Arrow] {stun} effect to 8s and extends the time for continuously attacking the target and increasing own attack range to 30s."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "While in the [Full Focus] state, reduces Crit by 1,500, increases Attack Speed by 360%, and Attack by 90%."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "While in the [Full Focus] state, Arrow Gust can deal damage to targets in the Untargetable status (but will not prioritize targets in the Untargetable status). Each basic attack release increases the damage taken by the current target from Arrow Gust by 20%, up to 400%. This effect resets upon exiting the [Full Focus] state."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Axe of Judgment",
+    "slug": "axe_of_judgment",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "pompey_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When attacked by an enemy unit affected by {commanders_intimidation}, reduces damage by 50% of own Attack multiplied by the target's {commanders_intimidation} stacks."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "At the start of battle, applies 2 stacks of {commanders_intimidation} to all enemy Luminaries. This effect can trigger {punishment}, and when {punishment} is triggered, applies an additional 3 stacks of {commanders_intimidation}. Whenever an enemy with 5 stacks of {commanders_intimidation} dies, this effect is triggered again."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When any enemy reaches 5 stacks of {commanders_intimidation}, applies a 5-second {taunt} to them. (Can trigger only once per target every 10s.)"
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When attacked by an enemy unit affected by {commanders_intimidation}, reduces damage by 60% of own Attack multiplied by the target's {commanders_intimidation} stacks."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "When any enemy reaches 5 stacks of {commanders_intimidation}, applies a 6-second {taunt} to them. (Can trigger only once per target every 10s.)"
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "When attacked by an enemy unit affected by {commanders_intimidation}, reduces damage by 70% of own Attack multiplied by the target's {commanders_intimidation} stacks."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "When any enemy reaches 5 stacks of {commanders_intimidation}, applies a 8-second {taunt} to them. (Can trigger only once per target every 10s.)"
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "When attacked by an enemy unit affected by {commanders_intimidation}, reduces damage by 90% of own Attack multiplied by the target's {commanders_intimidation} stacks."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 61911.54,
+        "growth": 825
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1609.7,
+        "growth": 21.45
+      },
+      {
+        "attr": 303,
+        "base": 30955.77,
+        "growth": 41.25
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Trident of the Seven Seas",
+    "slug": "trident_of_the_seven_seas",
+    "legacy_slug": "qi_hai_shen_ji",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "poseidon_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each time an ally triggers {punishment}, gains 1 Energy. Each point of Energy increases own Magic Defense Ignore by an additional 6%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Frost Barrier] can trigger 1 more time (cannot affect the same target more than once). After battle starts, casts [Ice Age] 1 additional time every 12s. After each cast, [Ice Age] damage is increased by 25% (up to 400%)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Each time [Frost Barrier] is triggered, unleashes a tidal wave across a massive area ahead, dealing true damage equal to 30% of their current HP (up to 1500% of own Attack) to all enemies caught in it. Triggers at most once every 2s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each time an ally triggers {punishment}, gains 1 Energy. Each point of Energy increases own Magic Defense Ignore by an additional 7%."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Frost Barrier] can trigger 1 more time (cannot affect the same target more than once). After battle starts, casts [Ice Age] 1 additional time every 12s. After each cast, [Ice Age] damage is increased by 30% (up to 400%)."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Each time an ally triggers {punishment}, gains 1 Energy. Each point of Energy increases own Magic Defense Ignore by an additional 8%."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "Each time [Frost Barrier] is triggered, unleashes a tidal wave across a massive area ahead, dealing true damage equal to 40% of their current HP (up to 2000% of own Attack) to all enemies caught in it. Triggers at most once every 2s."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "[Frost Barrier] can trigger 1 more time (cannot affect the same target more than once). After battle starts, casts [Ice Age] 1 additional time every 12s. After each cast, [Ice Age] damage is increased by 40% (up to 400%)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6934.09,
+        "growth": 92.4
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Ganryu Blade",
+    "slug": "ganryu_blade",
+    "legacy_slug": "yan_liu_qie",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "rin_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "At the start of battle, gains {fervor} and increases Dodge by 600. When this unit or its [Swordsmanship Clone] deals damage with [Twin Heaven Shadowfall], applies [Twin Heaven Sigil]."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When summoning a [Swordsmanship Clone], grants the caster and the clone {attack_speed_up}, and additionally reduces Crit Resist by 500 and Overdrive Damage Reduction by 40% for enemies within a large circular area around the clone for 8s."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Upon spawning, [Swordsmanship Clone] gains 8 stacks of {deathrattle} and 60% Bonus Damage and Damage Reduction."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Ultimate",
+        "description": "When summoning a [Swordsmanship Clone], grants the caster and the clone {attack_speed_up}, and additionally reduces Crit Resist by 600 and Overdrive Damage Reduction by 40% for enemies within a large circular area around the clone for 8s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When summoning a [Swordsmanship Clone], grants the caster and the clone {attack_speed_up}, and additionally reduces Crit Resist by 700 and Overdrive Damage Reduction by 40% for enemies within a large circular area around the clone for 8s."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "Upon spawning, [Swordsmanship Clone] gains 10 stacks of {deathrattle} and 60% Bonus Damage and Damage Reduction."
+      },
+      {
+        "level": 5,
+        "tier": "Peerless",
+        "description": "Upon spawning, [Swordsmanship Clone] gains 15 stacks of {deathrattle} and 60% Bonus Damage and Damage Reduction."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "When summoning a [Swordsmanship Clone], grants the caster and the clone {attack_speed_up}, and additionally reduces Crit Resist by 900 and Overdrive Damage Reduction by 40% for enemies within a large circular area around the clone for 8s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 303,
+        "base": 56958.62,
+        "growth": 759
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4209.98,
+        "growth": 56.1
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 303,
+        "base": 28479.31,
+        "growth": 37.95
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2104.99,
+        "growth": 28.05
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Robe of Seven Veils",
+    "slug": "robe_of_seven_veils",
+    "legacy_slug": "qi_zhong_sha_yi",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "salome_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "At the start of battle, increases the Dodge of all allied Luminaries and Wyrms by 900, lasting 12s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "While on the battlefield, whenever an enemy is inflicted with {charm}, additionally applies {attack_boost}, {attack_speed_up}, and {damage_reduction_down} to it. After {charm} ends, dispels 2 buffs from the target."
+      },
+      {
+        "tier": "Peerless",
+        "description": "In battle, when successfully dodging damage, permanently increases own Crit Resist by 110. Stacks up to 10 times. While on the battlefield, whenever an enemy buff is dispelled, reduces the target's Crit by 160 for 12s. Stacks up to 6 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "At the start of battle, increases the Dodge of all allied Luminaries and Wyrms by 1000, lasting 12s."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "In battle, when successfully dodging damage, permanently increases own Crit Resist by 120. Stacks up to 10 times. While on the battlefield, whenever an enemy buff is dispelled, reduces the target's Crit by 170 for 12s. Stacks up to 6 times."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "In battle, when successfully dodging damage, permanently increases own Crit Resist by 130. Stacks up to 10 times. While on the battlefield, whenever an enemy buff is dispelled, reduces the target's Crit by 180 for 12s. Stacks up to 6 times."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "At the start of battle, increases the Dodge of all allied Luminaries and Wyrms by 1200, lasting 12s."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "In battle, when successfully dodging damage, permanently increases own Crit Resist by 150. Stacks up to 10 times. While on the battlefield, whenever an enemy buff is dispelled, reduces the target's Crit by 200 for 12s. Stacks up to 6 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4209.98,
+        "growth": 56.1
+      },
+      {
+        "attr": 303,
+        "base": 56958.62,
+        "growth": 759
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2104.99,
+        "growth": 28.05
+      },
+      {
+        "attr": 303,
+        "base": 28479.31,
+        "growth": 37.95
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Night Tale Lamp",
+    "slug": "night_tale_lamp",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "scheherazade_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "[Wish Granted] The chance to apply {morale} and {fervor} is increased to 30%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Blessed Boon] Additionally targets one allied Luminary with the highest Attack, excluding self, and applies an additional shield equal to 25% of own Max HP for 8s. Can stack up to 3 times."
+      },
+      {
+        "tier": "Peerless",
+        "description": "For each {blessing_buff} status on an allied Luminary, increases their Shield Efficiency and Overdrive Damage Boost by 25%."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "[Wish Granted] The chance to apply {morale} and {fervor} is increased to 35%."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "For each {blessing_buff} status on an allied Luminary, increases their Shield Efficiency and Overdrive Damage Boost by 30%."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "For each {blessing_buff} status on an allied Luminary, increases their Shield Efficiency and Overdrive Damage Boost by 35%."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "[Wish Granted] The chance to apply {morale} and {fervor} is increased to 45%."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "[Blessed Boon] Additionally targets one allied Luminary with the highest Attack, excluding self, and applies an additional shield equal to 35% of own Max HP for 8s. Can stack up to 3 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 64388,
+        "growth": 858
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1485.88,
+        "growth": 19.8
+      },
+      {
+        "attr": 303,
+        "base": 32194,
+        "growth": 42.9
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Ring City Insignia",
+    "slug": "ring_city_insignia",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "spimo_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Whenever an ally summons a {summon}, gains 2 stacks of {deathrattle} and restores 0.5 Overdrive Points to all allies."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "For every 10% Attack Speed bonus, increases own Damage Reduction by 6%. [Frenzied Night Ring] also grants {bonus_damage_up} and {damage_reduction_up} to allies within range and all allied summons on the battlefield."
+      },
+      {
+        "tier": "Peerless",
+        "description": "While on the battlefield, whenever an ally is defeated, all remaining allies permanently gain 2.5% Bonus Damage and Damage Reduction. If the defeated ally is a Luminary, this bonus gains 5 additional stacks. Stacks up to 20 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Whenever an ally summons a {summon}, gains 2 stacks of {deathrattle} and restores 0.6 Overdrive Points to all allies."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "While on the battlefield, whenever an ally is defeated, all remaining allies permanently gain 3% Bonus Damage and Damage Reduction. If the defeated ally is a Luminary, this bonus gains 5 additional stacks. Stacks up to 20 times."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "For every 10% Attack Speed bonus, increases own Damage Reduction by 8%. [Frenzied Night Ring] also grants {bonus_damage_up} and {damage_reduction_up} to allies within range and all allied summons on the battlefield."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Whenever an ally summons a {summon}, gains 2 stacks of {deathrattle} and restores 0.8 Overdrive Points to all allies."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "While on the battlefield, whenever an ally is defeated, all remaining allies permanently gain 4% Bonus Damage and Damage Reduction. If the defeated ally is a Luminary, this bonus gains 5 additional stacks. Stacks up to 20 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 64388,
+        "growth": 858
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1485.88,
+        "growth": 19.8
+      },
+      {
+        "attr": 303,
+        "base": 32194,
+        "growth": 42.9
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Spirit Elixir Flask",
+    "slug": "spirit_elixir_flask",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "talos_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "While in the {wild} state, Attack increases by 40% and damage dealt ignores 15% of the target's Magic Defense."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Directive: Shield] Additionally targets the allied Luminary with the highest Attack, excluding self. When the shield of [Directive: Shield] is shattered, restores 1 Overdrive Point to your team."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Directive: Recharge] Additionally targets the allied Luminary with the highest Attack, excluding self, and permanently increases the target's Attack by 15%, stacking up to 4 times."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "While in the {wild} state, Attack increases by 40% and damage dealt ignores 18% of the target's Magic Defense."
+      },
+      {
+        "level": 3,
+        "tier": "Excellence",
+        "description": "While in the {wild} state, Attack increases by 40% and damage dealt ignores 21% of the target's Magic Defense."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "[Directive: Recharge] Additionally targets the allied Luminary with the highest Attack, excluding self, and permanently increases the target's Attack by 20%, stacking up to 4 times."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "While in the {wild} state, Attack increases by 40% and damage dealt ignores 27% of the target's Magic Defense."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "[Directive: Recharge] Additionally targets the allied Luminary with the highest Attack, excluding self, and permanently increases the target's Attack by 30%, stacking up to 4 times."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5943.51,
+        "growth": 79.2
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Thunderforged Divine Weapon",
+    "slug": "thunderforged_divine_weapon",
+    "legacy_slug": "lei_zhu_shen_bing",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "thor_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "[Thunder Goddess's Mark] application chance increased to 100%, and its detonation damage increased by 60%. When [Thunder Prison Judgment] detonates [Thunder Goddess's Mark] while in the {grace} state, the damage counts as Overdrive damage, and the {grace} state ends after the skill."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Each time self applies [Thunder Goddess's Mark], permanently increases own Damage Reduction, Physical and Magic Defense, and Magic Defense Ignore by 4.5%, stacking up to 10 times (the defense-ignore effect can exceed the stacking cap, up to 45%). [Thunder Prison Judgment] gains a pull effect."
+      },
+      {
+        "tier": "Peerless",
+        "description": "The first time self takes fatal damage, becomes immune to damage for 5s and restores all own HP, then calls down lightning on all enemies (including untargetable ones), dealing true damage equal to 50% of their current HP (up to 2500% of own Attack) and applying {paralysis} for 5s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Ultimate",
+        "description": "Each time self applies [Thunder Goddess's Mark], permanently increases own Damage Reduction, Physical and Magic Defense, and Magic Defense Ignore by 5.5%, stacking up to 10 times (the defense-ignore effect can exceed the stacking cap, up to 55%). [Thunder Prison Judgment] gains a pull effect."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "The first time self takes fatal damage, becomes immune to damage for 5s and restores all own HP, then calls down lightning on all enemies (including untargetable ones), dealing true damage equal to 60% of their current HP (up to 3000% of own Attack) and applying {paralysis} for 5s."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "[Thunder Goddess's Mark] application chance increased to 100%, and its detonation damage increased by 100%. When [Thunder Prison Judgment] detonates [Thunder Goddess's Mark] while in the {grace} state, the damage counts as Overdrive damage, and the {grace} state ends after the skill."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Each time self applies [Thunder Goddess's Mark], permanently increases own Damage Reduction, Physical and Magic Defense, and Magic Defense Ignore by 7%, stacking up to 10 times (the defense-ignore effect can exceed the stacking cap, up to 70%). [Thunder Prison Judgment] gains a pull effect."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "The first time self takes fatal damage, becomes immune to damage for 5s and restores all own HP, then calls down lightning on all enemies (including untargetable ones), dealing true damage equal to 80% of their current HP (up to 4000% of own Attack) and applying {paralysis} for 5s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 54482.15,
+        "growth": 726
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 27241.08,
+        "growth": 36.3
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Love Potion",
+    "slug": "love_potion",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "titania_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Each time the Dispel effect of [Redemption] is triggered, additionally grants the target {magic_defense_up} and increases their Healing Received by 10% for 6s. Cannot stack."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Meteorfall] additionally reduces the target's Magic Damage by 48% for 6s after each hit."
+      },
+      {
+        "tier": "Peerless",
+        "description": "[Redemption] now dispels all debuffs from the target."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Each time the Dispel effect of [Redemption] is triggered, additionally grants the target {magic_defense_up} and increases their Healing Received by 20% for 6s. Cannot stack."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Meteorfall] additionally reduces the target's Magic Damage by 60% for 6s after each hit."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "Each time the Dispel effect of [Redemption] is triggered, additionally grants the target {magic_defense_up} and increases their Healing Received by 30% for 6s. Cannot stack."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "[Meteorfall] additionally reduces the target's Magic Damage by 84% for 6s after each hit."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "Each time the Dispel effect of [Redemption] is triggered, additionally grants the target {magic_defense_up} and increases their Healing Received by 50% for 6s. Cannot stack."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 64388,
+        "growth": 858
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1485.88,
+        "growth": 19.8
+      },
+      {
+        "attr": 303,
+        "base": 32194,
+        "growth": 42.9
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Cleaving Magic Blade",
+    "slug": "cleaving_magic_blade",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "tyrfing_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When the total amount of HP restored reaches 80% of Max HP, immediately reduces the Energy Cost of the next Overdrive by 10 and steals 20% Healing Received from all enemy Luminaries and Wyrms until the end of the battle. (Triggers only once per battle.)"
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When dealing damage, for every 10% own Healing Received exceeds the target's, increases own Bonus Damage by 10% and Crit Damage by 15%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When HP falls below 50%, increases Physical Defense and Magic Defense by 80% and Healing received by 80%."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When the total amount of HP restored reaches 80% of Max HP, immediately reduces the Energy Cost of the next Overdrive by 10 and steals 25% Healing Received from all enemy Luminaries and Wyrms until the end of the battle. (Triggers only once per battle.)"
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When dealing damage, for every 10% own Healing Received exceeds the target's, increases own Bonus Damage by 12% and Crit Damage by 18%."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "When HP falls below 50%, increases Physical Defense and Magic Defense by 100% and Healing received by 100%."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "When the total amount of HP restored reaches 80% of Max HP, immediately reduces the Energy Cost of the next Overdrive by 10 and steals 35% Healing Received from all enemy Luminaries and Wyrms until the end of the battle. (Triggers only once per battle.)"
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "When dealing damage, for every 10% own Healing Received exceeds the target's, increases own Bonus Damage by 16% and Crit Damage by 24%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 5200.57,
+        "growth": 69.3
+      },
+      {
+        "attr": 503,
+        "base": 5200.57,
+        "growth": 69.3
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2600.28,
+        "growth": 34.65
+      },
+      {
+        "attr": 503,
+        "base": 2600.28,
+        "growth": 34.65
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Cradle of the Love Goddess",
+    "slug": "cradle_of_the_love_goddess",
+    "legacy_slug": "ai_shen_yao_lan",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "venus_ssr_ex",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "[Siren Strings] inflicts {chill}. For 5s after [Bewitchment] triggers, gains Control Immunity and immunity to the [Next Overdrive Cost Up] effect."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "After an allied Luminary enters the {wild} state, that Luminary gains Control Immunity for 4s, and own [Heavensong] cooldown is reduced by 3s. While an allied Luminary with {divine_melody} is in the {wild} state, their Max HP is increased by 21%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When the HP of an allied Luminary or Wyrm falls below 25%, triggers {equalize} to even out the HP of all allies, then restores HP to all allies equal to 25% of each unit's Max HP and increases their Bonus Damage and Damage Reduction by 30% for 8s. Triggers at most once every 30s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Ultimate",
+        "description": "After an allied Luminary enters the {wild} state, that Luminary gains Control Immunity for 4s, and own [Heavensong] cooldown is reduced by 3s. While an allied Luminary with {divine_melody} is in the {wild} state, their Max HP is increased by 24%."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "When the HP of an allied Luminary or Wyrm falls below 25%, triggers {equalize} to even out the HP of all allies, then restores HP to all allies equal to 30% of each unit's Max HP and increases their Bonus Damage and Damage Reduction by 30% for 8s. Triggers at most once every 30s."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "[Siren Strings] inflicts {chill}. For 8s after [Bewitchment] triggers, gains Control Immunity and immunity to the [Next Overdrive Cost Up] effect."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "After an allied Luminary enters the {wild} state, that Luminary gains Control Immunity for 4s, and own [Heavensong] cooldown is reduced by 3s. While an allied Luminary with {divine_melody} is in the {wild} state, their Max HP is increased by 30%."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "When the HP of an allied Luminary or Wyrm falls below 25%, triggers {equalize} to even out the HP of all allies, then restores HP to all allies equal to 40% of each unit's Max HP and increases their Bonus Damage and Damage Reduction by 30% for 8s. Triggers at most once every 30s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 2971.75,
+        "growth": 39.6
+      },
+      {
+        "attr": 303,
+        "base": 79246.77,
+        "growth": 1056
+      },
+      {
+        "attr": 403,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 503,
+        "base": 5448.22,
+        "growth": 72.6
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 1485.88,
+        "growth": 19.8
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 52.8
+      },
+      {
+        "attr": 403,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 503,
+        "base": 2724.11,
+        "growth": 36.3
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Vermilion Bird Feather Fan",
+    "slug": "vermilion_bird_feather_fan",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases Bonus Damage of self-cast AoE skills by 28%. The base chance for {ignite} applied by [Flameshadow Rune] and [Nirvanic Rebirth] increases to 75%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "When at full Energy, each time an ally triggers {elemental_reaction}, the skill damage multiplier of the next [Nirvanic Rebirth] is additionally increased by 3%, up to 90%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When the [Nirvanic Rebirth] damage increase granted by the [Extreme] upgrade reaches its maximum value, manually triggers the damage effect of [Nirvanic Rebirth]. This activation does not consume Energy and is independent of the skill's cooldown."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Ultimate",
+        "description": "When at full Energy, each time an ally triggers {elemental_reaction}, the skill damage multiplier of the next [Nirvanic Rebirth] is additionally increased by 3.6%, up to 108%."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "When at full Energy, each time an ally triggers {elemental_reaction}, the skill damage multiplier of the next [Nirvanic Rebirth] is additionally increased by 4.2%, up to 126%."
+      },
+      {
+        "level": 4,
+        "tier": "Ultimate",
+        "description": "When at full Energy, each time an ally triggers {elemental_reaction}, the skill damage multiplier of the next [Nirvanic Rebirth] is additionally increased by 4.8%, up to 144%."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Increases Bonus Damage of self-cast AoE skills by 35%. The base chance for {ignite} applied by [Flameshadow Rune] and [Nirvanic Rebirth] increases to 100%."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "When at full Energy, each time an ally triggers {elemental_reaction}, the skill damage multiplier of the next [Nirvanic Rebirth] is additionally increased by 6%, up to 180%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 303,
+        "base": 44576.31,
+        "growth": 594
+      },
+      {
+        "attr": 403,
+        "base": 4952.92,
+        "growth": 66
+      },
+      {
+        "attr": 503,
+        "base": 4952.92,
+        "growth": 66
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 303,
+        "base": 22288.15,
+        "growth": 29.7
+      },
+      {
+        "attr": 403,
+        "base": 2476.46,
+        "growth": 33
+      },
+      {
+        "attr": 503,
+        "base": 2476.46,
+        "growth": 33
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Broken Steel Scabbard",
+    "slug": "broken_steel_scabbard",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "vivienne_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "During possession, grants the possessed target a random {blessing_buff} every 6s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "During possession, transfers 25% of damage taken by the possessed target to self, and restores HP equal to 10% of Max HP every 2s (no longer restores HP when at full HP)."
+      },
+      {
+        "tier": "Peerless",
+        "description": "While possessed, after the possessed target gains 8 buff statuses, its possession shield is fully restored and it gains {crit_damage_up} (trigger interval of 10s)."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "During possession, grants the possessed target a random {blessing_buff} every 5s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "During possession, transfers 30% of damage taken by the possessed target to self, and restores HP equal to 10% of Max HP every 2s (no longer restores HP when at full HP)."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "During possession, grants the possessed target a random {blessing_buff} every 4s."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "During possession, transfers 40% of damage taken by the possessed target to self, and restores HP equal to 10% of Max HP every 2s (no longer restores HP when at full HP)."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "During possession, grants the possessed target a random {blessing_buff} every 3s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 303,
+        "base": 49529.23,
+        "growth": 660
+      },
+      {
+        "attr": 403,
+        "base": 4705.28,
+        "growth": 62.7
+      },
+      {
+        "attr": 503,
+        "base": 4705.28,
+        "growth": 62.7
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 303,
+        "base": 24764.62,
+        "growth": 33
+      },
+      {
+        "attr": 403,
+        "base": 2352.64,
+        "growth": 31.35
+      },
+      {
+        "attr": 503,
+        "base": 2352.64,
+        "growth": 31.35
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Tiger Talisman",
+    "slug": "tiger_talisman",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "white_tiger_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "When [Kickstorm], [Infinity Combo], and [Soaring Tempest] deal damage, has a 30% chance to additionally inflict 390% of own Attack as physical damage to the target and {stun} for 0.5s."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Soaring Tempest] increases Overdrive Damage Boost by 90%, and grants Damage Immunity during this period."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When receiving healing, gains a {major_attack_speed_up}."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "When [Kickstorm], [Infinity Combo], and [Soaring Tempest] deal damage, has a 36% chance to additionally inflict 390% of own Attack as physical damage to the target and {stun} for 0.5s."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "[Soaring Tempest] damage is increased by 120%, and gains Damage Immunity during this period."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "When [Kickstorm], [Infinity Combo], and [Soaring Tempest] deal damage, has a 42% chance to additionally inflict 390% of own Attack as physical damage to the target and {stun} for 0.5s."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "[Soaring Tempest] increases Overdrive Damage Boost by 180%, and grants Damage Immunity during this period."
+      },
+      {
+        "level": 6,
+        "tier": "Excellence",
+        "description": "When [Kickstorm], [Infinity Combo], and [Soaring Tempest] deal damage, has a 54% chance to additionally inflict 390% of own Attack as physical damage to the target and {stun} for 0.5s."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6438.8,
+        "growth": 85.8
+      },
+      {
+        "attr": 303,
+        "base": 44576.31,
+        "growth": 594
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3219.4,
+        "growth": 42.9
+      },
+      {
+        "attr": 303,
+        "base": 22288.15,
+        "growth": 29.7
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Scepter of Deep Winter",
+    "slug": "scepter_of_deep_winter",
+    "legacy_slug": "lin_dong_quan_zhang",
+    "is_global": false,
+    "machine_translated": true,
+    "quality": "SSR",
+    "character_slug": "yekaterina_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "After [Polar Sigil] deals damage to an enemy under {evaporation} or {flash_freeze}, inflicts {freeze} for 4s. [Ice Blast] casts faster. For every 1 stack of [Ice Soul Mark] consumed, reduces all skill cooldowns by 0.7s; for every 3 stacks of [Ice Soul Mark] consumed, grants self [Next Overdrive Energy Cost -1]."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "[Frozen Armor] Shield amount increased by 36%. After the holder of [Frozen Armor] takes damage from an enemy Luminary, immediately casts [Polar Sigil] on the damage source (triggers at most once every 0.5s). [Frozen Armor] consumes all Awakening; for every 2 stacks of Awakening consumed, selects one additional allied Luminary or Wyrm."
+      },
+      {
+        "tier": "Peerless",
+        "description": "Enemies within {frost_vortex} receive 120% less healing. After {frost_vortex} deals damage, if the target's current HP is below 10% of its Max HP, deals additional true damage equal to 10% of its Max HP (up to 150% of own Attack)."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "[Polar Sigil] inflicts {freeze} for 4s after dealing damage to enemies under {evaporation} or {flash_freeze}. [Ice Blast] casts faster. For each stack of [Ice Soul Mark] consumed, reduces the cooldown of all skills by 0.8s; for every 3 stacks of [Ice Soul Mark] consumed, grants self [Next Overdrive Energy Cost -1]."
+      },
+      {
+        "level": 3,
+        "tier": "Ultimate",
+        "description": "Shield amount provided by [Frozen Armor] increased by 44%. When the holder of [Frozen Armor] takes damage from an enemy Luminary, immediately casts [Polar Sigil] on the damage source (can trigger at most once every 0.5s). [Frozen Armor] consumes all Awakening stacks; for every 2 stacks of Awakening consumed, selects 1 additional allied Luminary or Wyrm."
+      },
+      {
+        "level": 4,
+        "tier": "Excellence",
+        "description": "After [Polar Sigil] deals damage to an enemy under {evaporation} or {flash_freeze}, it inflicts {freeze} for 4s. [Ice Blast] casts faster. For every 1 stack of [Ice Soul Mark] consumed, reduces all skill cooldowns by 1s; for every 3 stacks of [Ice Soul Mark] consumed, grants self [Next Overdrive Energy Cost -1]."
+      },
+      {
+        "level": 5,
+        "tier": "Ultimate",
+        "description": "Shield amount granted by [Frozen Armor] increased by 60%. After the holder of [Frozen Armor] takes damage from an enemy Luminary, immediately casts [Polar Sigil] on the damage source (triggers at most once every 0.5s). [Frozen Armor] consumes all Awakening stacks; for every 2 stacks of Awakening consumed, selects 1 additional allied Luminary or Wyrm."
+      },
+      {
+        "level": 6,
+        "tier": "Peerless",
+        "description": "Healing received by enemies within {frost_vortex} is reduced by 120%. After {frost_vortex} deals damage, if the target's current HP is below 15% of their Max HP, it deals additional true damage equal to 15% of the target's Max HP (up to 225% of own Attack)."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 5448.22,
+        "growth": 72.6
+      },
+      {
+        "attr": 303,
+        "base": 59435.08,
+        "growth": 792
+      },
+      {
+        "attr": 403,
+        "base": 3962.34,
+        "growth": 52.8
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 2724.11,
+        "growth": 36.3
+      },
+      {
+        "attr": 303,
+        "base": 29717.54,
+        "growth": 39.6
+      },
+      {
+        "attr": 403,
+        "base": 1981.17,
+        "growth": 26.4
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  },
+  {
+    "name": "Blade of Rebellion",
+    "slug": "blade_of_rebellion",
+    "is_global": true,
+    "quality": "SSR",
+    "character_slug": "zagreus_ssr_plus",
+    "effects": [
+      {
+        "tier": "Excellence",
+        "description": "Increases own Skill Haste by 15 and the damage multiplier of [Swiftshadow Execution] by 60%."
+      },
+      {
+        "tier": "Ultimate",
+        "description": "Reduces the Damage Reduction and Healing Received of enemies afflicted with {freeze} by 30%."
+      },
+      {
+        "tier": "Peerless",
+        "description": "When an enemy afflicted with {freeze} dies, additionally inflicts {freeze} on enemies within a large circular area around them, lasting for 4s."
+      }
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "tier": "Excellence",
+        "description": "Increases own Skill Haste by 15 and the damage multiplier of [Swiftshadow Execution] by 75%."
+      },
+      {
+        "level": 3,
+        "tier": "Peerless",
+        "description": "When an enemy afflicted with {freeze} dies, additionally inflicts {freeze} on enemies within a large circular area around them, lasting for 5s."
+      },
+      {
+        "level": 4,
+        "tier": "Peerless",
+        "description": "When an enemy afflicted with {freeze} dies, additionally inflicts {freeze} on enemies within a large circular area around them, lasting for 6s."
+      },
+      {
+        "level": 5,
+        "tier": "Excellence",
+        "description": "Increases own Skill Haste by 15 and the damage multiplier of [Swiftshadow Execution] by 105%."
+      },
+      {
+        "level": 6,
+        "tier": "Ultimate",
+        "description": "Reduces the Damage Reduction and Healing Received of enemies afflicted with {freeze} by 40%."
+      }
+    ],
+    "stats": [
+      {
+        "attr": 103,
+        "base": 6934.09,
+        "growth": 92.4
+      },
+      {
+        "attr": 303,
+        "base": 39623.38,
+        "growth": 528
+      },
+      {
+        "attr": 403,
+        "base": 4457.63,
+        "growth": 59.4
+      },
+      {
+        "attr": 503,
+        "base": 4457.63,
+        "growth": 59.4
+      }
+    ],
+    "guard_stats": [
+      {
+        "attr": 103,
+        "base": 3467.05,
+        "growth": 46.2
+      },
+      {
+        "attr": 303,
+        "base": 19811.69,
+        "growth": 26.4
+      },
+      {
+        "attr": 403,
+        "base": 2228.82,
+        "growth": 29.7
+      },
+      {
+        "attr": 503,
+        "base": 2228.82,
+        "growth": 29.7
+      }
+    ],
+    "sources": [
+      "sea_goddess_vault"
+    ],
+    "last_updated": 1797472988
+  }
+]

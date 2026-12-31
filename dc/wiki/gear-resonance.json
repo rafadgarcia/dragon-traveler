@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Gear Resonance Lv. 1",
+    "slug": "level_1",
+    "level": 1,
+    "requirement": "Reach C Tier with all gear to activate Gear Resonance Lv. 1",
+    "icon": "hero_equipmaster_btn1",
+    "stats": {
+      "ATK": 59,
+      "HP": 600,
+      "PDEF": 30,
+      "MDEF": 30
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 2",
+    "slug": "level_2",
+    "level": 2,
+    "requirement": "Reach C 1-Star with all gear to activate Gear Resonance Lv. 2",
+    "icon": "hero_equipmaster_btn1",
+    "stats": {
+      "ATK": 77,
+      "HP": 797,
+      "PDEF": 39,
+      "MDEF": 39
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 3",
+    "slug": "level_3",
+    "level": 3,
+    "requirement": "Reach C 2-Star with all gear to activate Gear Resonance Lv. 3",
+    "icon": "hero_equipmaster_btn1",
+    "stats": {
+      "ATK": 115,
+      "HP": 1163,
+      "PDEF": 57,
+      "MDEF": 57
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 4",
+    "slug": "level_4",
+    "level": 4,
+    "requirement": "Reach N Tier with all gear to activate Gear Resonance Lv. 4",
+    "icon": "hero_equipmaster_btn2",
+    "stats": {
+      "ATK": 161,
+      "HP": 1637,
+      "PDEF": 81,
+      "MDEF": 81
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 5",
+    "slug": "level_5",
+    "level": 5,
+    "requirement": "Reach N 1-Star with all gear to activate Gear Resonance Lv. 5",
+    "icon": "hero_equipmaster_btn2",
+    "stats": {
+      "ATK": 217,
+      "HP": 2201,
+      "PDEF": 109,
+      "MDEF": 109
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 6",
+    "slug": "level_6",
+    "level": 6,
+    "requirement": "Reach N 2-Star with all gear to activate Gear Resonance Lv. 6",
+    "icon": "hero_equipmaster_btn2",
+    "stats": {
+      "ATK": 279,
+      "HP": 2837,
+      "PDEF": 141,
+      "MDEF": 141
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 7",
+    "slug": "level_7",
+    "level": 7,
+    "requirement": "Reach R Tier with all gear to activate Gear Resonance Lv. 7",
+    "icon": "hero_equipmaster_btn3",
+    "stats": {
+      "ATK": 401,
+      "HP": 4067,
+      "PDEF": 202,
+      "MDEF": 202
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 8",
+    "slug": "level_8",
+    "level": 8,
+    "requirement": "Reach R 1-Star with all gear to activate Gear Resonance Lv. 8",
+    "icon": "hero_equipmaster_btn3",
+    "stats": {
+      "ATK": 539,
+      "HP": 5459,
+      "PDEF": 273,
+      "MDEF": 273
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 9",
+    "slug": "level_9",
+    "level": 9,
+    "requirement": "Reach R 2-Star with all gear to activate Gear Resonance Lv. 9",
+    "icon": "hero_equipmaster_btn3",
+    "stats": {
+      "ATK": 692,
+      "HP": 7001,
+      "PDEF": 349,
+      "MDEF": 349
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 10",
+    "slug": "level_10",
+    "level": 10,
+    "requirement": "Reach R 3-Star with all gear to activate Gear Resonance Lv. 10",
+    "icon": "hero_equipmaster_btn3",
+    "stats": {
+      "ATK": 860,
+      "HP": 8699,
+      "PDEF": 435,
+      "MDEF": 435
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 11",
+    "slug": "level_11",
+    "level": 11,
+    "requirement": "Reach SR Tier with all gear to activate Gear Resonance Lv. 11",
+    "icon": "hero_equipmaster_btn4",
+    "stats": {
+      "ATK": 1042,
+      "HP": 10541,
+      "PDEF": 526,
+      "MDEF": 526
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 12",
+    "slug": "level_12",
+    "level": 12,
+    "requirement": "Reach SR 1-Star with all gear to activate Gear Resonance Lv. 12",
+    "icon": "hero_equipmaster_btn4",
+    "stats": {
+      "ATK": 1237,
+      "HP": 12521,
+      "PDEF": 625,
+      "MDEF": 625
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 13",
+    "slug": "level_13",
+    "level": 13,
+    "requirement": "Reach SR 2-Star with all gear to activate Gear Resonance Lv. 13",
+    "icon": "hero_equipmaster_btn4",
+    "stats": {
+      "ATK": 1448,
+      "HP": 14645,
+      "PDEF": 732,
+      "MDEF": 732
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 14",
+    "slug": "level_14",
+    "level": 14,
+    "requirement": "Reach SR 3-Star with all gear to activate Gear Resonance Lv. 14",
+    "icon": "hero_equipmaster_btn4",
+    "stats": {
+      "ATK": 1671,
+      "HP": 16901,
+      "PDEF": 844,
+      "MDEF": 844
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 15",
+    "slug": "level_15",
+    "level": 15,
+    "requirement": "Reach SR 4-Star with all gear to activate Gear Resonance Lv. 15",
+    "icon": "hero_equipmaster_btn4",
+    "stats": {
+      "ATK": 1907,
+      "HP": 19289,
+      "PDEF": 964,
+      "MDEF": 964
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 16",
+    "slug": "level_16",
+    "level": 16,
+    "requirement": "Reach SSR Tier with all gear to activate Gear Resonance Lv. 16",
+    "icon": "hero_equipmaster_btn5",
+    "stats": {
+      "ATK": 2155,
+      "HP": 21803,
+      "PDEF": 1089,
+      "MDEF": 1089
+    },
+    "last_updated": 1796926684
+  },
+  {
+    "name": "Gear Resonance Lv. 17",
+    "slug": "level_17",
+    "level": 17,
+    "requirement": "Reach UR Tier with all gear to activate Gear Resonance Lv. 17",
+    "icon": "hero_equipmaster_btn6",
+    "stats": {
+      "ATK": 2373,
+      "HP": 24000,
+      "PDEF": 1200,
+      "MDEF": 1200
+    },
+    "last_updated": 1796926684
+  }
+]

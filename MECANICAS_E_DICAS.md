@@ -1,5 +1,16 @@
 # Dragon Traveler | Base de Mecânicas e Dicas de Otimização
 
+## Facções, bônus de formação e Oaths
+
+Não é obrigatório que os seis personagens da equipe pertençam à mesma facção para obter utilidade de facção. Há pelo menos três sistemas distintos, com regras próprias.
+
+- **Identidade de facção:** cada unidade tem uma facção primária e outra secundária. A secundária abre na 6★. Isso define elegibilidade para torres e interações específicas. [Guia oficial de facções](https://game.xiaomi.com/viewpoint/151431824_1742897454604_13), [fórum Bahamut](https://forum.gamer.com.tw/Co.php?bsn=81375&sn=17).
+- **Oaths de facção e classe:** unidades podem ser alocadas aos Oaths para aumentar seu Oath Value. O valor concede atributos fixos aos personagens da classe ou facção escolhida e 10% desses atributos aos demais, nos modos listados pela referência. O bônus percentual da classificação do Oath aplica-se amplamente. Priorize o Oath da facção com mais integrantes ativos e os Oaths das classes dos principais causadores de dano. [Tabela e modos](https://dtwiki.org/oaths), [guia TapTap](https://www.taptap.cn/moment/686578646005057451).
+- **Arcane Trial e Sanctum Trial:** são desafios por facção, como indica a captura. A facção requerida precisa estar representada entre as unidades elegíveis. É uma restrição de entrada do modo, não prova de bônus universal por ter 2, 3, 4, 5 ou 6 unidades.
+- **Chefe de guilda:** mecânica separada. Em dias de facção favorecida, pares de integrantes das duas facções dão 10% de dano e redução de dano, com limite de 40%, segundo guia TapTap. Não generalizar à campanha ou aos Trials. [Guia do chefe](https://www.taptap.cn/moment/682603709321971064).
+
+**Aplicação à conta:** não sacrificar a sinergia individual para alinhar os seis personagens. Primeiro preencher o Oath persistente de facção com unidades ativas compatíveis, depois os Oaths de classe de Kurumi, Fenrir e Ifrit. Conferir na interface quais modos recebem o valor plano e o bônus percentual. A sequência de limiares 2/3/4/5/6 para um bônus universal de formação não ficou confirmada.
+
 Compilado a partir de guias globais (Reddit, DTWiki, Packsify, DragonTraveler.gg), comunidade de Taiwan (Bahamut / 巴哈姆特) e comunidade da China continental (Bilibili, TapTap).
 
 > [!NOTE]

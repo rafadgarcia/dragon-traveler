@@ -1,0 +1,1075 @@
+[
+  {
+    "name": "Heart Trial Ⅰ",
+    "slug": "heart_trial_1",
+    "difficulty": 1,
+    "unlock_level": 1,
+    "affection_points": 50,
+    "qualities": [
+      {
+        "quality": "R",
+        "sweepable": true,
+        "recommended_level": 50,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 20,
+        "repeat_items": [
+          {
+            "resource_slug": "ordinary_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 10,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SR",
+        "sweepable": true,
+        "recommended_level": 55,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 10,
+        "repeat_items": [
+          {
+            "resource_slug": "ordinary_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 5,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR",
+        "sweepable": true,
+        "recommended_level": 60,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "ordinary_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 2,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR+",
+        "sweepable": true,
+        "recommended_level": 70,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "ordinary_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 1,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR EX",
+        "sweepable": false,
+        "recommended_level": 80,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ]
+      }
+    ],
+    "characters": [
+      "dwarf_warrior_r",
+      "mummy_r",
+      "eurytion_sr",
+      "oberonnie_sr",
+      "drasill_ssr",
+      "gudong_ssr",
+      "goren_ssr",
+      "herman_ssr",
+      "anubis_ssr_plus",
+      "helveil_ssr_plus",
+      "pompey_ssr_plus",
+      "dvalin_ssr_plus",
+      "caesar_ssr_plus",
+      "salome_ssr_plus",
+      "xuanwu_ssr_plus",
+      "heidrun_ssr_plus",
+      "galahad_ssr_plus",
+      "athena_ssr_ex",
+      "prometheus_ssr_ex",
+      "gaia_ssr_ex",
+      "viel_r",
+      "goblin_war_drummer_r",
+      "siren_sr",
+      "flora_sr",
+      "atanith_ssr",
+      "caligula_ssr",
+      "chiron_ssr",
+      "scheherazade_ssr_plus",
+      "titania_ssr_plus",
+      "ophelia_ssr_plus",
+      "vivienne_ssr_plus",
+      "spimo_ssr_plus",
+      "morgana_ssr_plus",
+      "bice_ssr_plus",
+      "quetzal_ssr_plus",
+      "venus_ssr_ex",
+      "hela_ssr_ex",
+      "hypnos_ssr_ex",
+      "sword_dancer_r",
+      "boar_knight_r",
+      "bladeheart_sr",
+      "fenrir_sr",
+      "lancelot_ssr",
+      "nemesis_ssr",
+      "pan_junbao_ssr_plus",
+      "siegrid_ssr_plus",
+      "white_tiger_ssr_plus",
+      "jormungandr_ssr_plus",
+      "mordred_ssr_plus",
+      "zagreus_ssr_plus",
+      "rin_ssr_plus",
+      "lilith_ssr_plus",
+      "pinocchio_ssr_plus",
+      "hades_ssr_ex",
+      "hermes_ssr_ex",
+      "siegfried_r",
+      "goblin_battering_ram_r",
+      "grimnir_sr",
+      "murphy_sr",
+      "asteros_ssr",
+      "beowulf_ssr",
+      "guna_ssr",
+      "brynhild_ssr_plus",
+      "marylis_ssr_plus",
+      "arthur_ssr_plus",
+      "tyrfing_ssr_plus",
+      "azure_dragon_ssr_plus",
+      "asmodeus_ssr_plus",
+      "andvari_ssr_plus",
+      "hitomi_ssr_plus",
+      "sade_ssr_plus",
+      "ares_ssr_ex",
+      "thor_ssr_ex",
+      "hercules_ssr_ex",
+      "wood_elf_archer_r",
+      "dwarven_cannoneer_r",
+      "nessus_sr",
+      "polyphemus_sr",
+      "lorilin_ssr",
+      "van_helsing_ssr",
+      "medusa_ssr",
+      "ifrit_ssr_plus",
+      "huginn_muninn_ssr_plus",
+      "orion_ssr_plus",
+      "ningrose_ssr_plus",
+      "mimir_ssr_plus",
+      "jing_ssr_plus",
+      "himiko_ssr_plus",
+      "arsene_lupin_ssr_plus",
+      "dartagnan_ssr_plus",
+      "apollo_ssr_ex",
+      "artemis_ssr_ex",
+      "hera_ssr_ex",
+      "dwarven_sage_r",
+      "pharaoh_r",
+      "buck_sr",
+      "kleina_sr",
+      "cerberus_ssr",
+      "melina_ssr",
+      "cleopatra_ssr",
+      "telperion_ssr",
+      "nanalie_ssr",
+      "gabriele_ssr_plus",
+      "gullveig_ssr_plus",
+      "faust_ssr_plus",
+      "talos_ssr_plus",
+      "crassus_ssr_plus",
+      "vermilion_bird_ssr_plus",
+      "tamamo_no_mae_ssr_plus",
+      "yekaterina_ssr_plus",
+      "arachne_ssr_plus",
+      "poseidon_ssr_ex",
+      "loki_ssr_ex",
+      "zeus_ssr_ex"
+    ],
+    "last_updated": 1796777982
+  },
+  {
+    "name": "Heart Trial Ⅱ",
+    "slug": "heart_trial_2",
+    "difficulty": 2,
+    "unlock_level": 1,
+    "affection_points": 100,
+    "qualities": [
+      {
+        "quality": "R",
+        "sweepable": false,
+        "recommended_level": 80,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SR",
+        "sweepable": false,
+        "recommended_level": 90,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR",
+        "sweepable": false,
+        "recommended_level": 100,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR+",
+        "sweepable": false,
+        "recommended_level": 110,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR EX",
+        "sweepable": true,
+        "recommended_level": 120,
+        "first_clear_items": [
+          {
+            "resource_slug": "banquet_cake",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 1,
+          "chance": 45,
+          "boosted_chance": 55
+        }
+      }
+    ],
+    "characters": [
+      "dwarf_warrior_r",
+      "mummy_r",
+      "eurytion_sr",
+      "oberonnie_sr",
+      "drasill_ssr",
+      "gudong_ssr",
+      "goren_ssr",
+      "herman_ssr",
+      "anubis_ssr_plus",
+      "helveil_ssr_plus",
+      "pompey_ssr_plus",
+      "dvalin_ssr_plus",
+      "caesar_ssr_plus",
+      "salome_ssr_plus",
+      "xuanwu_ssr_plus",
+      "heidrun_ssr_plus",
+      "galahad_ssr_plus",
+      "athena_ssr_ex",
+      "prometheus_ssr_ex",
+      "gaia_ssr_ex",
+      "viel_r",
+      "goblin_war_drummer_r",
+      "siren_sr",
+      "flora_sr",
+      "atanith_ssr",
+      "caligula_ssr",
+      "chiron_ssr",
+      "scheherazade_ssr_plus",
+      "titania_ssr_plus",
+      "ophelia_ssr_plus",
+      "vivienne_ssr_plus",
+      "spimo_ssr_plus",
+      "morgana_ssr_plus",
+      "bice_ssr_plus",
+      "quetzal_ssr_plus",
+      "venus_ssr_ex",
+      "hela_ssr_ex",
+      "hypnos_ssr_ex",
+      "sword_dancer_r",
+      "boar_knight_r",
+      "bladeheart_sr",
+      "fenrir_sr",
+      "lancelot_ssr",
+      "nemesis_ssr",
+      "pan_junbao_ssr_plus",
+      "siegrid_ssr_plus",
+      "white_tiger_ssr_plus",
+      "jormungandr_ssr_plus",
+      "mordred_ssr_plus",
+      "zagreus_ssr_plus",
+      "rin_ssr_plus",
+      "lilith_ssr_plus",
+      "pinocchio_ssr_plus",
+      "hades_ssr_ex",
+      "hermes_ssr_ex",
+      "siegfried_r",
+      "goblin_battering_ram_r",
+      "grimnir_sr",
+      "murphy_sr",
+      "asteros_ssr",
+      "beowulf_ssr",
+      "guna_ssr",
+      "brynhild_ssr_plus",
+      "marylis_ssr_plus",
+      "arthur_ssr_plus",
+      "tyrfing_ssr_plus",
+      "azure_dragon_ssr_plus",
+      "asmodeus_ssr_plus",
+      "andvari_ssr_plus",
+      "hitomi_ssr_plus",
+      "sade_ssr_plus",
+      "ares_ssr_ex",
+      "thor_ssr_ex",
+      "hercules_ssr_ex",
+      "wood_elf_archer_r",
+      "dwarven_cannoneer_r",
+      "nessus_sr",
+      "polyphemus_sr",
+      "lorilin_ssr",
+      "van_helsing_ssr",
+      "medusa_ssr",
+      "ifrit_ssr_plus",
+      "huginn_muninn_ssr_plus",
+      "orion_ssr_plus",
+      "ningrose_ssr_plus",
+      "mimir_ssr_plus",
+      "jing_ssr_plus",
+      "himiko_ssr_plus",
+      "arsene_lupin_ssr_plus",
+      "dartagnan_ssr_plus",
+      "apollo_ssr_ex",
+      "artemis_ssr_ex",
+      "hera_ssr_ex",
+      "dwarven_sage_r",
+      "pharaoh_r",
+      "buck_sr",
+      "kleina_sr",
+      "cerberus_ssr",
+      "melina_ssr",
+      "cleopatra_ssr",
+      "telperion_ssr",
+      "nanalie_ssr",
+      "gabriele_ssr_plus",
+      "gullveig_ssr_plus",
+      "faust_ssr_plus",
+      "talos_ssr_plus",
+      "crassus_ssr_plus",
+      "vermilion_bird_ssr_plus",
+      "tamamo_no_mae_ssr_plus",
+      "yekaterina_ssr_plus",
+      "arachne_ssr_plus",
+      "poseidon_ssr_ex",
+      "loki_ssr_ex",
+      "zeus_ssr_ex"
+    ],
+    "last_updated": 1796777982
+  },
+  {
+    "name": "Heart Trial Ⅲ",
+    "slug": "heart_trial_3",
+    "difficulty": 3,
+    "unlock_level": 5,
+    "affection_points": 150,
+    "qualities": [
+      {
+        "quality": "R",
+        "sweepable": true,
+        "recommended_level": 120,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 20,
+        "repeat_items": [
+          {
+            "resource_slug": "exquisite_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 10,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SR",
+        "sweepable": true,
+        "recommended_level": 130,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 10,
+        "repeat_items": [
+          {
+            "resource_slug": "exquisite_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 5,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR",
+        "sweepable": true,
+        "recommended_level": 140,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "exquisite_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 2,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR+",
+        "sweepable": true,
+        "recommended_level": 150,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "exquisite_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 1,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR EX",
+        "sweepable": false,
+        "recommended_level": 160,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ]
+      }
+    ],
+    "characters": [
+      "dwarf_warrior_r",
+      "mummy_r",
+      "eurytion_sr",
+      "oberonnie_sr",
+      "drasill_ssr",
+      "gudong_ssr",
+      "goren_ssr",
+      "herman_ssr",
+      "anubis_ssr_plus",
+      "helveil_ssr_plus",
+      "pompey_ssr_plus",
+      "dvalin_ssr_plus",
+      "caesar_ssr_plus",
+      "salome_ssr_plus",
+      "xuanwu_ssr_plus",
+      "heidrun_ssr_plus",
+      "galahad_ssr_plus",
+      "athena_ssr_ex",
+      "prometheus_ssr_ex",
+      "gaia_ssr_ex",
+      "viel_r",
+      "goblin_war_drummer_r",
+      "siren_sr",
+      "flora_sr",
+      "atanith_ssr",
+      "caligula_ssr",
+      "chiron_ssr",
+      "scheherazade_ssr_plus",
+      "titania_ssr_plus",
+      "ophelia_ssr_plus",
+      "vivienne_ssr_plus",
+      "spimo_ssr_plus",
+      "morgana_ssr_plus",
+      "bice_ssr_plus",
+      "quetzal_ssr_plus",
+      "venus_ssr_ex",
+      "hela_ssr_ex",
+      "hypnos_ssr_ex",
+      "sword_dancer_r",
+      "boar_knight_r",
+      "bladeheart_sr",
+      "fenrir_sr",
+      "lancelot_ssr",
+      "nemesis_ssr",
+      "pan_junbao_ssr_plus",
+      "siegrid_ssr_plus",
+      "white_tiger_ssr_plus",
+      "jormungandr_ssr_plus",
+      "mordred_ssr_plus",
+      "zagreus_ssr_plus",
+      "rin_ssr_plus",
+      "lilith_ssr_plus",
+      "pinocchio_ssr_plus",
+      "hades_ssr_ex",
+      "hermes_ssr_ex",
+      "siegfried_r",
+      "goblin_battering_ram_r",
+      "grimnir_sr",
+      "murphy_sr",
+      "asteros_ssr",
+      "beowulf_ssr",
+      "guna_ssr",
+      "brynhild_ssr_plus",
+      "marylis_ssr_plus",
+      "arthur_ssr_plus",
+      "tyrfing_ssr_plus",
+      "azure_dragon_ssr_plus",
+      "asmodeus_ssr_plus",
+      "andvari_ssr_plus",
+      "hitomi_ssr_plus",
+      "sade_ssr_plus",
+      "ares_ssr_ex",
+      "thor_ssr_ex",
+      "hercules_ssr_ex",
+      "wood_elf_archer_r",
+      "dwarven_cannoneer_r",
+      "nessus_sr",
+      "polyphemus_sr",
+      "lorilin_ssr",
+      "van_helsing_ssr",
+      "medusa_ssr",
+      "ifrit_ssr_plus",
+      "huginn_muninn_ssr_plus",
+      "orion_ssr_plus",
+      "ningrose_ssr_plus",
+      "mimir_ssr_plus",
+      "jing_ssr_plus",
+      "himiko_ssr_plus",
+      "arsene_lupin_ssr_plus",
+      "dartagnan_ssr_plus",
+      "apollo_ssr_ex",
+      "artemis_ssr_ex",
+      "hera_ssr_ex",
+      "dwarven_sage_r",
+      "pharaoh_r",
+      "buck_sr",
+      "kleina_sr",
+      "cerberus_ssr",
+      "melina_ssr",
+      "cleopatra_ssr",
+      "telperion_ssr",
+      "nanalie_ssr",
+      "gabriele_ssr_plus",
+      "gullveig_ssr_plus",
+      "faust_ssr_plus",
+      "talos_ssr_plus",
+      "crassus_ssr_plus",
+      "vermilion_bird_ssr_plus",
+      "tamamo_no_mae_ssr_plus",
+      "yekaterina_ssr_plus",
+      "arachne_ssr_plus",
+      "poseidon_ssr_ex",
+      "loki_ssr_ex",
+      "zeus_ssr_ex"
+    ],
+    "last_updated": 1796777982
+  },
+  {
+    "name": "Heart Trial Ⅳ",
+    "slug": "heart_trial_4",
+    "difficulty": 4,
+    "unlock_level": 8,
+    "affection_points": 200,
+    "qualities": [
+      {
+        "quality": "R",
+        "sweepable": false,
+        "recommended_level": 160,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SR",
+        "sweepable": false,
+        "recommended_level": 170,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR",
+        "sweepable": false,
+        "recommended_level": 180,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR+",
+        "sweepable": false,
+        "recommended_level": 190,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "quality": "SSR EX",
+        "sweepable": true,
+        "recommended_level": 200,
+        "first_clear_items": [
+          {
+            "resource_slug": "grilled_steak",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 1,
+          "chance": 45,
+          "boosted_chance": 55
+        }
+      }
+    ],
+    "characters": [
+      "dwarf_warrior_r",
+      "mummy_r",
+      "eurytion_sr",
+      "oberonnie_sr",
+      "drasill_ssr",
+      "gudong_ssr",
+      "goren_ssr",
+      "herman_ssr",
+      "anubis_ssr_plus",
+      "helveil_ssr_plus",
+      "pompey_ssr_plus",
+      "dvalin_ssr_plus",
+      "caesar_ssr_plus",
+      "salome_ssr_plus",
+      "xuanwu_ssr_plus",
+      "heidrun_ssr_plus",
+      "galahad_ssr_plus",
+      "athena_ssr_ex",
+      "prometheus_ssr_ex",
+      "gaia_ssr_ex",
+      "viel_r",
+      "goblin_war_drummer_r",
+      "siren_sr",
+      "flora_sr",
+      "atanith_ssr",
+      "caligula_ssr",
+      "chiron_ssr",
+      "scheherazade_ssr_plus",
+      "titania_ssr_plus",
+      "ophelia_ssr_plus",
+      "vivienne_ssr_plus",
+      "spimo_ssr_plus",
+      "morgana_ssr_plus",
+      "bice_ssr_plus",
+      "quetzal_ssr_plus",
+      "venus_ssr_ex",
+      "hela_ssr_ex",
+      "hypnos_ssr_ex",
+      "sword_dancer_r",
+      "boar_knight_r",
+      "bladeheart_sr",
+      "fenrir_sr",
+      "lancelot_ssr",
+      "nemesis_ssr",
+      "pan_junbao_ssr_plus",
+      "siegrid_ssr_plus",
+      "white_tiger_ssr_plus",
+      "jormungandr_ssr_plus",
+      "mordred_ssr_plus",
+      "zagreus_ssr_plus",
+      "rin_ssr_plus",
+      "lilith_ssr_plus",
+      "pinocchio_ssr_plus",
+      "hades_ssr_ex",
+      "hermes_ssr_ex",
+      "siegfried_r",
+      "goblin_battering_ram_r",
+      "grimnir_sr",
+      "murphy_sr",
+      "asteros_ssr",
+      "beowulf_ssr",
+      "guna_ssr",
+      "brynhild_ssr_plus",
+      "marylis_ssr_plus",
+      "arthur_ssr_plus",
+      "tyrfing_ssr_plus",
+      "azure_dragon_ssr_plus",
+      "asmodeus_ssr_plus",
+      "andvari_ssr_plus",
+      "hitomi_ssr_plus",
+      "sade_ssr_plus",
+      "ares_ssr_ex",
+      "thor_ssr_ex",
+      "hercules_ssr_ex",
+      "wood_elf_archer_r",
+      "dwarven_cannoneer_r",
+      "nessus_sr",
+      "polyphemus_sr",
+      "lorilin_ssr",
+      "van_helsing_ssr",
+      "medusa_ssr",
+      "ifrit_ssr_plus",
+      "huginn_muninn_ssr_plus",
+      "orion_ssr_plus",
+      "ningrose_ssr_plus",
+      "mimir_ssr_plus",
+      "jing_ssr_plus",
+      "himiko_ssr_plus",
+      "arsene_lupin_ssr_plus",
+      "dartagnan_ssr_plus",
+      "apollo_ssr_ex",
+      "artemis_ssr_ex",
+      "hera_ssr_ex",
+      "dwarven_sage_r",
+      "pharaoh_r",
+      "buck_sr",
+      "kleina_sr",
+      "cerberus_ssr",
+      "melina_ssr",
+      "cleopatra_ssr",
+      "telperion_ssr",
+      "nanalie_ssr",
+      "gabriele_ssr_plus",
+      "gullveig_ssr_plus",
+      "faust_ssr_plus",
+      "talos_ssr_plus",
+      "crassus_ssr_plus",
+      "vermilion_bird_ssr_plus",
+      "tamamo_no_mae_ssr_plus",
+      "yekaterina_ssr_plus",
+      "arachne_ssr_plus",
+      "poseidon_ssr_ex",
+      "loki_ssr_ex",
+      "zeus_ssr_ex"
+    ],
+    "last_updated": 1796777982
+  },
+  {
+    "name": "Heart Trial Ⅴ",
+    "slug": "heart_trial_5",
+    "difficulty": 5,
+    "unlock_level": 10,
+    "affection_points": 300,
+    "qualities": [
+      {
+        "quality": "R",
+        "sweepable": true,
+        "recommended_level": 200,
+        "first_clear_items": [
+          {
+            "resource_slug": "luxury_tea_set",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 20,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 10,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SR",
+        "sweepable": true,
+        "recommended_level": 210,
+        "first_clear_items": [
+          {
+            "resource_slug": "luxury_tea_set",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 10,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 5,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR",
+        "sweepable": true,
+        "recommended_level": 220,
+        "first_clear_items": [
+          {
+            "resource_slug": "luxury_tea_set",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 2,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR+",
+        "sweepable": true,
+        "recommended_level": 230,
+        "first_clear_items": [
+          {
+            "resource_slug": "luxury_tea_set",
+            "quantity": 1
+          }
+        ],
+        "first_clear_shards": 5,
+        "repeat_items": [
+          {
+            "resource_slug": "gorgeous_and_mysterious_affection_gift",
+            "quantity": 1
+          }
+        ],
+        "repeat_shards": {
+          "quantity": 1,
+          "chance": 100,
+          "boosted_chance": 100
+        }
+      },
+      {
+        "quality": "SSR EX",
+        "sweepable": false,
+        "recommended_level": 240,
+        "first_clear_items": [
+          {
+            "resource_slug": "luxury_tea_set",
+            "quantity": 1
+          }
+        ]
+      }
+    ],
+    "characters": [
+      "dwarf_warrior_r",
+      "mummy_r",
+      "eurytion_sr",
+      "oberonnie_sr",
+      "drasill_ssr",
+      "gudong_ssr",
+      "goren_ssr",
+      "herman_ssr",
+      "anubis_ssr_plus",
+      "helveil_ssr_plus",
+      "pompey_ssr_plus",
+      "dvalin_ssr_plus",
+      "caesar_ssr_plus",
+      "salome_ssr_plus",
+      "xuanwu_ssr_plus",
+      "heidrun_ssr_plus",
+      "galahad_ssr_plus",
+      "athena_ssr_ex",
+      "prometheus_ssr_ex",
+      "gaia_ssr_ex",
+      "viel_r",
+      "goblin_war_drummer_r",
+      "siren_sr",
+      "flora_sr",
+      "atanith_ssr",
+      "caligula_ssr",
+      "chiron_ssr",
+      "scheherazade_ssr_plus",
+      "titania_ssr_plus",
+      "ophelia_ssr_plus",
+      "vivienne_ssr_plus",
+      "spimo_ssr_plus",
+      "morgana_ssr_plus",
+      "bice_ssr_plus",
+      "quetzal_ssr_plus",
+      "venus_ssr_ex",
+      "hela_ssr_ex",
+      "hypnos_ssr_ex",
+      "sword_dancer_r",
+      "boar_knight_r",
+      "bladeheart_sr",
+      "fenrir_sr",
+      "lancelot_ssr",
+      "nemesis_ssr",
+      "pan_junbao_ssr_plus",
+      "siegrid_ssr_plus",
+      "white_tiger_ssr_plus",
+      "jormungandr_ssr_plus",
+      "mordred_ssr_plus",
+      "zagreus_ssr_plus",
+      "rin_ssr_plus",
+      "lilith_ssr_plus",
+      "pinocchio_ssr_plus",
+      "hades_ssr_ex",
+      "hermes_ssr_ex",
+      "siegfried_r",
+      "goblin_battering_ram_r",
+      "grimnir_sr",
+      "murphy_sr",
+      "asteros_ssr",
+      "beowulf_ssr",
+      "guna_ssr",
+      "brynhild_ssr_plus",
+      "marylis_ssr_plus",
+      "arthur_ssr_plus",
+      "tyrfing_ssr_plus",
+      "azure_dragon_ssr_plus",
+      "asmodeus_ssr_plus",
+      "andvari_ssr_plus",
+      "hitomi_ssr_plus",
+      "sade_ssr_plus",
+      "ares_ssr_ex",
+      "thor_ssr_ex",
+      "hercules_ssr_ex",
+      "wood_elf_archer_r",
+      "dwarven_cannoneer_r",
+      "nessus_sr",
+      "polyphemus_sr",
+      "lorilin_ssr",
+      "van_helsing_ssr",
+      "medusa_ssr",
+      "ifrit_ssr_plus",
+      "huginn_muninn_ssr_plus",
+      "orion_ssr_plus",
+      "ningrose_ssr_plus",
+      "mimir_ssr_plus",
+      "jing_ssr_plus",
+      "himiko_ssr_plus",
+      "arsene_lupin_ssr_plus",
+      "dartagnan_ssr_plus",
+      "apollo_ssr_ex",
+      "artemis_ssr_ex",
+      "hera_ssr_ex",
+      "dwarven_sage_r",
+      "pharaoh_r",
+      "buck_sr",
+      "kleina_sr",
+      "cerberus_ssr",
+      "melina_ssr",
+      "cleopatra_ssr",
+      "telperion_ssr",
+      "nanalie_ssr",
+      "gabriele_ssr_plus",
+      "gullveig_ssr_plus",
+      "faust_ssr_plus",
+      "talos_ssr_plus",
+      "crassus_ssr_plus",
+      "vermilion_bird_ssr_plus",
+      "tamamo_no_mae_ssr_plus",
+      "yekaterina_ssr_plus",
+      "arachne_ssr_plus",
+      "poseidon_ssr_ex",
+      "loki_ssr_ex",
+      "zeus_ssr_ex"
+    ],
+    "last_updated": 1796777982
+  }
+]

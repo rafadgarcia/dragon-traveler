@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as p:
+ t=p.chromium.launch(channel="msedge").new_page()
+ t.set_default_timeout(2000)
+ t.on("pageerror",lambda e: print(str(e)[:100]))
+ t.goto(Path('Drops.html').resolve().as_uri())
+ t.click('[href="#inventario"]')
+ print(t.inner_text('#counts'))
+ assert not t.locator('#owned strong').filter(has_text='×0').count()
+ t.fill('#findGear','last whisper')
+ t.click('#owned [data-change="-1"]')
+ assert not t.locator('#owned article').count()
+ t.reload()
+ t.click('#addGear')
+ t.fill('#lookup','last whisper')
+ assert t.inner_text('#choices strong')=='×0'
+ t.click('#choices button')
+ t.click('#closeGear')
+ t.select_option('#gearSlot','Weapon')
+ print(t.inner_text('#counts'))
+ t.click('#clearGear')
+ t.set_viewport_size(dict(width=375,height=800))
+ print(t.evaluate('document.body.scrollWidth'),t.inner_text('#counts'))
+ t.click('[href="#plan"]')
+ print(t.inner_text('#summary'))

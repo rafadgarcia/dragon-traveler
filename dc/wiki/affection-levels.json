@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Lv. 1",
+    "slug": "level_1",
+    "level": 1,
+    "points": 0,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 2",
+    "slug": "level_2",
+    "level": 2,
+    "points": 20,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 3",
+    "slug": "level_3",
+    "level": 3,
+    "points": 70,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 4",
+    "slug": "level_4",
+    "level": 4,
+    "points": 170,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 5",
+    "slug": "level_5",
+    "level": 5,
+    "points": 370,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 6",
+    "slug": "level_6",
+    "level": 6,
+    "points": 670,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 7",
+    "slug": "level_7",
+    "level": 7,
+    "points": 1120,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 8",
+    "slug": "level_8",
+    "level": 8,
+    "points": 1720,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 9",
+    "slug": "level_9",
+    "level": 9,
+    "points": 2620,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 10",
+    "slug": "level_10",
+    "level": 10,
+    "points": 3820,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 11",
+    "slug": "level_11",
+    "level": 11,
+    "points": 5320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 12",
+    "slug": "level_12",
+    "level": 12,
+    "points": 7120,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 13",
+    "slug": "level_13",
+    "level": 13,
+    "points": 9220,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 14",
+    "slug": "level_14",
+    "level": 14,
+    "points": 11620,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 15",
+    "slug": "level_15",
+    "level": 15,
+    "points": 14320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 16",
+    "slug": "level_16",
+    "level": 16,
+    "points": 17320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 17",
+    "slug": "level_17",
+    "level": 17,
+    "points": 20620,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 18",
+    "slug": "level_18",
+    "level": 18,
+    "points": 24220,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 19",
+    "slug": "level_19",
+    "level": 19,
+    "points": 28120,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 20",
+    "slug": "level_20",
+    "level": 20,
+    "points": 32320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 21",
+    "slug": "level_21",
+    "level": 21,
+    "points": 36820,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 22",
+    "slug": "level_22",
+    "level": 22,
+    "points": 41820,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 23",
+    "slug": "level_23",
+    "level": 23,
+    "points": 47320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 24",
+    "slug": "level_24",
+    "level": 24,
+    "points": 53320,
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lv. 25",
+    "slug": "level_25",
+    "level": 25,
+    "points": 59820,
+    "last_updated": 1796769187
+  }
+]

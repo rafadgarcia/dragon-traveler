@@ -1,0 +1,10 @@
+data,hora,diamantes,precisao,gasto_kotori,tickets_vermelhos,tickets_ex,folhas,registro
+2026-12-24,23:01,47610,47.61K,,,,,historico
+2026-12-25,19:59,55100,55.1K,,,51,,ultimo de ontem
+2026-12-26,08:59,56610,exato,,,,1618,antes dos pacotes
+2026-12-26,09:08,40610,exato,16000,,,1018,base Aibell das 09h
+2026-12-26,23:55,41298,exato,,,,,fechamento
+2026-12-29,09:44,59450,59.45K,,,,,state 219; data/hora da modificacao do arquivo; saldo aproximado
+2026-12-30,,64140,exato informado,,,,,saldo informado pelo jogador; horario da medicao nao informado
+2026-12-31,,70000,70 mil informado,,40,,,saldo informado; tickets tratados como limitados pelo contexto; horario nao informado
+2026-12-31,,70060,70.06K,73,,,captura banner EX; summons ciclo 0; tickets Mythic, saldo EX separado de tickets limitados

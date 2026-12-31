@@ -1,0 +1,2071 @@
+[
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2025_11_30",
+    "kind": "limited",
+    "start_date": "2025-11-30",
+    "end_date": "2025-12-14",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_01_16",
+    "kind": "limited",
+    "start_date": "2026-01-16",
+    "end_date": "2026-01-30",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_01_22",
+    "kind": "mythical",
+    "start_date": "2026-01-22",
+    "end_date": "2026-02-05",
+    "characters": [
+      "athena_ssr_ex",
+      "hades_ssr_ex",
+      "ares_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_01_29",
+    "kind": "limited",
+    "start_date": "2026-01-29",
+    "end_date": "2026-02-12",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_02_05",
+    "kind": "mythical",
+    "start_date": "2026-02-05",
+    "end_date": "2026-02-19",
+    "characters": [
+      "apollo_ssr_ex",
+      "athena_ssr_ex",
+      "ares_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Mystic Aura · Shield Resistance Aura · Aether Roar · Arcane Blessing",
+    "slug": "wyrmspells_2026_02_05",
+    "kind": "wyrmspell",
+    "start_date": "2026-02-05",
+    "end_date": "2026-02-12",
+    "wyrmspells": [
+      "mystic_aura",
+      "shield_resistance_aura",
+      "aether_roar",
+      "arcane_blessing"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2026_02_12",
+    "kind": "limited",
+    "start_date": "2026-02-12",
+    "end_date": "2026-02-26",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_02_19",
+    "kind": "mythical",
+    "start_date": "2026-02-19",
+    "end_date": "2026-03-05",
+    "characters": [
+      "athena_ssr_ex",
+      "hades_ssr_ex",
+      "apollo_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2026_02_26",
+    "kind": "limited",
+    "start_date": "2026-02-26",
+    "end_date": "2026-03-12",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Brutality Aura · Drain Aura · Mighty Roar · Blessing of Grace",
+    "slug": "wyrmspells_2026_02_26",
+    "kind": "wyrmspell",
+    "start_date": "2026-02-26",
+    "end_date": "2026-03-05",
+    "wyrmspells": [
+      "brutality_aura",
+      "drain_aura",
+      "mighty_roar",
+      "blessing_of_grace"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_03_05",
+    "kind": "featured_return",
+    "start_date": "2026-03-05",
+    "end_date": "2026-03-12",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "helveil_ssr_plus_2026_03_05",
+    "kind": "featured_return",
+    "start_date": "2026-03-05",
+    "end_date": "2026-03-12",
+    "character_slug": "helveil_ssr_plus",
+    "poster": "herogacha_uppool_img11",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "ifrit_ssr_plus_2026_03_05",
+    "kind": "featured_return",
+    "start_date": "2026-03-05",
+    "end_date": "2026-03-12",
+    "character_slug": "ifrit_ssr_plus",
+    "poster": "herogacha_uppool_img02",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "marylis_ssr_plus_2026_03_05",
+    "kind": "featured_return",
+    "start_date": "2026-03-05",
+    "end_date": "2026-03-12",
+    "character_slug": "marylis_ssr_plus",
+    "poster": "herogacha_uppool_img01",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_03_05",
+    "kind": "mythical",
+    "start_date": "2026-03-05",
+    "end_date": "2026-03-19",
+    "characters": [
+      "hades_ssr_ex",
+      "ares_ssr_ex",
+      "apollo_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2026_03_12",
+    "kind": "limited",
+    "start_date": "2026-03-12",
+    "end_date": "2026-03-26",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_03_19",
+    "kind": "mythical",
+    "start_date": "2026-03-19",
+    "end_date": "2026-04-02",
+    "characters": [
+      "venus_ssr_ex",
+      "athena_ssr_ex",
+      "hades_ssr_ex",
+      "ares_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Swiftstrike Aura · Shield Heal Aura · Invigorating Roar · Furious Flurry",
+    "slug": "wyrmspells_2026_03_19",
+    "kind": "wyrmspell",
+    "start_date": "2026-03-19",
+    "end_date": "2026-03-26",
+    "wyrmspells": [
+      "swiftstrike_aura",
+      "shield_heal_aura",
+      "invigorating_roar",
+      "furious_flurry"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_03_26",
+    "kind": "limited",
+    "start_date": "2026-03-26",
+    "end_date": "2026-04-09",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2026_04_02",
+    "kind": "featured_return",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-09",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "dvalin_ssr_plus_2026_04_02",
+    "kind": "featured_return",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-09",
+    "character_slug": "dvalin_ssr_plus",
+    "poster": "herogacha_uppool_img23",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "tyrfing_ssr_plus_2026_04_02",
+    "kind": "featured_return",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-09",
+    "character_slug": "tyrfing_ssr_plus",
+    "poster": "herogacha_uppool_img15",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_04_02",
+    "kind": "featured_return",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-09",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_04_02",
+    "kind": "mythical",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-16",
+    "characters": [
+      "athena_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_04_09",
+    "kind": "limited",
+    "start_date": "2026-04-09",
+    "end_date": "2026-04-23",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mystic Aura · Shield Resistance Aura · Charging Roar · Winter's Wrath",
+    "slug": "wyrmspells_2026_04_09",
+    "kind": "wyrmspell",
+    "start_date": "2026-04-09",
+    "end_date": "2026-04-16",
+    "wyrmspells": [
+      "mystic_aura",
+      "shield_resistance_aura",
+      "charging_roar",
+      "winters_wrath"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "gullveig_ssr_plus_2026_04_16",
+    "kind": "featured_return",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "character_slug": "gullveig_ssr_plus",
+    "poster": "herogacha_uppool_img08",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "ifrit_ssr_plus_2026_04_16",
+    "kind": "featured_return",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "character_slug": "ifrit_ssr_plus",
+    "poster": "herogacha_uppool_img02",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "marylis_ssr_plus_2026_04_16",
+    "kind": "featured_return",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-23",
+    "character_slug": "marylis_ssr_plus",
+    "poster": "herogacha_uppool_img01",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_04_16",
+    "kind": "mythical",
+    "start_date": "2026-04-16",
+    "end_date": "2026-04-30",
+    "characters": [
+      "athena_ssr_ex",
+      "hades_ssr_ex",
+      "ares_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_04_23",
+    "kind": "limited",
+    "start_date": "2026-04-23",
+    "end_date": "2026-05-07",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_04_30",
+    "kind": "featured_return",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-09",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_04_30",
+    "kind": "mythical",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-14",
+    "characters": [
+      "loki_ssr_ex",
+      "venus_ssr_ex",
+      "hades_ssr_ex",
+      "apollo_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Swiftspell Aura · Drain Block Aura · Temporal Roar · Disruptive Exhaustion",
+    "slug": "wyrmspells_2026_04_30",
+    "kind": "wyrmspell",
+    "start_date": "2026-04-30",
+    "end_date": "2026-05-07",
+    "wyrmspells": [
+      "swiftspell_aura",
+      "drain_block_aura",
+      "temporal_roar",
+      "disruptive_exhaustion"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2026_05_07",
+    "kind": "limited",
+    "start_date": "2026-05-07",
+    "end_date": "2026-05-21",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "faust_ssr_plus_2026_05_14",
+    "kind": "featured_return",
+    "start_date": "2026-05-14",
+    "end_date": "2026-05-21",
+    "character_slug": "faust_ssr_plus",
+    "poster": "herogacha_uppool_img03",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2026_05_14",
+    "kind": "featured_return",
+    "start_date": "2026-05-14",
+    "end_date": "2026-05-21",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "orion_ssr_plus_2026_05_14",
+    "kind": "featured_return",
+    "start_date": "2026-05-14",
+    "end_date": "2026-05-21",
+    "character_slug": "orion_ssr_plus",
+    "poster": "herogacha_uppool_img05",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2026_05_14",
+    "kind": "featured_return",
+    "start_date": "2026-05-14",
+    "end_date": "2026-05-21",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_05_14",
+    "kind": "mythical",
+    "start_date": "2026-05-14",
+    "end_date": "2026-05-28",
+    "characters": [
+      "athena_ssr_ex",
+      "venus_ssr_ex",
+      "ares_ssr_ex",
+      "loki_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_05_21",
+    "kind": "limited",
+    "start_date": "2026-05-21",
+    "end_date": "2026-06-04",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Swiftstrike Aura · Shield Heal Aura · Invigorating Roar · Furious Flurry",
+    "slug": "wyrmspells_2026_05_21",
+    "kind": "wyrmspell",
+    "start_date": "2026-05-21",
+    "end_date": "2026-05-28",
+    "wyrmspells": [
+      "swiftstrike_aura",
+      "shield_heal_aura",
+      "invigorating_roar",
+      "furious_flurry"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_05_28",
+    "kind": "featured_return",
+    "start_date": "2026-05-28",
+    "end_date": "2026-06-04",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "jormungandr_ssr_plus_2026_05_28",
+    "kind": "featured_return",
+    "start_date": "2026-05-28",
+    "end_date": "2026-06-04",
+    "character_slug": "jormungandr_ssr_plus",
+    "poster": "herogacha_uppool_img16",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_05_28",
+    "kind": "featured_return",
+    "start_date": "2026-05-28",
+    "end_date": "2026-06-04",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_05_28",
+    "kind": "mythical",
+    "start_date": "2026-05-28",
+    "end_date": "2026-06-11",
+    "characters": [
+      "athena_ssr_ex",
+      "hades_ssr_ex",
+      "apollo_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2026_06_04",
+    "kind": "limited",
+    "start_date": "2026-06-04",
+    "end_date": "2026-06-18",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_06_11",
+    "kind": "mythical",
+    "start_date": "2026-06-11",
+    "end_date": "2026-06-25",
+    "characters": [
+      "thor_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "loki_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Shattering Aura · Dodge Resist Aura · Holy Shield Roar · Holy Light Shield Bash",
+    "slug": "wyrmspells_2026_06_11",
+    "kind": "wyrmspell",
+    "start_date": "2026-06-11",
+    "end_date": "2026-06-18",
+    "wyrmspells": [
+      "shattering_aura",
+      "dodge_resist_aura",
+      "holy_shield_roar",
+      "holy_light_shield_bash"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2026_06_18",
+    "kind": "limited",
+    "start_date": "2026-06-18",
+    "end_date": "2026-07-02",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "andvari_ssr_plus_2026_06_25",
+    "kind": "featured_return",
+    "start_date": "2026-06-25",
+    "end_date": "2026-07-02",
+    "character_slug": "andvari_ssr_plus",
+    "poster": "herogacha_uppool_img38",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_06_25",
+    "kind": "featured_return",
+    "start_date": "2026-06-25",
+    "end_date": "2026-07-02",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_06_25",
+    "kind": "featured_return",
+    "start_date": "2026-06-25",
+    "end_date": "2026-07-02",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_06_25",
+    "kind": "featured_return",
+    "start_date": "2026-06-25",
+    "end_date": "2026-07-02",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_06_25",
+    "kind": "mythical",
+    "start_date": "2026-06-25",
+    "end_date": "2026-07-09",
+    "characters": [
+      "thor_ssr_ex",
+      "athena_ssr_ex",
+      "ares_ssr_ex",
+      "loki_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "mimir_ssr_plus_2026_07_02",
+    "kind": "limited",
+    "start_date": "2026-07-02",
+    "end_date": "2026-07-16",
+    "character_slug": "mimir_ssr_plus",
+    "poster": "herogacha_uppool_img33",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Swiftspell Aura · Drain Block Aura · Temporal Roar · Disruptive Exhaustion",
+    "slug": "wyrmspells_2026_07_02",
+    "kind": "wyrmspell",
+    "start_date": "2026-07-02",
+    "end_date": "2026-07-09",
+    "wyrmspells": [
+      "swiftspell_aura",
+      "drain_block_aura",
+      "temporal_roar",
+      "disruptive_exhaustion"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "jormungandr_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "jormungandr_ssr_plus",
+    "poster": "herogacha_uppool_img16",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "tyrfing_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "tyrfing_ssr_plus",
+    "poster": "herogacha_uppool_img15",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_07_09",
+    "kind": "featured_return",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_07_09",
+    "kind": "mythical",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-23",
+    "characters": [
+      "thor_ssr_ex",
+      "loki_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "athena_ssr_ex",
+      "poseidon_ssr_ex",
+      "ares_ssr_ex",
+      "hades_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "morgana_ssr_plus_2026_07_16",
+    "kind": "limited",
+    "start_date": "2026-07-16",
+    "end_date": "2026-07-30",
+    "character_slug": "morgana_ssr_plus",
+    "poster": "herogacha_uppool_img36",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_07_23",
+    "kind": "mythical",
+    "start_date": "2026-07-23",
+    "end_date": "2026-08-06",
+    "characters": [
+      "artemis_ssr_ex",
+      "poseidon_ssr_ex",
+      "ares_ssr_ex",
+      "thor_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Spellblade Aura · Shield Block Aura · Soulbound Roar · Wither",
+    "slug": "wyrmspells_2026_07_23",
+    "kind": "wyrmspell",
+    "start_date": "2026-07-23",
+    "end_date": "2026-07-30",
+    "wyrmspells": [
+      "spellblade_aura",
+      "shield_block_aura",
+      "soulbound_roar",
+      "wither"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "tamamo_no_mae_ssr_plus_2026_07_30",
+    "kind": "limited",
+    "start_date": "2026-07-30",
+    "end_date": "2026-08-13",
+    "character_slug": "tamamo_no_mae_ssr_plus",
+    "poster": "herogacha_uppool_img43",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_08_06",
+    "kind": "featured_return",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-13",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_08_06",
+    "kind": "featured_return",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-13",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2026_08_06",
+    "kind": "featured_return",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-13",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_08_06",
+    "kind": "featured_return",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-13",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_08_06",
+    "kind": "mythical",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-20",
+    "characters": [
+      "artemis_ssr_ex",
+      "loki_ssr_ex",
+      "thor_ssr_ex",
+      "athena_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "hitomi_ssr_plus_2026_08_13",
+    "kind": "limited",
+    "start_date": "2026-08-13",
+    "end_date": "2026-08-27",
+    "character_slug": "hitomi_ssr_plus",
+    "poster": "herogacha_uppool_img40",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Shattering Aura · Dodge Resist Aura · Holy Shield Roar · Holy Light Shield Bash",
+    "slug": "wyrmspells_2026_08_13",
+    "kind": "wyrmspell",
+    "start_date": "2026-08-13",
+    "end_date": "2026-08-20",
+    "wyrmspells": [
+      "shattering_aura",
+      "dodge_resist_aura",
+      "holy_shield_roar",
+      "holy_light_shield_bash"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "dvalin_ssr_plus_2026_08_20",
+    "kind": "featured_return",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-27",
+    "character_slug": "dvalin_ssr_plus",
+    "poster": "herogacha_uppool_img23",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "faust_ssr_plus_2026_08_20",
+    "kind": "featured_return",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-27",
+    "character_slug": "faust_ssr_plus",
+    "poster": "herogacha_uppool_img03",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "helveil_ssr_plus_2026_08_20",
+    "kind": "featured_return",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-27",
+    "character_slug": "helveil_ssr_plus",
+    "poster": "herogacha_uppool_img11",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2026_08_20",
+    "kind": "featured_return",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-27",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_08_20",
+    "kind": "mythical",
+    "start_date": "2026-08-20",
+    "end_date": "2026-09-03",
+    "characters": [
+      "hades_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "athena_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "rin_ssr_plus_2026_08_27",
+    "kind": "limited",
+    "start_date": "2026-08-27",
+    "end_date": "2026-09-10",
+    "character_slug": "rin_ssr_plus",
+    "poster": "herogacha_uppool_img35",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_09_03",
+    "kind": "featured_return",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-10",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "ningrose_ssr_plus_2026_09_03",
+    "kind": "featured_return",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-10",
+    "character_slug": "ningrose_ssr_plus",
+    "poster": "herogacha_uppool_img30",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2026_09_03",
+    "kind": "featured_return",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-10",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2026_09_03",
+    "kind": "featured_return",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-10",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_09_03",
+    "kind": "mythical",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-17",
+    "characters": [
+      "prometheus_ssr_ex",
+      "artemis_ssr_ex",
+      "poseidon_ssr_ex",
+      "ares_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Arcane Aura · Flash Heal Aura · Disintegrating Roar · Lightning Phantom",
+    "slug": "wyrmspells_2026_09_03",
+    "kind": "wyrmspell",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-10",
+    "wyrmspells": [
+      "arcane_aura",
+      "flash_heal_aura",
+      "disintegrating_roar",
+      "lightning_phantom"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "lilith_ssr_plus_2026_09_10",
+    "kind": "limited",
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-24",
+    "character_slug": "lilith_ssr_plus",
+    "poster": "herogacha_uppool_img39",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2026_09_17",
+    "kind": "featured_return",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-24",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "mimir_ssr_plus_2026_09_17",
+    "kind": "featured_return",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-24",
+    "character_slug": "mimir_ssr_plus",
+    "poster": "herogacha_uppool_img33",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2026_09_17",
+    "kind": "featured_return",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-24",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_09_17",
+    "kind": "featured_return",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-24",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_09_17",
+    "kind": "mythical",
+    "start_date": "2026-09-17",
+    "end_date": "2026-10-01",
+    "characters": [
+      "prometheus_ssr_ex",
+      "artemis_ssr_ex",
+      "thor_ssr_ex",
+      "loki_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "salome_ssr_plus_2026_09_24",
+    "kind": "limited",
+    "start_date": "2026-09-24",
+    "end_date": "2026-10-08",
+    "character_slug": "salome_ssr_plus",
+    "poster": "herogacha_uppool_img37",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Spellblade Aura · Shield Block Aura · Soulbound Roar · Wither",
+    "slug": "wyrmspells_2026_09_24",
+    "kind": "wyrmspell",
+    "start_date": "2026-09-24",
+    "end_date": "2026-10-01",
+    "wyrmspells": [
+      "spellblade_aura",
+      "shield_block_aura",
+      "soulbound_roar",
+      "wither"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "ophelia_ssr_plus_2026_10_01",
+    "kind": "featured_return",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-08",
+    "character_slug": "ophelia_ssr_plus",
+    "poster": "herogacha_uppool_img17",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "orion_ssr_plus_2026_10_01",
+    "kind": "featured_return",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-08",
+    "character_slug": "orion_ssr_plus",
+    "poster": "herogacha_uppool_img05",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_10_01",
+    "kind": "featured_return",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-08",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_10_01",
+    "kind": "featured_return",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-08",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_10_01",
+    "kind": "mythical",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-15",
+    "characters": [
+      "athena_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "ares_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "himiko_ssr_plus_2026_10_08",
+    "kind": "limited",
+    "start_date": "2026-10-08",
+    "end_date": "2026-10-22",
+    "character_slug": "himiko_ssr_plus",
+    "poster": "herogacha_uppool_img46",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_10_15",
+    "kind": "featured_return",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-22",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_10_15",
+    "kind": "featured_return",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-22",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "morgana_ssr_plus_2026_10_15",
+    "kind": "featured_return",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-22",
+    "character_slug": "morgana_ssr_plus",
+    "poster": "herogacha_uppool_img36",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "rin_ssr_plus_2026_10_15",
+    "kind": "featured_return",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-22",
+    "character_slug": "rin_ssr_plus",
+    "poster": "herogacha_uppool_img35",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_10_15",
+    "kind": "mythical",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-29",
+    "characters": [
+      "hela_ssr_ex",
+      "prometheus_ssr_ex",
+      "poseidon_ssr_ex",
+      "hades_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Critical Aura · Magic Resistance Aura · Blessed Roar · Arcane Legacy",
+    "slug": "wyrmspells_2026_10_15",
+    "kind": "wyrmspell",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-22",
+    "wyrmspells": [
+      "critical_aura",
+      "magic_resistance_aura",
+      "blessed_roar",
+      "arcane_legacy"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "arachne_ssr_plus_2026_10_22",
+    "kind": "limited",
+    "start_date": "2026-10-22",
+    "end_date": "2026-11-05",
+    "character_slug": "arachne_ssr_plus",
+    "poster": "herogacha_uppool_img57",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "crassus_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "crassus_ssr_plus",
+    "poster": "herogacha_uppool_img34",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "himiko_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "himiko_ssr_plus",
+    "poster": "herogacha_uppool_img46",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "hitomi_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "hitomi_ssr_plus",
+    "poster": "herogacha_uppool_img40",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "lilith_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "lilith_ssr_plus",
+    "poster": "herogacha_uppool_img39",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "mimir_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "mimir_ssr_plus",
+    "poster": "herogacha_uppool_img33",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "morgana_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "morgana_ssr_plus",
+    "poster": "herogacha_uppool_img36",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "rin_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "rin_ssr_plus",
+    "poster": "herogacha_uppool_img35",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "salome_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "salome_ssr_plus",
+    "poster": "herogacha_uppool_img37",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "tamamo_no_mae_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "tamamo_no_mae_ssr_plus",
+    "poster": "herogacha_uppool_img43",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2026_10_29",
+    "kind": "featured_return",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-05",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_10_29",
+    "kind": "mythical",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-12",
+    "characters": [
+      "hela_ssr_ex",
+      "prometheus_ssr_ex",
+      "artemis_ssr_ex",
+      "thor_ssr_ex",
+      "loki_ssr_ex",
+      "venus_ssr_ex",
+      "apollo_ssr_ex",
+      "ares_ssr_ex",
+      "athena_ssr_ex",
+      "poseidon_ssr_ex",
+      "hades_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "heidrun_ssr_plus_2026_11_05",
+    "kind": "limited",
+    "start_date": "2026-11-05",
+    "end_date": "2026-11-19",
+    "character_slug": "heidrun_ssr_plus",
+    "poster": "herogacha_uppool_img44",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Aura · Flash Heal Aura · Disintegrating Roar · Lightning Phantom",
+    "slug": "wyrmspells_2026_11_05",
+    "kind": "wyrmspell",
+    "start_date": "2026-11-05",
+    "end_date": "2026-11-12",
+    "wyrmspells": [
+      "arcane_aura",
+      "flash_heal_aura",
+      "disintegrating_roar",
+      "lightning_phantom"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2026_11_12",
+    "kind": "featured_return",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-19",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2026_11_12",
+    "kind": "featured_return",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-19",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2026_11_12",
+    "kind": "featured_return",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-19",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_11_12",
+    "kind": "mythical",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-26",
+    "characters": [
+      "athena_ssr_ex",
+      "venus_ssr_ex",
+      "ares_ssr_ex",
+      "thor_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "sade_ssr_plus_2026_11_19",
+    "kind": "limited",
+    "start_date": "2026-11-19",
+    "end_date": "2026-12-03",
+    "character_slug": "sade_ssr_plus",
+    "poster": "herogacha_uppool_img49",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "hitomi_ssr_plus_2026_11_26",
+    "kind": "featured_return",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "character_slug": "hitomi_ssr_plus",
+    "poster": "herogacha_uppool_img40",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "lilith_ssr_plus_2026_11_26",
+    "kind": "featured_return",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "character_slug": "lilith_ssr_plus",
+    "poster": "herogacha_uppool_img39",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "mimir_ssr_plus_2026_11_26",
+    "kind": "featured_return",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "character_slug": "mimir_ssr_plus",
+    "poster": "herogacha_uppool_img33",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "salome_ssr_plus_2026_11_26",
+    "kind": "featured_return",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "character_slug": "salome_ssr_plus",
+    "poster": "herogacha_uppool_img37",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_11_26",
+    "kind": "mythical",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-10",
+    "characters": [
+      "hermes_ssr_ex",
+      "hela_ssr_ex",
+      "apollo_ssr_ex",
+      "poseidon_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Breaching Aura · Bulwark Aura · Purifying Roar · Immovable Resolve",
+    "slug": "wyrmspells_2026_11_26",
+    "kind": "wyrmspell",
+    "start_date": "2026-11-26",
+    "end_date": "2026-12-03",
+    "wyrmspells": [
+      "breaching_aura",
+      "bulwark_aura",
+      "purifying_roar",
+      "immovable_resolve"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "kurumi_tokisaki_ssr_plus_2026_12_03",
+    "kind": "limited",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-17",
+    "character_slug": "kurumi_tokisaki_ssr_plus",
+    "poster": "herogacha_uppool_img62",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2026_12_10",
+    "kind": "featured_return",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-17",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "morgana_ssr_plus_2026_12_10",
+    "kind": "featured_return",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-17",
+    "character_slug": "morgana_ssr_plus",
+    "poster": "herogacha_uppool_img36",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "tamamo_no_mae_ssr_plus_2026_12_10",
+    "kind": "featured_return",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-17",
+    "character_slug": "tamamo_no_mae_ssr_plus",
+    "poster": "herogacha_uppool_img43",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2026_12_10",
+    "kind": "featured_return",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-17",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_12_10",
+    "kind": "mythical",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-24",
+    "characters": [
+      "hermes_ssr_ex",
+      "artemis_ssr_ex",
+      "prometheus_ssr_ex",
+      "loki_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "tohka_yatogami_ssr_plus_2026_12_17",
+    "kind": "limited",
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-02",
+    "character_slug": "tohka_yatogami_ssr_plus",
+    "poster": "herogacha_uppool_img60",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Critical Aura · Magic Resistance Aura · Blessed Roar · Arcane Legacy",
+    "slug": "wyrmspells_2026_12_17",
+    "kind": "wyrmspell",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-24",
+    "wyrmspells": [
+      "critical_aura",
+      "magic_resistance_aura",
+      "blessed_roar",
+      "arcane_legacy"
+    ],
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "brynhild_ssr_plus_2026_12_24",
+    "kind": "featured_return",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "character_slug": "brynhild_ssr_plus",
+    "poster": "herogacha_uppool_img20",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "mordred_ssr_plus_2026_12_24",
+    "kind": "featured_return",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "character_slug": "mordred_ssr_plus",
+    "poster": "herogacha_uppool_img19",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "rin_ssr_plus_2026_12_24",
+    "kind": "featured_return",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "character_slug": "rin_ssr_plus",
+    "poster": "herogacha_uppool_img35",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "kurumi_tokisaki_ssr_plus_2026_12_24",
+    "kind": "limited",
+    "start_date": "2026-12-24",
+    "end_date": "2027-01-02",
+    "character_slug": "kurumi_tokisaki_ssr_plus",
+    "poster": "herogacha_uppool_img62",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2026_12_24",
+    "kind": "mythical",
+    "start_date": "2026-12-24",
+    "end_date": "2027-01-07",
+    "characters": [
+      "hela_ssr_ex",
+      "venus_ssr_ex",
+      "athena_ssr_ex",
+      "hades_ssr_ex"
+    ],
+    "last_updated": 1797205638
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "arsene_lupin_ssr_plus_2026_12_31",
+    "kind": "limited",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-14",
+    "character_slug": "arsene_lupin_ssr_plus",
+    "poster": "herogacha_uppool_img48",
+    "last_updated": 1796617811
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "arachne_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "arachne_ssr_plus",
+    "poster": "herogacha_uppool_img57",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "asmodeus_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "asmodeus_ssr_plus",
+    "poster": "herogacha_uppool_img32",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "azure_dragon_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "azure_dragon_ssr_plus",
+    "poster": "herogacha_uppool_img24",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "caesar_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "caesar_ssr_plus",
+    "poster": "herogacha_uppool_img29",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "gabriele_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "gabriele_ssr_plus",
+    "poster": "herogacha_uppool_img10",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "heidrun_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "heidrun_ssr_plus",
+    "poster": "herogacha_uppool_img44",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "himiko_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "himiko_ssr_plus",
+    "poster": "herogacha_uppool_img46",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "hitomi_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "hitomi_ssr_plus",
+    "poster": "herogacha_uppool_img40",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "jing_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "jing_ssr_plus",
+    "poster": "herogacha_uppool_img26",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "lilith_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "lilith_ssr_plus",
+    "poster": "herogacha_uppool_img39",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "mimir_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "mimir_ssr_plus",
+    "poster": "herogacha_uppool_img33",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "morgana_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "morgana_ssr_plus",
+    "poster": "herogacha_uppool_img36",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "pompey_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "pompey_ssr_plus",
+    "poster": "herogacha_uppool_img18",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "rin_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "rin_ssr_plus",
+    "poster": "herogacha_uppool_img35",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Illusion Veil",
+    "slug": "sade_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "sade_ssr_plus",
+    "poster": "herogacha_uppool_img49",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "salome_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "salome_ssr_plus",
+    "poster": "herogacha_uppool_img37",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Otherworld Return",
+    "slug": "spimo_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "spimo_ssr_plus",
+    "poster": "herogacha_uppool_img28",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Arcane Wisdom",
+    "slug": "talos_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "talos_ssr_plus",
+    "poster": "herogacha_uppool_img27",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Wild Spirit",
+    "slug": "tamamo_no_mae_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "tamamo_no_mae_ssr_plus",
+    "poster": "herogacha_uppool_img43",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vermilion_bird_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "vermilion_bird_ssr_plus",
+    "poster": "herogacha_uppool_img31",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "vivienne_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "vivienne_ssr_plus",
+    "poster": "herogacha_uppool_img21",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Sanctum Glory",
+    "slug": "xuanwu_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "xuanwu_ssr_plus",
+    "poster": "herogacha_uppool_img45",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Elemental Echo",
+    "slug": "zagreus_ssr_plus_2027_01_07",
+    "kind": "featured_return",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "character_slug": "zagreus_ssr_plus",
+    "poster": "herogacha_uppool_img25",
+    "last_updated": 1798091408
+  },
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon_2027_01_07",
+    "kind": "mythical",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-21",
+    "characters": [
+      "zeus_ssr_ex",
+      "hermes_ssr_ex",
+      "thor_ssr_ex",
+      "apollo_ssr_ex"
+    ],
+    "last_updated": 1798076235
+  }
+]

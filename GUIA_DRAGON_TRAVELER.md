@@ -4,7 +4,36 @@ Referência de 18/12/2026 · Perun 4 · [Registro original](BASE_DA_CONTA.md)
 
 Objetivo adotado para comparar investimentos enquanto não há um modo favorito definido: avançar na campanha e nas Ruínas, preservar personagens limitados e abrir o Despertar Divino. A formação mais forte do perfil serve de ponto de partida. A vitória em cada modo é a medida de resultado.
 
-## A decisão urgente é a Kotori
+## Prioridades atualizadas em 18/12 após o Showdown
+
+**Variante contra dois assassinos ([fight3](Capturas/batalhas/fight3)).** Se Kurumi conseguir vencer só com o dragão preto, deslocar Oberonnie para o lugar de Siegfried ao lado de Kotori no time 2. Nesta vitória, os dois tanques receberam 41,8% do dano e Ifrit sobreviveu até o fim. Vivienne caiu primeiro. Se isso custar a vitória, observar o primeiro salto dos assassinos e testar Oberonnie no ponto atacado, mantendo equipamentos e auras. Falta comparar as formações contra os mesmos inimigos.
+
+**Última hipótese do jogador.** Comprar quatro Kotoris com folhas para preservar os dourados. Custos totais em diamantes conforme as projeções abaixo, sem gastar OWS, com quatro pacotes baratos disponíveis e 600 folhas efetivas por pacote.
+
+| Folhas previstas | 2 cartas + 2 dourados | 3 cartas + 1 dourado | 4 cartas sem dourados |
+|---|---:|---:|---:|
+| 2.698 | 4.000 | 16.000 | 25.600 |
+| 2.518 | 4.000 | 16.000 | 25.600 |
+
+O Check-In Guide não renovou. Em ambos os cenários, preservar os dois dourados comprando quatro cartas em vez de duas custa mais 21.600 diamantes. Restariam 276 tiros após comprar quatro, considerando o saldo registrado e os 56 tickets. Nenhuma rota garante Tohka Diamante com o estoque confirmado.
+
+**Teste atual após [fight2](Capturas/batalhas/fight2).** Manter o equipamento na Ifrit enquanto a Kurumi vencer. A Ifrit passou de 46,5 mil para 55,1 mil de dano por segundo viva entre as duas últimas vitórias. A maior diferença foi sobreviver até o fim. As lutas e alterações simultâneas impedem atribuir o ganho a uma troca específica. Próximo teste se Siegfried voltar a cair cedo na linha superior: deslocar só Kotori para a frente dessa linha e observar se o centro fica exposto. Comparar tempo, sobrevivência de Siegfried e segurança da retaguarda. Os testes abaixo são o histórico anterior à redistribuição.
+
+**Prioridade após as [batalhas 163–164](Capturas/batalhas).** Primeiro trocar apenas Ifrit e Melina de posição na retaguarda. Ifrit morreu aos 12 s de uma vitória de 40 s após receber 651,7 mil de dano. Antes ela sobreviveu 62 s sem sofrer dano. Verificar se o ataque segue a posição ou a personagem. Se Melina passar a morrer cedo, desfazer e testar Kotori na linha ameaçada. Manter Vivienne, responsável por 45% da cura. Registrar tempo de vitória e sobrevivência das duas atacantes em três tentativas comparáveis.
+
+No vermelho, manter Physical Damage Aura e Mighty Roar como referência. Testar Drain no lugar de Crit Resist separadamente se Ifrit ou Siegfried perderem vida aos poucos. Contra dano concentrado, observar se conseguem atacar antes de cair. Com sobrevivência estável, comparar Agility (+10 Skill Haste e +10% de velocidade de ataque) com Physical Damage (+25,5% físico), mantendo o resto igual. Não gastar fragmentos até comparar o tempo total.
+
+Esta seção substitui as projeções antigas de gasto abaixo. Conta F2P. Guardar todos os tiros da Tohka enquanto não houver garantia de Diamante, conforme a seção 8 da [base](BASE_DA_CONTA.md).
+
+**Kotori.** Priorizar duas cartas da loja (3.000 folhas), dois slimes dourados e seis bonecas. Faltam 6.064 abates para os dois marcos cumulativos. Com três runs por dia e varredura contando abates, são quatro dias a 506 abates por run ou cinco a 405. Conferir o incremento real após a varredura. O Otherworldly chega em oito dias com 37/60 e três fragmentos diários. A fusão de dois tipos de slime continua sem teste. Se terminar com 2.698 folhas, faltam 302. Um pacote de 4.000 cobre a diferença se os cinco cupons juntos renderem pelo menos duas folhas além das 300 diretas. Conferir antes da compra.
+
+**Equipamentos.** Manter Curseblade na Ifrit durante os testes de posição. Depois testar as luvas da Kurumi na Fenrir, conferindo se o primeiro time continua vencendo. Deixar Last Whisper para um teste separado quando a retaguarda estiver estável.
+
+**Conjuntos.** Melina tem Haste, Energy e Crit em 1/2. As duas armas Energy de Kotori e Melina ocupam o mesmo espaço. Procurar uma peça complementar em outro espaço. Na Fenrir, Healing 1/2 nas luvas pode dar lugar às Dragon Hunter Gauntlets da Kurumi (+10% de ataque) em teste separado. As imagens mostram só parte dos equipamentos de Siegfried e Ifrit.
+
+**Wyrmspells.** Para o dragão vermelho, testar Agility Aura primeiro, Swiftstorm ou Swiftspell como alternativas de Haste. Se o time morrer cedo, testar Drain Aura. São sugestões da comunidade, sem garantia de melhor combinação para a fase. [Discussão sobre auras](https://www.reddit.com/r/Dragon_Traveler/comments/1uihjwf/golden_clover_store/) e [atributos por dragão](https://www.reddit.com/r/Dragon_Traveler/comments/1w24ut8/wyrmspells/).
+
+## Cenário de contingência da Kotori sem slimes
 
 O plano antigo subestima o custo do Diamante. A [loja](Capturas/hot%20spring/Captura%20de%20Tela%20%28108%29.png) vende uma Kotori de **5★ amarelas** por 1.500 folhas. Os dois espaços da promoção final pedem **duas unidades de 6★ amarelas**. Sem slimes ou sobras, são quatro cartas da loja, **6.000 folhas**, mais seis bonecas de 6★ compatíveis. A prévia de reset da conta devolvendo sete unidades e 34 bonecas é consistente com esse cálculo.
 
@@ -14,12 +43,12 @@ O [guia global de materiais](https://hideoutguides.com/games/dragon-traveler/gen
 
 O [anúncio global](https://news.game-tree.com/jx/dtofficialnewsen/20261202/1237.html) informa encerramento em 02/01/2027 às 04h59 UTC−6, ou 07h59 de Brasília. Confirme o relógio da loja. O comunicado descreve login, história, tarefas e minijogo, sem garantir outro ciclo após 14/14. Resgate também a história Welcome! se ainda houver prêmios.
 
-Projeção a partir de 178 folhas e 14 dias completos. Premissas do registro: 60 folhas por cupom, 60 diretas por dia, dois cupons de tarefas e possivelmente três de login. Os valores abaixo pressupõem que ainda não houve troca durante esses 14 dias.
+Check-in encerrado em 14/14, com 13d 23h no relógio. A partir das 178 folhas registradas, cada coleta diária rende 60 diretas e dois cupons de 60. Conte a coleta de hoje apenas se ainda não estiver no saldo.
 
 | Cenário | Folhas grátis com saldo | Falta para 6.000 | Complemento em diamantes |
 |---|---:|---:|---:|
-| Sem novo login diário | 2.698 | 3.302 | 25.600 |
-| Com três cupons extras por dia | 5.218 | 782 | 8.000 |
+| 14 coletas | 2.698 | 3.302 | 25.600 |
+| 13 coletas | 2.518 | 3.482 | 25.600 |
 
 Na [tela de pacotes](Capturas/hot%20spring/Captura%20de%20Tela%20%28109%29.png), a oferta de 4.000 dá 300 folhas e cinco cupons. A de 4.800 dá dez cupons. Ambas rendem 600 folhas se cada cupom render 60. Com quatro ofertas baratas disponíveis, seis pacotes custam 4 × 4.000 + 2 × 4.800. Verifique o estoque e o rendimento de uma varredura antes de comprar. Se o ganho variar, refaça a conta.
 
@@ -51,7 +80,7 @@ Para calcular o próximo objetivo, subtraia as linhas e depois desconte o invent
 
 **Reset e troca.** A tela permite reset a partir de 6★ e bloqueia SSR ou superior no máximo. Na captura, as tentativas gratuitas acabaram e o custo era 500 diamantes. Confira o retorno na prévia. Star Swap é uma operação diferente. Evite usar qualquer uma para testar elegibilidade.
 
-**Despertar Divino.** Planeje cinco SSR ou SSR+ Diamante por evolução real. A conta registra 1/5 com Kurumi. Kotori, Fenrir e Siegfried levariam a 4/5. Compare Melina e Oberonnie para a quinta vaga, incluindo as bonecas de cada classe. Confira o contador após cada promoção. [Discussão sobre Divine Crystals](https://www.reddit.com/r/Dragon_Traveler/comments/1qxaw6b/what_are_divine_crystals_for/) descreve atributos e melhorias de habilidades após o desbloqueio. Custos e tempos por etapa precisam de confirmação local. Um cristal custa o mesmo que duas cartas da Kotori na loja atual.
+**Despertar Divino.** Planeje cinco SSR ou SSR+ Diamante por evolução real. A conta registra 1/5 com Kurumi. Kotori e Fenrir levariam a 3/5. Siegfried está sem novos investimentos. Compare Melina e Oberonnie para as demais vagas, incluindo as bonecas de cada classe. Confira o contador após cada promoção. [Discussão sobre Divine Crystals](https://www.reddit.com/r/Dragon_Traveler/comments/1qxaw6b/what_are_divine_crystals_for/) descreve atributos e melhorias de habilidades após o desbloqueio. Custos e tempos por etapa precisam de confirmação local. Um cristal custa o mesmo que duas cartas da Kotori na loja atual.
 
 ## Combate e formação
 
@@ -71,7 +100,7 @@ Na campanha e nas Ruínas, repita cada variante três vezes na mesma fase, sem t
 
 ## Invocações e rotina
 
-Se o banner da Tohka ainda indicar garantia da personagem em até 37 e aceitar os 56 tickets registrados, uma cópia deixa pelo menos 19 tickets. Pare quando ela sair e confira o próximo marco. A primeira cópia abre a personagem, mas não assegura que substitua um titular. Com 300 diamantes por tiro, 25.600 equivalem a 85 tiros inteiros. Esse é o custo de oportunidade do cenário caro da Kotori.
+Para Tohka, só conte recompensas garantidas. Confira cópias por marcos, substitutos disponíveis após Kotori e a garantia do banner antes do primeiro tiro.
 
 Antes de invocar, leia alvo garantido, moeda aceita, prazo e transferência do contador daquela modalidade. O número 37 isolado não comprova transferência. Não use as datas CN do registro como calendário global.
 

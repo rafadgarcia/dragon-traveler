@@ -1,0 +1,2198 @@
+[
+  {
+    "name": "Dwarf Warrior",
+    "slug": "dwarf_warrior_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "dwarf_warrior_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Mummy",
+    "slug": "mummy_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "mummy_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Eurytion",
+    "slug": "eurytion_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "eurytion_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Oberonnie",
+    "slug": "oberonnie_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "oberonnie_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "oberonnie_whispers_in_the_woods"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Drasill",
+    "slug": "drasill_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "drasill_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Gudong",
+    "slug": "gudong_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "gudong_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Goren",
+    "slug": "goren_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "goren_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Herman",
+    "slug": "herman_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "king_of_beasts_herman_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "herman_roughhousing_at_break_time"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Anubis",
+    "slug": "anubis_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "anubis_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Helveil",
+    "slug": "helveil_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "helveil_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "helveil_promised_heart"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Pompey",
+    "slug": "pompey_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "pompey_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "pompey_beneath_the_armor"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Dvalin",
+    "slug": "dvalin_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "dvalin_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "dvalinn_special_training"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Caesar",
+    "slug": "caesar_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "caesar_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "caesar_after_board_games"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Salome",
+    "slug": "salome_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "salome_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Xuanwu",
+    "slug": "xuanwu_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "xuanwu_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Heidrun",
+    "slug": "heidrun_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "heidrun_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Galahad",
+    "slug": "galahad_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "galahad_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Kotori Itsuka",
+    "slug": "kotori_itsuka_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "kotori_itsuka_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Athena",
+    "slug": "athena_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "athena_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "athena_lovers_promise"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Athena's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Prometheus",
+    "slug": "prometheus_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "prometheus_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "prometheus_director_on_set"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Prometheus's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Gaia",
+    "slug": "gaia_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "gaia_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "gaia_sweet_rain_after_dark"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to view Gaia's romantic background up close."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Viel",
+    "slug": "viel_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "viel_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Goblin War Drummer",
+    "slug": "goblin_war_drummer_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "goblin_war_drummer_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Siren",
+    "slug": "siren_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "siren_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Flora",
+    "slug": "flora_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "flora_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Atanith",
+    "slug": "atanith_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "atanith_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "atanith_two_companions"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Caligula",
+    "slug": "caligula_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "caligula_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Chiron",
+    "slug": "chiron_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "chiron_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "chiron_lessons_unfinished"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Scheherazade",
+    "slug": "scheherazade_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "scheherazade_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "scheherazade_once_in_a_lifetime"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Titania",
+    "slug": "titania_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "titania_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "titania_invitation_from_the_fairy_queen"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ophelia",
+    "slug": "ophelia_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "ophelia_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "ophelia_effective_immediately"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Vivienne",
+    "slug": "vivienne_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "vivienne_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "vivienne_a_wish_meant_for_me"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Spimo",
+    "slug": "spimo_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "spimo_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Morgana",
+    "slug": "morgana_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "morgana_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Bice",
+    "slug": "bice_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "bice_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Quetzal",
+    "slug": "quetzal_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "quetzal_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Honoka",
+    "slug": "honoka_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "honoka_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Venus",
+    "slug": "venus_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "venus_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "venus_bath_of_love"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Venus's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hela",
+    "slug": "hela_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hela_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "hela_heartfelt_whip"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to admire Hela's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hypnos",
+    "slug": "hypnos_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "sleep_goddess_chibi_avatar"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to view Hypnos's romantic background up close."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Sword Dancer",
+    "slug": "sword_dancer_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "sword_dancer_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Boar Knight",
+    "slug": "boar_knight_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "boar_knight_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Bladeheart",
+    "slug": "bladeheart_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "bladeheart_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Fenrir",
+    "slug": "fenrir_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "fenrir_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "fenrir_waking_surprise"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lancelot",
+    "slug": "lancelot_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "lancelot_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "lancelot_a_knight_unlike_any_other"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Nemesis",
+    "slug": "nemesis_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "nemesis_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "nemesis_the_greatest_comfort"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Pan Junbao",
+    "slug": "pan_junbao_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "pan_junbao_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Siegrid",
+    "slug": "siegrid_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "siegrid_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "siegrid_shoreline_stroll"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "White Tiger",
+    "slug": "white_tiger_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "white_tiger_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "white_tiger_the_secret_of_strength"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Jormungandr",
+    "slug": "jormungandr_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "jormungandr_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "jormungandr_budding_courage"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Mordred",
+    "slug": "mordred_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "death_knight_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "mordred_before_eternity"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Zagreus",
+    "slug": "zagreus_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "zagreus_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "zagreus_underworld_rose"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Rin",
+    "slug": "rin_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "rin_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "rin_drunken_cat"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lilith",
+    "slug": "lilith_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "lilith_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Kasumi",
+    "slug": "kasumi_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "kasumi_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Pinocchio",
+    "slug": "pinocchio_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "pinocchio_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hades",
+    "slug": "hades_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hades_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "hades_the_other_face_of_the_underworld_king"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Hades's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hermes",
+    "slug": "hermes_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hermes_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "hermes_tic_tac_toe"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Hermes's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Siegfried",
+    "slug": "siegfried_r",
+    "rewards": [
+      {
+        "level": 2,
+        "kind": "date",
+        "date_slug": "siegfried_heartfelt_words"
+      },
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "siegfried_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Goblin Battering Ram",
+    "slug": "goblin_battering_ram_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "goblin_battering_ram_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Grimnir",
+    "slug": "grimnir_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "grimnir_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Murphy",
+    "slug": "murphy_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "murphy_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Asteros",
+    "slug": "asteros_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "asteros_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Beowulf",
+    "slug": "beowulf_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "beowulf_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Guna",
+    "slug": "guna_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "heroic_warrior_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "guna_the_meaning_of_training"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Brynhild",
+    "slug": "brynhild_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "brynhild_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "brynhild_a_gift_of_sweet_dreams"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Marylis",
+    "slug": "marylis_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "marylis_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "marylis_dampened_heart"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Arthur",
+    "slug": "arthur_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "arthur_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "arthur_hidden_feelings"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Tyrfing",
+    "slug": "tyrfing_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "tyrfing_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "tyrfing_battle_intermission"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Azure Dragon",
+    "slug": "azure_dragon_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "azure_dragon_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "azure_dragon_delicate_new_chef"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Asmodeus",
+    "slug": "asmodeus_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "asmodeus_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "asmodeus_sea_teaching"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Andvari",
+    "slug": "andvari_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "andvari_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "andvari_desire_to_win"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hitomi",
+    "slug": "hitomi_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hitomi_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "hitomi_drinking_game"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Sade",
+    "slug": "sade_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "sade_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Marie Rose",
+    "slug": "marie_rose_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "marie_rose_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Tohka Yatogami",
+    "slug": "tohka_yatogami_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "tohka_yatogami_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ares",
+    "slug": "ares_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "ares_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "ares_a_surge_of_warmth"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Ares' heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Thor",
+    "slug": "thor_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "thor_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "thor_after_class_time_for_two"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to appreciate Thor's Intimacy background"
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hercules",
+    "slug": "hercules_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hercules_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "hercules_alcohol_test"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifier to view Hercules's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Wood Elf Archer",
+    "slug": "wood_elf_archer_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "wood_elf_archer_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Dwarven Cannoneer",
+    "slug": "dwarven_cannoneer_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "dwarven_cannoneer_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Nessus",
+    "slug": "nessus_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "nessus_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Polyphemus",
+    "slug": "polyphemus_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "polyphemus_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lorilin",
+    "slug": "lorilin_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "lorilin_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "lorilin_eye_of_the_beholder"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Van Helsing",
+    "slug": "van_helsing_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "van_helsing_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "van_helsing_prey_of_a_lifetime"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Medusa",
+    "slug": "medusa_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "medusa_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "medusa_statue_of_love"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ifrit",
+    "slug": "ifrit_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "ifrit_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "ifrit_moth_to_a_flame"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Huginn & Muninn",
+    "slug": "huginn_muninn_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "huginn_muninn_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "huginn_muninn_melting_ice"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Orion",
+    "slug": "orion_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "froststar_hunter_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "orion_beach_fun"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Ningrose",
+    "slug": "ningrose_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "corrupted_bloom_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "ningrose_sharing_pain"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Mimir",
+    "slug": "mimir_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "giant_of_wisdom_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "mimir_librarian"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Jing",
+    "slug": "jing_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "crimson_thornblade_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "jing_the_legend_of_the_carousel"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Himiko",
+    "slug": "himiko_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "spellbreaker_miko_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Arsène Lupin",
+    "slug": "arsene_lupin_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "phantom_thief_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "D'Artagnan",
+    "slug": "dartagnan_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "dartagnan_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Kurumi Tokisaki",
+    "slug": "kurumi_tokisaki_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "kurumi_tokisaki_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Apollo",
+    "slug": "apollo_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "apollo_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "apollo_light_gods_sunshine"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Apollo's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Artemis",
+    "slug": "artemis_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "artemis_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "artemis_light_year_love"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Artemis' heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Hera",
+    "slug": "hera_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "hera_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "hera_all_of_me"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to admire Hera's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Dwarven Sage",
+    "slug": "dwarven_sage_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "dwarven_sage_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Pharaoh",
+    "slug": "pharaoh_r",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "pharaoh_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Buck",
+    "slug": "buck_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "buck_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Kleina",
+    "slug": "kleina_sr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "kleina_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Cerberus",
+    "slug": "cerberus_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "cerberus_chibi_avatar"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Melina",
+    "slug": "melina_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "melina_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "melina_warmth_in_my_palm"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Cleopatra",
+    "slug": "cleopatra_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "cleopatra_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "cleopatra_queens_command"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Telperion",
+    "slug": "telperion_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "telperion_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "telperion_light_in_the_darkness"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Nanalie",
+    "slug": "nanalie_ssr",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "nanalie_chibi_avatar"
+      },
+      {
+        "level": 5,
+        "kind": "date",
+        "date_slug": "nanalie_princess_of_the_forest"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Gabriele",
+    "slug": "gabriele_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "gabriele_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "gabriele_angelic_wedding_dress"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Gullveig",
+    "slug": "gullveig_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "gullveig_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "gullveig_my_confidant"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Faust",
+    "slug": "faust_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "faust_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "faust_your_gaze_6603301"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Talos",
+    "slug": "talos_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "talos_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "talos_form_an_oath_with_me"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Crassus",
+    "slug": "crassus_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "crassus_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "crassus_conquer_the_heart_and_the_land"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Vermilion Bird",
+    "slug": "vermilion_bird_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "vermilion_bird_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "date",
+        "date_slug": "vermilion_bird_dripping_wet"
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Tamamo-no-Mae",
+    "slug": "tamamo_no_mae_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "tamamo_no_mae_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Yekaterina",
+    "slug": "yekaterina_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "yekaterina_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Arachne",
+    "slug": "arachne_ssr_plus",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "arachne_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Poseidon",
+    "slug": "poseidon_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "poseidon_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "poseidon_a_fateful_encounter"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Poseidon's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Loki",
+    "slug": "loki_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "loki_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "loki_just_a_game"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Loki's heartwarming background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Zeus",
+    "slug": "zeus_ssr_ex",
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "zeus_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "zeus_sparkling_champagne"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlock the magnifying glass to admire Zeus's captivating background."
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Erato",
+    "slug": "erato_ssr_plus",
+    "is_global": false,
+    "machine_translated": true,
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "erato_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Urd",
+    "slug": "urd_ssr_ex",
+    "is_global": false,
+    "machine_translated": true,
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "urd_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "urd_hidden_attraction"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Urd's heartwarming background"
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Drake",
+    "slug": "drake_ssr_plus",
+    "is_global": false,
+    "machine_translated": true,
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "drake_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Aibell",
+    "slug": "aibell_ssr_plus",
+    "is_global": false,
+    "machine_translated": true,
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "aibell_chibi_avatar"
+      },
+      {
+        "level": 8,
+        "kind": "item",
+        "resource_slug": "whispers_of_the_heart",
+        "quantity": 5
+      }
+    ],
+    "last_updated": 1796769187
+  },
+  {
+    "name": "Lucifer",
+    "slug": "lucifer_ssr_ex",
+    "is_global": false,
+    "machine_translated": true,
+    "rewards": [
+      {
+        "level": 3,
+        "kind": "avatar",
+        "avatar_slug": "lucifer_chibi_avatar"
+      },
+      {
+        "level": 10,
+        "kind": "date",
+        "date_slug": "lucifer_love_airdrop"
+      },
+      {
+        "level": 16,
+        "kind": "perk",
+        "description": "Unlocks a magnifying glass to appreciate Lucifer's heartwarming background"
+      },
+      {
+        "level": 20,
+        "kind": "perk",
+        "description": "Heart Trial Sweep: Shard drop rate increased to 100%."
+      }
+    ],
+    "last_updated": 1798091408
+  }
+]

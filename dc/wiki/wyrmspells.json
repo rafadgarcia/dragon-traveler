@@ -1,0 +1,3434 @@
+[
+  {
+    "name": "Master Damage Boost Aura",
+    "slug": "master_damage_boost_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "UR+",
+        "effect": "While active, all allies gain 100% Bonus Damage.\n(Master Magic can only be inlaid, not equipped. Its inheritance effect can be increased through the Magical Star Chart.)",
+        "child_effect": "While active, all allies gain 25% Bonus Damage.\n(Master Magic can only be inlaid, not equipped. Its inheritance effect can be increased through the Magical Star Chart.)"
+      }
+    ],
+    "sources": [
+      "invocation_20227"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Agility Aura",
+    "slug": "agility_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6 Skill Haste and 6% Attack Speed."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10 Skill Haste and 10% Attack Speed."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14 Skill Haste and 14% Attack Speed."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18 Skill Haste and 18% Attack Speed."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22 Skill Haste and 22% Attack Speed.",
+        "child_effect": "While active, all allies gain 5.5 Skill Haste and 5.5% Attack Speed."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 34 Skill Haste and 34% Attack Speed.",
+        "child_effect": "While active, all allies gain 8.5 Skill Haste and 8.5% Attack Speed."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Brutality Aura",
+    "slug": "brutality_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Critical Hit and 6% Critical Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Critical Hit and 10% Critical Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Critical Hit and 14% Critical Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Critical Hit and 18% Critical Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Critical Hit and 22% Critical Damage.",
+        "child_effect": "While active, all allies gain 55 Critical Hit and 5.5% Critical Damage."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 340 Critical Hit and 34% Critical Damage.",
+        "child_effect": "While active, all allies gain 85 Critical Hit and 8.5% Critical Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Leech Aura",
+    "slug": "leech_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 4% Attack and 3% Lifesteal."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 7% Attack and 5% Lifesteal."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 10% Attack and 7% Lifesteal."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 13% Attack and 9% Lifesteal."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 16% Attack and 11% Lifesteal.",
+        "child_effect": "While active, all allies gain 4% Attack and 2.75% Lifesteal."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 24% Attack and 17% Lifesteal.",
+        "child_effect": "While active, all allies gain 6% Attack and 4.25% Lifesteal."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Swiftstorm Aura",
+    "slug": "swiftstorm_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6 Skill Haste and 6% Critical Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10 Skill Haste and 10% Critical Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14 Skill Haste and 14% Critical Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18 Skill Haste and 18% Critical Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22 Skill Haste and 22% Critical Damage.",
+        "child_effect": "While active, all allies gain 5.5 Skill Haste and 5.5% Critical Damage."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 34 Skill Haste and 34% Critical Damage.",
+        "child_effect": "While active, all allies gain 8.5 Skill Haste and 8.5% Critical Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Extreme Crit Drain Aura",
+    "slug": "extreme_crit_drain_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "SSR+",
+        "effect": "While active, all allies gain 220 Crit, 22% Crit Damage, and 11% Lifesteal.",
+        "child_effect": "While active, all allies gain 55 Crit, 5.5% Crit Damage, and 2.75% Lifesteal."
+      }
+    ],
+    "sources": [
+      "invocation_20227"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Arcane Aura",
+    "slug": "arcane_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 12% Overdrive Damage Boost and 6% Magic Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 20% Overdrive Damage Boost and 10% Magic Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 28% Overdrive Damage Boost and 14% Magic Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 36% Overdrive Damage Boost and 18% Magic Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 44% Overdrive Damage Boost and 22% Magic Damage.",
+        "child_effect": "While active, all allies gain 11% Overdrive Damage Boost and 5.5% Magic Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Attack Aura",
+    "slug": "attack_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6% Attack."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10% Attack."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14% Attack."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18% Attack."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22% Attack.",
+        "child_effect": "While active, all allies gain 5.5% Attack."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Attack Speed Aura",
+    "slug": "attack_speed_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 12% Attack Speed."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 20% Attack Speed."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 28% Attack Speed."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 36% Attack Speed."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 44% Attack Speed.",
+        "child_effect": "While active, all allies gain 11% Attack Speed."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Breaching Aura",
+    "slug": "breaching_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Break and 80 Hit."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Break and 135 Hit."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Break and 190 Hit."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Break and 245 Hit."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Break and 300 Hit.",
+        "child_effect": "While active, all allies gain 75 Break and 75 Hit."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Break Aura",
+    "slug": "break_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Break."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Break."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Break."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Break."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Break.",
+        "child_effect": "While active, all allies gain 110 Break."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Crit Aura",
+    "slug": "crit_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Critical Hit."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Critical Hit."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Critical Hit."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Critical Hit."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Critical Hit.",
+        "child_effect": "While active, all allies gain 110 Critical Hit."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Critical Aura",
+    "slug": "critical_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Crit and 80 Hit."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Crit and 135 Hit."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Crit and 190 Hit."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Crit and 245 Hit."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Crit and 300 Hit.",
+        "child_effect": "While active, all allies gain 75 Crit and 75 Hit."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Haste Aura",
+    "slug": "haste_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Crit and 6% Attack Speed."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Crit and 10% Attack Speed."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Crit and 14% Attack Speed."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Crit and 18% Attack Speed."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Crit and 22% Attack Speed.",
+        "child_effect": "While active, all allies gain 55 Crit and 5.5% Attack Speed."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Hit Aura",
+    "slug": "hit_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Accuracy."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Accuracy."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Accuracy."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Accuracy."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Accuracy.",
+        "child_effect": "While active, all allies gain 110 Accuracy."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Magic Crit Aura",
+    "slug": "magic_crit_aura",
+    "is_global": false,
+    "machine_translated": true,
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6% Magic Damage and 6% Crit Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10% Magic Damage and 10% Crit Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14% Magic Damage and 14% Crit Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18% Magic Damage and 18% Crit Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22% Magic Damage and 22% Crit Damage.",
+        "child_effect": "While active, all allies gain 5.5% Magic Damage and 5.5% Crit Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Magic Damage Aura",
+    "slug": "magic_damage_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Magic Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Magic Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Magic Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Magic Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Magic Damage.",
+        "child_effect": "While active, all allies gain 8.25% Magic Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Mystic Aura",
+    "slug": "mystic_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 12% Overdrive Damage Boost and 60 Hit."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 20% Overdrive Damage Boost and 100 Hit."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 28% Overdrive Damage Boost and 140 Hit."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 36% Overdrive Damage Boost and 180 Hit."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 44% Overdrive Damage Boost and 220 Hit.",
+        "child_effect": "While active, all allies gain 11% Overdrive Damage Boost and 55 Hit."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Physical Damage Aura",
+    "slug": "physical_damage_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Physical Damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Physical Damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Physical Damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Physical Damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Physical Damage.",
+        "child_effect": "While active, all allies gain 8.25% Physical Damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shattering Aura",
+    "slug": "shattering_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 8% Crit Damage and 80 Break."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 13.5% Crit Damage and 135 Break."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 19% Crit Damage and 190 Break."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 24.5% Crit Damage and 245 Break."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 30% Crit Damage and 300 Break.",
+        "child_effect": "While active, all allies gain 7.5% Crit Damage and 75 Break."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Spellblade Aura",
+    "slug": "spellblade_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6% physical damage and 6% magic damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10% physical damage and 10% magic damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14% physical damage and 14% magic damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18% physical damage and 18% magic damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22% physical damage and 22% magic damage.",
+        "child_effect": "While active, all allies gain 5.5% physical damage and 5.5% magic damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Swiftspell Aura",
+    "slug": "swiftspell_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 4 Skill Haste and 8% magic damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 6.7 Skill Haste and 13.4% magic damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 9.4 Skill Haste and 18.8% magic damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 12.1 Skill Haste and 24.2% magic damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 14.8 Skill Haste and 29.6% magic damage.",
+        "child_effect": "While active, all allies gain 3.7 Skill Haste and 7.4% magic damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Swiftstrike Aura",
+    "slug": "swiftstrike_aura",
+    "type": "Breach",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 4% Attack Speed and 8% physical damage."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 6.7% Attack Speed and 13.4% physical damage."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 9.4% Attack Speed and 18.8% physical damage."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 12.1% Attack Speed and 24.2% physical damage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 14.8% Attack Speed and 29.6% physical damage.",
+        "child_effect": "While active, all allies gain 3.7% Attack Speed and 7.4% physical damage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Arcane Blessing",
+    "slug": "arcane_blessing",
+    "type": "Dragon's Call",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 30% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 50% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 70% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 90% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 110% of their Attack. This effect can stack up to 3 times and lasts 6s.",
+        "child_effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 27.5% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 170% of their Attack. This effect can stack up to 3 times and lasts 6s.",
+        "child_effect": "While active, whenever an allied Luminary uses a skill, they gain a shield equal to 42.5% of their Attack. This effect can stack up to 3 times and lasts 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Blessing of Grace",
+    "slug": "blessing_of_grace",
+    "type": "Dragon's Call",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, increases 8% Attack and dual defenses for our Luminaries in {grace} Status."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, increases 13.5% Attack and dual defenses for our Luminaries in {grace} Status."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, increases 19% Attack and dual defenses for our Luminaries in {grace} Status."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, increases 24.5% Attack and dual defenses for our Luminaries in {grace} Status."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, increases 30% Attack and dual defenses for our Luminaries in {grace} Status.",
+        "child_effect": "While active, increases 7.5% Attack and dual defenses for our Luminaries in {grace} Status."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, increases 46% Attack and dual defenses for our Luminaries in {grace} Status.",
+        "child_effect": "While active, increases 11.5% Attack and dual defenses for our Luminaries in {grace} Status."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Costly Bane",
+    "slug": "costly_bane",
+    "type": "Dragon's Call",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 20%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 32.5%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 45%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 57.5%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 70%.",
+        "child_effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 17.5%."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 100%.",
+        "child_effect": "While active, if an enemy Luminary uses an Overdrive with Energy Consumption higher than the original, reduces Overdrive Damage Boost by 25%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Efficiency Mastery",
+    "slug": "efficiency_mastery",
+    "type": "Dragon's Call",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 25%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 40%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 55%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 70%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 85%.",
+        "child_effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 21.25%."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 135%.",
+        "child_effect": "While active, if an ally Luminary uses an Overdrive with Energy Consumption lower than the original, increases the Overdrive damage of this skill by 33.75%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Furious Flurry",
+    "slug": "furious_flurry",
+    "type": "Dragon's Call",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 4% for 3s. This effect can stack up to 6 times."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 6.6% for 3s. This effect can stack up to 6 times."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 9.2% for 3s. This effect can stack up to 6 times."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 11.8% for 3s. This effect can stack up to 6 times."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 14.4% for 3s. This effect can stack up to 6 times.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 3.6% for 3s. This effect can stack up to 6 times."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 22.4% for 3s. This effect can stack up to 6 times.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, each time they cast a basic attack or skill, their Attack is increased by 5.6% for 3s. This effect can stack up to 6 times."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Graveyard Guardian",
+    "slug": "graveyard_guardian",
+    "type": "Dragon's Call",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 3% of its Max HP for 8s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 5% of its Max HP for 8s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 7% of its Max HP for 8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 9% of its Max HP for 8s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 11% of its Max HP for 8s.",
+        "child_effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 2.75% of its Max HP for 8s."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 17% of its Max HP for 8s.",
+        "child_effect": "While active, when an allied Luminary acquires {deathrattle}, it additionally provides a shield equal to 4.25% of its Max HP for 8s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Radiant Smite",
+    "slug": "radiant_smite",
+    "type": "Dragon's Call",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 30%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 48%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 66%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 84%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 102%.",
+        "child_effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 25.5%."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 162%.",
+        "child_effect": "While active, if an ally Luminary enters the {grace} Status, increases the Overdrive Damage Boost of their next Overdrive by 40.5%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Scorching Devastation",
+    "slug": "scorching_devastation",
+    "type": "Dragon's Call",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, reduces enemy units' 12% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, reduces enemy units' 20% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, reduces enemy units' 28% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, reduces enemy units' 36% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, reduces enemy units' 44% Damage Reduction when they are in {ignite} or {evaporation} Status.",
+        "child_effect": "While active, reduces enemy units' 11% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, reduces enemy units' 68% Damage Reduction when they are in {ignite} or {evaporation} Status.",
+        "child_effect": "While active, reduces enemy units' 17% Damage Reduction when they are in {ignite} or {evaporation} Status."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Summoning March",
+    "slug": "summoning_march",
+    "type": "Dragon's Call",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allied summons gain 24% bonus Damage and Damage Reduction. Allied elite summons gain an additional 12% of bonus Damage and Damage Reduction."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allied summons gain 40% bonus Damage and Damage Reduction. Allied elite summons gain an additional 20% of bonus Damage and Damage Reduction."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allied summons gain 56% bonus Damage and Damage Reduction. Allied elite summons gain an additional 28% of bonus Damage and Damage Reduction."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allied summons gain 72% bonus Damage and Damage Reduction. Allied elite summons gain an additional 36% of bonus Damage and Damage Reduction."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allied summons gain 88% bonus Damage and Damage Reduction. Allied elite summons gain an additional 44% of bonus Damage and Damage Reduction.",
+        "child_effect": "While active, all allied summons gain 22% bonus Damage and Damage Reduction. Allied elite summons gain an additional 11% of bonus Damage and Damage Reduction."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allied summons gain 136% bonus Damage and Damage Reduction. Allied elite summons gain an additional 68% of bonus Damage and Damage Reduction.",
+        "child_effect": "While active, all allied summons gain 34% bonus Damage and Damage Reduction. Allied elite summons gain an additional 17% of bonus Damage and Damage Reduction."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Ultimate Punishment",
+    "slug": "ultimate_punishment",
+    "type": "Dragon's Call",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 140% of its Attack to the target."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 230% of its Attack to the target."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 320% of its Attack to the target."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 410% of its Attack to the target."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 500% of its Attack to the target.",
+        "child_effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 125% of its Attack to the target."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 780% of its Attack to the target.",
+        "child_effect": "While active, when our side triggers the {punishment} effect on the enemy, it additionally deals magic Damage equal to 195% of its Attack to the target."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Wild Advance",
+    "slug": "wild_advance",
+    "type": "Dragon's Call",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 30%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 50%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 70%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 90%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 110%.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 27.5%."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 170%.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, additionally increases Attack Speed by 42.5%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Winter's Wrath",
+    "slug": "winters_wrath",
+    "type": "Dragon's Call",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 12% reduction in Attack."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 20% reduction in Attack."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 28% reduction in Attack."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 36% reduction in Attack."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 44% reduction in Attack.",
+        "child_effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 11% reduction in Attack."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 68% reduction in Attack.",
+        "child_effect": "While active, enemy units afflicted with {chill} or {flash_freeze} suffer an additional 17% reduction in Attack."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Arcane Frenzy",
+    "slug": "arcane_frenzy",
+    "type": "Dragon's Call",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 15% for 3s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 24.5% for 3s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 34% for 3s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 43.5% for 3s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 53% for 3s.",
+        "child_effect": "While active, when our Luminary consumes {awakening}, damage dealt is increased by 13.25% for 3s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Arcane Legacy",
+    "slug": "arcane_legacy",
+    "type": "Dragon's Call",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 30%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 48%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 66%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 84%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 102%.",
+        "child_effect": "While active, after an ally Luminary unleashes an Overdrive, increases the Bonus Damage of the next 3 non-Overdrive active skills by 25.5%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Disruptive Exhaustion",
+    "slug": "disruptive_exhaustion",
+    "type": "Dragon's Call",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 15% when they use an Overdrive, lasting for 7s. Can stack up to 3 times."
+      },
+      {
+        "quality": "N",
+        "effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 25% when they use an Overdrive, lasting for 7s. Can stack up to 3 times."
+      },
+      {
+        "quality": "R",
+        "effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 35% when they use an Overdrive, lasting for 7s. Can stack up to 3 times."
+      },
+      {
+        "quality": "SR",
+        "effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 45% when they use an Overdrive, lasting for 7s. Can stack up to 3 times."
+      },
+      {
+        "quality": "SSR",
+        "effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 55% when they use an Overdrive, lasting for 7s. Can stack up to 3 times.",
+        "child_effect": "When deployed, reduces the Overdrive Damage Boost of an enemy Luminary by 13.75% when they use an Overdrive, lasting for 7s. Can stack up to 3 times."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Envigored Healing",
+    "slug": "envigored_healing",
+    "type": "Dragon's Call",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 4% of their max Health and dispels 1 debuff."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 7% of their max Health and dispels 1 debuff."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 10% of their max Health and dispels 1 debuff."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 13% of their max Health and dispels 1 debuff."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 16% of their max Health and dispels 1 debuff.",
+        "child_effect": "While active, if an ally Luminary gains {morale}, restores Health equal to 4% of their max Health and dispels 1 debuff."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Holy Light Shield Bash",
+    "slug": "holy_light_shield_bash",
+    "type": "Dragon's Call",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 16% and Crit Damage by 16% for 10s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 27% and Crit Damage by 27% for 10s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 38% and Crit Damage by 38% for 10s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 49% and Crit Damage by 49% for 10s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 60% and Crit Damage by 60% for 10s.",
+        "child_effect": "While active, if an ally Luminary enters the {grace} state, increases their Shield Efficiency by 15% and Crit Damage by 15% for 10s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Holy Radiance Resonance",
+    "slug": "holy_radiance_resonance",
+    "is_global": false,
+    "machine_translated": true,
+    "type": "Dragon's Call",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While deployed, each time an allied Luminary gains a buff, increases its Attack by 5% for 4s, stacking up to 6 times."
+      },
+      {
+        "quality": "N",
+        "effect": "While deployed, each time an allied Luminary gains a buff, increases their Attack by 8% for 4s, stacking up to 6 times."
+      },
+      {
+        "quality": "R",
+        "effect": "While deployed, each time an allied Luminary gains a buff, increases its Attack by 11% for 4s, stacking up to 6 times."
+      },
+      {
+        "quality": "SR",
+        "effect": "While deployed, each time an allied Luminary gains a buff, increases their Attack by 14% for 4s, stacking up to 6 times."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While on the field, each time an allied Luminary gains a buff, increases its Attack by 17% for 4s, stacking up to 6 times.",
+        "child_effect": "While deployed, each time an allied Luminary gains a buff, increases its Attack by 4.25% for 4s, stacking up to 6 times."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Immovable Resolve",
+    "slug": "immovable_resolve",
+    "type": "Dragon's Call",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 16%."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 27%."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 38%."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 49%."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 60%.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, the lower their HP, the higher their Damage Reduction, up to a maximum of 15%."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Lightning Phantom",
+    "slug": "lightning_phantom",
+    "type": "Dragon's Call",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 500 for 5s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 825 for 5s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 1150 for 5s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 1475 for 5s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 1800 for 5s.",
+        "child_effect": "While active, after allies apply {shock} or trigger {detonation}, Evasion is increased by 450 for 5s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Prey on the Weak",
+    "slug": "prey_on_the_weak",
+    "type": "Dragon's Call",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, after an ally triggers the {punishment} effect, there is a 28% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type)."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, after an ally triggers the {punishment} effect, there is a 46% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type)."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, after an ally triggers the {punishment} effect, there is a 64% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type)."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, after an ally triggers the {punishment} effect, there is a 82% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type)."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, after an ally triggers the {punishment} effect, there is a 100% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type).",
+        "child_effect": "While active, after an ally triggers the {punishment} effect, there is a 25% chance to apply {physical_defense_down} or {magic_defense_down} to the punished target (based on the attacker's attack type)."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shieldborn Rebirth",
+    "slug": "shieldborn_rebirth",
+    "type": "Dragon's Call",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when our summoned unit dies, provides a shield equal to 4% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when our summoned unit dies, provides a shield equal to 8% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when our summoned unit dies, provides a shield equal to 12% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when our summoned unit dies, provides a shield equal to 16% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when our summoned unit dies, provides a shield equal to 20% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}.",
+        "child_effect": "While active, when our summoned unit dies, provides a shield equal to 2.5% of its maximum HP to one random allied Luminary for 6s and grants them {attack_boost}."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Surging Impact",
+    "slug": "surging_impact",
+    "type": "Dragon's Call",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, deals additional magic Damage equal to 24% of the target's max HP to enemies affected by {detonation} (up to 480% of its own Attack)."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, deals additional magic Damage equal to 40% of the target's max HP to enemies affected by {detonation} (up to 800% of its own Attack)."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, deals additional magic Damage equal to 56% of the target's max HP to enemies affected by {detonation} (up to 1120% of its own Attack)."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, deals additional magic Damage equal to 72% of the target's max HP to enemies affected by {detonation} (up to 1440% of its own Attack)."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, deals additional magic Damage equal to 88% of the target's max HP to enemies affected by {detonation} (up to 1760% of its own Attack).",
+        "child_effect": "While active, deals additional magic Damage equal to 22% of the target's max HP to enemies affected by {detonation} (up to 440% of its own Attack)."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Whisper of the Deathless",
+    "slug": "whisper_of_the_deathless",
+    "type": "Dragon's Call",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, there is a 20% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, there is a 32.5% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, there is a 45% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, there is a 57.5% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, there is a 70% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s.",
+        "child_effect": "While active, there is a 17.5% chance to summon a Whelpling at the location where an allied summon dies (up to 3 may exist at once). These Whelplings do not retrigger the effect upon death. Each inherits 40% of Attack and HP, and 100% of other stats, lasting for 12s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Wild Medics",
+    "slug": "wild_medics",
+    "type": "Dragon's Call",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when allied Luminaries are in the {wild} state, restores 12% of Max HP."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when allied Luminaries are in the {wild} state, restores 20% of Max HP."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when allied Luminaries are in the {wild} state, restores 28% of Max HP."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, restores 36% of Max HP."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when allied Luminaries are in the {wild} state, restores 44% of Max HP.",
+        "child_effect": "While active, when allied Luminaries are in the {wild} state, restores 11% of Max HP."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Wither",
+    "slug": "wither",
+    "type": "Dragon's Call",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 12s."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 7.9s."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 5.8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 4.5s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 3.6s.",
+        "child_effect": "While active, when elite summons deal damage to enemies, they inflict additional damage equal to 400% of the Wyrm's Attack. This damage applies {magic_defense_down} and {attack_down} to the target. This effect can only trigger once every 14.4s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Master Damage Reduction Aura",
+    "slug": "master_damage_reduction_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "UR+",
+        "effect": "While active, all allies gain 100% Damage Reduction.\n(Master Magic can only be inlaid, not equipped. Its inheritance effect can be increased through the Magical Star Chart.)",
+        "child_effect": "While active, all allies gain 25% Damage Reduction.\n(Master Magic can only be inlaid, not equipped. Its inheritance effect can be increased through the Magical Star Chart.)"
+      }
+    ],
+    "sources": [
+      "invocation_20227"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Drain Aura",
+    "slug": "drain_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Dodge and 4% Lifesteal."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Dodge and 4.5% Lifesteal."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Dodge and 9% Lifesteal."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Dodge and 11.5% Lifesteal."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Dodge and 14% Lifesteal.",
+        "child_effect": "While active, all allies gain 55 Dodge and 3.5% Lifesteal."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 340 Dodge and 22% Lifesteal.",
+        "child_effect": "While active, all allies gain 85 Dodge and 5.5% Lifesteal."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Magic Block Aura",
+    "slug": "magic_block_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Block and 6% Magic Defense."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Block and 10% Magic Defense."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Block and 14% Magic Defense."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Block and 18% Magic Defense."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Block and 22% Magic Defense.",
+        "child_effect": "While active, all allies gain 55 Block and 5.5% Magic Defense."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 340 Block and 34% Magic Defense.",
+        "child_effect": "While active, all allies gain 85 Block and 8.5% Magic Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Physical Resistance Aura",
+    "slug": "physical_resistance_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Critical Resistance and 6% Physical Defense."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Critical Resistance and 10% Physical Defense."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Critical Resistance and 14% Physical Defense."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Critical Resistance and 18% Physical Defense."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Critical Resistance and 22% Physical Defense.",
+        "child_effect": "While active, all allies gain 55 Critical Resistance and 5.5% Physical Defense."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 340 Critical Resistance and 34% Physical Defense.",
+        "child_effect": "While active, all allies gain 85 Critical Resistance and 8.5% Physical Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Reflect Aura",
+    "slug": "reflect_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 6% Healing Received effect and 4% Damage Reflection."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 10% Healing Received effect and 6.5% Damage Reflection."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 14% Healing Received effect and 9% Damage Reflection."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 18% Healing Received effect and 11.5% Damage Reflection."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 22% Healing Received effect and 14% Damage Reflection.",
+        "child_effect": "While active, all allies gain 5.5% Healing Received effect and 3.5% Damage Reflection."
+      },
+      {
+        "quality": "UR",
+        "effect": "While active, all allies gain 34% Healing Received effect and 22% Damage Reflection.",
+        "child_effect": "While active, all allies gain 8.5% Healing Received effect and 5.5% Damage Reflection."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Dual Defense Resist Aura",
+    "slug": "dual_defense_resist_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "SSR+",
+        "effect": "While active, all allies gain 220 Crit Resist, 22% Physical Defense, and 22% Magic Defense.",
+        "child_effect": "While active, all allies gain 55 Crit Resist, 5.5% Physical Defense, and 5.5% Magic Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Block Aura",
+    "slug": "block_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Block."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Block."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Block."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Block."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Block.",
+        "child_effect": "While active, all allies gain 110 Block."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Bulwark Aura",
+    "slug": "bulwark_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Block and 80 Crit Resist."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Block and 135 Crit Resist."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Block and 190 Crit Resist."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Block and 245 Crit Resist."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Block and 300 Crit Resist.",
+        "child_effect": "While active, all allies gain 75 Block and 75 Crit Resist."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Crit Resist Aura",
+    "slug": "crit_resist_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Critical Resistance."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Critical Resistance."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Critical Resistance."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Critical Resistance."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Critical Resistance.",
+        "child_effect": "While active, all allies gain 110 Critical Resistance."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Dodge Aura",
+    "slug": "dodge_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 120 Dodge."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 200 Dodge."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 280 Dodge."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 360 Dodge."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 440 Dodge.",
+        "child_effect": "While active, all allies gain 110 Dodge."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Dodge Resist Aura",
+    "slug": "dodge_resist_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Crit Resist and 80 Dodge."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Crit Resist and 135 Dodge."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Crit Resist and 190 Dodge."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Crit Resist and 245 Dodge."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Crit Resist and 300 Dodge.",
+        "child_effect": "While active, all allies gain 75 Crit Resist and 75 Dodge."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Drain Block Aura",
+    "slug": "drain_block_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Block and 4% Lifesteal."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Block and 6.5% Lifesteal."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Block and 9% Lifesteal."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Block and 11.5% Lifesteal."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Block and 14% Lifesteal.",
+        "child_effect": "While active, all allies gain 55 Block and 3.5% Lifesteal."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Flash Heal Aura",
+    "slug": "flash_heal_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Dodge and 9% Healing Received."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Dodge and 15% Healing Received."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Dodge and 21% Healing Received."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Dodge and 27% Healing Received."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Dodge and 33% Healing Received.",
+        "child_effect": "While active, all allies gain 75 Dodge and 8.25% Healing Received."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Healing Aura",
+    "slug": "healing_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 12% Healing Received effect."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 20% Healing Received effect."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 28% Healing Received effect."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 36% Healing Received effect."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 44% Healing Received effect.",
+        "child_effect": "While active, all allies gain 11% Healing Received effect."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Magic Defense Aura",
+    "slug": "magic_defense_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Magic Defense."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Magic Defense."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Magic Defense."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Magic Defense."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Magic Defense.",
+        "child_effect": "While active, all allies gain 8.25% Magic Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Magic Resistance Aura",
+    "slug": "magic_resistance_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 80 Crit Resist and 8% Magic Defense."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 135 Crit Resist and 13.5% Magic Defense."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 190 Crit Resist and 19% Magic Defense."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 245 Crit Resist and 24.5% Magic Defense."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 300 Crit Resist and 30% Magic Defense.",
+        "child_effect": "While active, all allies gain 75 Crit Resist and 7.5% Magic Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Parry Aura",
+    "slug": "parry_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 60 Dodge and 60 Block."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 100 Dodge and 100 Block."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 140 Dodge and 140 Block."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 180 Dodge and 180 Block."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 220 Dodge and 220 Block.",
+        "child_effect": "While active, all allies gain 55 Dodge and 55 Block."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Physical Defense Aura",
+    "slug": "physical_defense_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Physical Defense."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Physical Defense."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Physical Defense."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Physical Defense."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Physical Defense.",
+        "child_effect": "While active, all allies gain 8.25% Physical Defense."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shield Absorb Aura",
+    "slug": "shield_absorb_aura",
+    "is_global": false,
+    "machine_translated": true,
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 8% Shield Efficiency and 4% Lifesteal."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 13.5% Shield Efficiency and 6.5% Lifesteal."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 19% Shield Efficiency and 9% Lifesteal."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 24.5% Shield Efficiency and 11.5% Lifesteal."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 30% Shield Efficiency and 14% Lifesteal.",
+        "child_effect": "While active, all allies gain 7.5% Shield Efficiency and 3.5% Lifesteal."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shield Aura",
+    "slug": "shield_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 12% Shield efficiency."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 20% Shield efficiency."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 28% Shield efficiency."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 36% Shield efficiency."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 44% Shield efficiency.",
+        "child_effect": "While active, all allies gain 11% Shield efficiency."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shield Block Aura",
+    "slug": "shield_block_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 8% Shield Efficiency and 80 Block."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 13.5% Shield Efficiency and 135 Block."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 19% Shield Efficiency and 190 Block."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 24.5% Shield Efficiency and 245 Block."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 30% Shield Efficiency and 300 Block.",
+        "child_effect": "While active, all allies gain 7.5% Shield Efficiency and 75 Block."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shield Heal Aura",
+    "slug": "shield_heal_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Healing Received and 9% Shield Efficiency."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Healing Received and 15% Shield Efficiency."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Healing Received and 21% Shield Efficiency."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Healing Received and 27% Shield Efficiency."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Healing Received and 33% Shield Efficiency.",
+        "child_effect": "While active, all allies gain 8.25% Healing Received and 8.25% Shield Efficiency."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Shield Resistance Aura",
+    "slug": "shield_resistance_aura",
+    "type": "Refuge",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "While active, all allies gain 9% Shield Efficiency and 60 Crit Resist."
+      },
+      {
+        "quality": "N",
+        "effect": "While active, all allies gain 15% Shield Efficiency and 100 Crit Resist."
+      },
+      {
+        "quality": "R",
+        "effect": "While active, all allies gain 21% Shield Efficiency and 140 Crit Resist."
+      },
+      {
+        "quality": "SR",
+        "effect": "While active, all allies gain 27% Shield Efficiency and 180 Crit Resist."
+      },
+      {
+        "quality": "SSR",
+        "effect": "While active, all allies gain 33% Shield Efficiency and 220 Crit Resist.",
+        "child_effect": "While active, all allies gain 8.25% Shield Efficiency and 55 Crit Resist."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Aether Roar",
+    "slug": "aether_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 10%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 10% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 16.5%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 16.5% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 23%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 23% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 29.5%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 29.5% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 36%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 36% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 9%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 9% for 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 56%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 56% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, increases the allied team's Physical Defense by 14%. If a Luminary's Overdrive Energy Cost is 2 or less, also increases their Attack by 14% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Arcane Roar",
+    "slug": "arcane_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 60% of Attack and apply a random {stat_debuff} Status (once per target)."
+      },
+      {
+        "quality": "N",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 125% of Attack and apply a random {stat_debuff} Status (once per target)."
+      },
+      {
+        "quality": "R",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 190% of Attack and apply a random {stat_debuff} Status (once per target)."
+      },
+      {
+        "quality": "SR",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 255% of Attack and apply a random {stat_debuff} Status (once per target)."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 320% of Attack and apply a random {stat_debuff} Status (once per target).",
+        "child_effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 40% of Attack and apply a random {stat_debuff} Status (once per target)."
+      },
+      {
+        "quality": "UR",
+        "effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 500% of Attack and apply a random {stat_debuff} Status (once per target).",
+        "child_effect": "After Dragonmight deals damage, inflict additional Magic Damage equal to 62.5% of Attack and apply a random {stat_debuff} Status (once per target)."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Charging Roar",
+    "slug": "charging_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 200% of Attack and inflict {ignite}."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 330% of Attack and inflict {ignite}."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 460% of Attack and inflict {ignite}."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 590% of Attack and inflict {ignite}."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 720% of Attack and inflict {ignite}.",
+        "child_effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 90% of Attack and inflict {ignite}."
+      },
+      {
+        "quality": "UR",
+        "effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 1120% of Attack and inflict {ignite}.",
+        "child_effect": "Upon unleashing Dragonmight, the next 2 Basic Attacks deal additional Magic Damage equal to 140% of Attack and inflict {ignite}."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Dominating Roar",
+    "slug": "dominating_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 150. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 150. The effect lasts for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 250. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 250. The effect lasts for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 350. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 350. The effect lasts for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 450. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 450. The effect lasts for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 550. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 550. The effect lasts for 6s.",
+        "child_effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 137.5. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 137.5. The effect lasts for 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 850. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 850. The effect lasts for 6s.",
+        "child_effect": "After Dragonmight deals Damage, reduces the target's Critical Hit by 212.5. If the target's Overdrive Energy Consumption is not less than 4, additionally reduces the target's Critical Resistance by 212.5. The effect lasts for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Furious Roar",
+    "slug": "furious_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "When Dragonmight heals allies, restores 6% Rage."
+      },
+      {
+        "quality": "N",
+        "effect": "When Dragonmight heals allies, restores 10% Rage."
+      },
+      {
+        "quality": "R",
+        "effect": "When Dragonmight heals allies, restores 14% Rage."
+      },
+      {
+        "quality": "SR",
+        "effect": "When Dragonmight heals allies, restores 18% Rage."
+      },
+      {
+        "quality": "SSR",
+        "effect": "When Dragonmight heals allies, restores 22% Rage.",
+        "child_effect": "When Dragonmight heals allies, restores 5.5% Rage."
+      },
+      {
+        "quality": "UR",
+        "effect": "When Dragonmight heals allies, restores 34% Rage.",
+        "child_effect": "When Dragonmight heals allies, restores 8.5% Rage."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Healing Roar",
+    "slug": "healing_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 6% of its max Health and granting 2 random {stat_buff}."
+      },
+      {
+        "quality": "N",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 12.5% of its max Health and granting 2 random {stat_buff}."
+      },
+      {
+        "quality": "R",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 19% of its max Health and granting 2 random {stat_buff}."
+      },
+      {
+        "quality": "SR",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 25.5% of its max Health and granting 2 random {stat_buff}."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 32% of its max Health and granting 2 random {stat_buff}.",
+        "child_effect": "Dragonmight puts the target into the {grace} status, restoring 4% of its max Health and granting 2 random {stat_buff}."
+      },
+      {
+        "quality": "UR",
+        "effect": "Dragonmight puts the target into the {grace} status, restoring 50% of its max Health and granting 2 random {stat_buff}.",
+        "child_effect": "Dragonmight puts the target into the {grace} status, restoring 6.25% of its max Health and granting 2 random {stat_buff}."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Invigorating Roar",
+    "slug": "invigorating_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +20% Damage Reduction for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +33% Damage Reduction for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +46% Damage Reduction for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +59% Damage Reduction for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +72% Damage Reduction for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +18% Damage Reduction for 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +112% Damage Reduction for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, the caster and allied Luminaries in the {wild} state gain +28% Damage Reduction for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Punishing Roar",
+    "slug": "punishing_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 60% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      },
+      {
+        "quality": "N",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 125% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      },
+      {
+        "quality": "R",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 190% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      },
+      {
+        "quality": "SR",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 255% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      },
+      {
+        "quality": "SSR",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 320% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)",
+        "child_effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 80% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      },
+      {
+        "quality": "UR",
+        "effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 500% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)",
+        "child_effect": "Dragonmight can trigger {punishment}.\nWhen {punishment} is triggered, it deals additional magic damage equal to 125% of Attack and inflicts {silence} for 4s.\n(Dragonmight can only trigger {punishment} once per target.)"
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Rallying Roar",
+    "slug": "rallying_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 20% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 33% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 46% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 59% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 72% for 6s.",
+        "child_effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 18% for 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 112% for 6s.",
+        "child_effect": "When Dragonmight targets units with {morale}, boost their Attack by an additional 28% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Reincarnation Roar",
+    "slug": "reincarnation_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 30% of its own Attack to enemy units in a large circular area and restores HP equal to 2% of its own max HP to allies in a large circular area."
+      },
+      {
+        "quality": "N",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 50% of its own Attack to enemy units in a large circular area and restores HP equal to 3.25% of its own max HP to allies in a large circular area."
+      },
+      {
+        "quality": "R",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 70% of its own Attack to enemy units in a large circular area and restores HP equal to 4.5% of its own max HP to allies in a large circular area."
+      },
+      {
+        "quality": "SR",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 90% of its own Attack to enemy units in a large circular area and restores HP equal to 5.75% of its own max HP to allies in a large circular area."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 110% of its own Attack to enemy units in a large circular area and restores HP equal to 7% of its own max HP to allies in a large circular area.",
+        "child_effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 27.5% of its own Attack to enemy units in a large circular area and restores HP equal to 1.75% of its own max HP to allies in a large circular area."
+      },
+      {
+        "quality": "UR",
+        "effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 170% of its own Attack to enemy units in a large circular area and restores HP equal to 11% of its own max HP to allies in a large circular area.",
+        "child_effect": "After the dragon summoned by Dragonmight dies, it deals magic damage equal to 42.5% of its own Attack to enemy units in a large circular area and restores HP equal to 2.75% of its own max HP to allies in a large circular area."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Soulguard Roar",
+    "slug": "soulguard_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 16% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 33% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 50% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 67% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 84% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 10.5% for 6s."
+      },
+      {
+        "quality": "UR",
+        "effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 132% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, grants 2 stacks of {deathrattle} to the 2 allied Luminaries with the highest Attack and increases their Damage Reduction by 16.5% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Surging Roar",
+    "slug": "surging_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 0.6s."
+      },
+      {
+        "quality": "N",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 1.3s."
+      },
+      {
+        "quality": "R",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 2s."
+      },
+      {
+        "quality": "SR",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 2.7s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 3.4s.",
+        "child_effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 0.85s."
+      },
+      {
+        "quality": "UR",
+        "effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 5.8s.",
+        "child_effect": "When Dragonmight triggers an {elemental_reaction}, inflict {stun} for 1.45s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Blessed Roar",
+    "slug": "blessed_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "arcane_wisdom",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 18% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s."
+      },
+      {
+        "quality": "N",
+        "effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 30% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s."
+      },
+      {
+        "quality": "R",
+        "effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 42% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 54% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 66% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s.",
+        "child_effect": "After unleashing Dragonmight, grants the last ally Luminary to use their Overdrive a shield equal to 8.25% of their Max HP and reduces their Overdrive Cooldown by 3s. Shield lasts for 8s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Boneclad Roar",
+    "slug": "boneclad_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 150% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%)."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 250% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%)."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 350% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%)."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 450% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%)."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 550% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%).",
+        "child_effect": "Upon unleashing Dragonmight, deals additional magic damage equal to 137.5% of Attack to all enemies. For each allied summon that dies during this battle, this damage is increased by 8% (up to a maximum of 80%)."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Desperate Roar",
+    "slug": "desperate_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, restores HP equal to 6% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, restores HP equal to 12.5% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, restores HP equal to 19% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, restores HP equal to 25.5% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, restores HP equal to 32% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}.",
+        "child_effect": "Upon unleashing Dragonmight, restores HP equal to 4% of max HP to the Luminary or Wyrm with lowest HP percentage, granting them {physical_defense_up} and {magic_defense_up}."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Disintegrating Roar",
+    "slug": "disintegrating_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "elemental_echo",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, reduces the MDEF by 15% and Block by 180 of the 2 enemy Luminaries with the most debuffs for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, reduces the MDEF by 25% and Block by 300 of the 2 enemy Luminaries with the most debuffs for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, reduces the MDEF by 35% and Block by 420 of the 2 enemy Luminaries with the most debuffs for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, reduces the MDEF by 45% and Block by 540 of the 2 enemy Luminaries with the most debuffs for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, reduces the MDEF by 55% and Block by 660 of the 2 enemy Luminaries with the most debuffs for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, reduces the MDEF by 13.75% and Block by 165 of the 2 enemy Luminaries with the most debuffs for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Holy Shield Roar",
+    "slug": "holy_shield_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 12% of the target's Max HP for 8s."
+      },
+      {
+        "quality": "N",
+        "effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 20% of the target's Max HP for 8s."
+      },
+      {
+        "quality": "R",
+        "effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 28% of the target's Max HP for 8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 36% of the target's Max HP for 8s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 44% of the target's Max HP for 8s.",
+        "child_effect": "After unleashing Dragonmight, grants self and all ally Luminaries in the {grace} state a shield equal to 11% of the target's Max HP for 8s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Mana Roar",
+    "slug": "mana_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 14% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 23% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 32% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 41% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 50% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, boost all allies' Magic Damage by 12.5% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Mighty Roar",
+    "slug": "mighty_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 14% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 23% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 32% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 41% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 50% for 6s.",
+        "child_effect": "Upon unleashing Dragonmight, boost all allies' Physical Damage by 12.5% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Pactbound Roar",
+    "slug": "pactbound_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 8% of Max HP plus {attack_boost} for 8s."
+      },
+      {
+        "quality": "N",
+        "effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 13.5% of Max HP plus {attack_boost} for 8s."
+      },
+      {
+        "quality": "R",
+        "effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 19% of Max HP plus {attack_boost} for 8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 24.5% of Max HP plus {attack_boost} for 8s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 30% of Max HP plus {attack_boost} for 8s.",
+        "child_effect": "After unleashing Dragonmight, grants self and the Luminary with highest Attack a shield equal to 3.75% of Max HP plus {attack_boost} for 8s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Pulsing Roar",
+    "slug": "pulsing_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 100% of Attack to all enemies."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 165% of Attack to all enemies."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 230% of Attack to all enemies."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 295% of Attack to all enemies."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 360% of Attack to all enemies.",
+        "child_effect": "Upon unleashing Dragonmight, deal additional Magic Damage equal to 90% of Attack to all enemies."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Purifying Roar",
+    "slug": "purifying_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "wild_spirit",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 8% and shortens the duration of debuffs received by 8%. This effect lasts for 8s."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 13.5% and shortens the duration of debuffs received by 13.5%. This effect lasts for 8s."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 19% and shortens the duration of debuffs received by 19%. This effect lasts for 8s."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 24.5% and shortens the duration of debuffs received by 24.5%. This effect lasts for 8s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 30% and shortens the duration of debuffs received by 30%. This effect lasts for 8s.",
+        "child_effect": "Upon unleashing Dragonmight, increases Healing Received for the caster and all allied Luminaries in the {wild} state by 7.5% and shortens the duration of debuffs received by 7.5%. This effect lasts for 8s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Soulbound Roar",
+    "slug": "soulbound_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "otherworld_return",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 10% of Attack and HP."
+      },
+      {
+        "quality": "N",
+        "effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 16.5% of Attack and HP."
+      },
+      {
+        "quality": "R",
+        "effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 23% of Attack and HP."
+      },
+      {
+        "quality": "SR",
+        "effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 29.5% of Attack and HP."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 36% of Attack and HP.",
+        "child_effect": "After a Dragonmight summon dies, the ally summon with the highest Max HP inherits 9% of Attack and HP."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Temporal Roar",
+    "slug": "temporal_roar",
+    "type": "Wildcry",
+    "exclusive_faction": "illusion_veil",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 2s and reduces their Attack Speed by 30% for 6s. Can stack up to 3 times."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 3.3s and reduces their Attack Speed by 50% for 6s. Can stack up to 3 times."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 4.6s and reduces their Attack Speed by 70% for 6s. Can stack up to 3 times."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 5.9s and reduces their Attack Speed by 90% for 6s. Can stack up to 3 times."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 7.2s and reduces their Attack Speed by 110% for 6s. Can stack up to 3 times.",
+        "child_effect": "Upon unleashing Dragonmight, the next basic attack launched by an allied Luminary can trigger {punishment} on the current target. When {punishment} is triggered, it increases the target's Overdrive cooldown by 1.8s and reduces their Attack Speed by 27.5% for 6s. Can stack up to 3 times."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Vital Roar",
+    "slug": "vital_roar",
+    "type": "Wildcry",
+    "exclusive_faction": null,
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 8% of max HP."
+      },
+      {
+        "quality": "N",
+        "effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 13% of max HP."
+      },
+      {
+        "quality": "R",
+        "effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 18% of max HP."
+      },
+      {
+        "quality": "SR",
+        "effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 23% of max HP."
+      },
+      {
+        "quality": "SSR",
+        "effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 28% of max HP.",
+        "child_effect": "Upon unleashing Dragonmight, restore all allies' HP by an additional 7% of max HP."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  },
+  {
+    "name": "Wildcry of Order",
+    "slug": "wildcry_of_order",
+    "is_global": false,
+    "machine_translated": true,
+    "type": "Wildcry",
+    "exclusive_faction": "sanctum_glory",
+    "qualities": [
+      {
+        "quality": "C",
+        "effect": "After unleashing Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 20% for 6s."
+      },
+      {
+        "quality": "N",
+        "effect": "After casting Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 32% for 6s."
+      },
+      {
+        "quality": "R",
+        "effect": "After unleashing Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 44% for 6s."
+      },
+      {
+        "quality": "SR",
+        "effect": "After unleashing Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 56% for 6s."
+      },
+      {
+        "quality": "SSR",
+        "effect": "After casting Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 68% for 6s.",
+        "child_effect": "After unleashing Dragonmight, dispels 2 debuffs from each allied Luminary and increases their Damage Reduction by 17% for 6s."
+      }
+    ],
+    "sources": [
+      "invocation_20227",
+      "guild_auction_house"
+    ],
+    "last_updated": 1796772847
+  }
+]

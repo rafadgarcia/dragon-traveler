@@ -1,0 +1,652 @@
+[
+  {
+    "name": "Arcane",
+    "slug": "arcane",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Increases HP by 15%, Overdrive Energy Consumption reduced by 1 point.",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 15
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Attack",
+    "slug": "attack",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack by 10%",
+      "attrs": [
+        {
+          "attr": 102,
+          "value": 10
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Attack Speed",
+    "slug": "attack_speed",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Attack Speed by 13%",
+      "attrs": [
+        {
+          "attr": 151,
+          "value": 13
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Block",
+    "slug": "block",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Block by 200.",
+      "attrs": [
+        {
+          "attr": 621,
+          "value": 200
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Bloodthirst",
+    "slug": "bloodthirst",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack by 20% and Lifesteal by 8%.",
+      "attrs": [
+        {
+          "attr": 102,
+          "value": 20
+        },
+        {
+          "attr": 713,
+          "value": 8
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Break",
+    "slug": "break",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Break by 240 and Hit by 120.",
+      "attrs": [
+        {
+          "attr": 622,
+          "value": 240
+        },
+        {
+          "attr": 612,
+          "value": 120
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Chaos",
+    "slug": "chaos",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Attack by 24%, and extends buff duration by 24%.",
+      "attrs": [
+        {
+          "attr": 102,
+          "value": 24
+        },
+        {
+          "attr": 761,
+          "value": 24
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Cleave",
+    "slug": "cleave",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "When Basic Attack hits, deals additional physical Damage equal to 64% Attack to enemies in a medium circular area. This Damage cannot Crit."
+    },
+    "last_updated": 1782026102
+  },
+  {
+    "name": "Corruption",
+    "slug": "corruption",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Magic Defense by 48% and reduces Physical Defense by 16%.",
+      "attrs": [
+        {
+          "attr": 502,
+          "value": 48
+        },
+        {
+          "attr": 402,
+          "value": -16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Crit",
+    "slug": "crit",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Crit by 200",
+      "attrs": [
+        {
+          "attr": 601,
+          "value": 200
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Crit Damage",
+    "slug": "crit_damage",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Crit Damage by 18%",
+      "attrs": [
+        {
+          "attr": 603,
+          "value": 18
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Crit Resist",
+    "slug": "crit_resist",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts 200 Critical Resistance",
+      "attrs": [
+        {
+          "attr": 602,
+          "value": 200
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Demon Slayer",
+    "slug": "demon_slayer",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Magic Defense by 24% and Attack Speed by 8%.",
+      "attrs": [
+        {
+          "attr": 502,
+          "value": 24
+        },
+        {
+          "attr": 151,
+          "value": 8
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Endless",
+    "slug": "endless",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Crit by 100 and Critical Damage by 25%.",
+      "attrs": [
+        {
+          "attr": 601,
+          "value": 100
+        },
+        {
+          "attr": 603,
+          "value": 25
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Energy",
+    "slug": "energy",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Increases HP by 20%, initial Overdrive Points +1.",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 20
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Evade",
+    "slug": "evade",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts HP by 20% and Dodge by 120.",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 20
+        },
+        {
+          "attr": 611,
+          "value": 120
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Focus",
+    "slug": "focus",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Attack Speed by 24% and Hit by 240.",
+      "attrs": [
+        {
+          "attr": 151,
+          "value": 24
+        },
+        {
+          "attr": 612,
+          "value": 240
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Frenzy",
+    "slug": "frenzy",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack Speed by 16% and Crit by 120.",
+      "attrs": [
+        {
+          "attr": 151,
+          "value": 16
+        },
+        {
+          "attr": 601,
+          "value": 120
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Grievous Wound",
+    "slug": "grievous_wound",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "When basic attacks deal damage, reduces Healing Received by 24% for 3s."
+    },
+    "last_updated": 1795611531
+  },
+  {
+    "name": "Haste",
+    "slug": "haste",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Haste ability by 10",
+      "attrs": [
+        {
+          "attr": 730,
+          "value": 10
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Healing",
+    "slug": "healing",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Healing effect by 16%.",
+      "attrs": [
+        {
+          "attr": 703,
+          "value": 16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "HP",
+    "slug": "hp",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts HP by 10%.",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 10
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Impact",
+    "slug": "impact",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack by 40% and reduces Attack Speed by 16%.",
+      "attrs": [
+        {
+          "attr": 102,
+          "value": 40
+        },
+        {
+          "attr": 151,
+          "value": -16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Judgment",
+    "slug": "judgment",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts 12 Haste, and Overdrive damage by 20%.",
+      "attrs": [
+        {
+          "attr": 730,
+          "value": 12
+        },
+        {
+          "attr": 810,
+          "value": 20
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Longevity",
+    "slug": "longevity",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts HP by 40%, reduces Attack by 16%",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 40
+        },
+        {
+          "attr": 102,
+          "value": -16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Magic Defense",
+    "slug": "magic_defense",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Magic Defense by 15%",
+      "attrs": [
+        {
+          "attr": 502,
+          "value": 15
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Magic Power",
+    "slug": "magic_power",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Magic damage dealt by 32%.",
+      "attrs": [
+        {
+          "attr": 805,
+          "value": 32
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Order",
+    "slug": "order",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts dual defenses by 24% and shortens debuff duration by 24%.",
+      "attrs": [
+        {
+          "attr": 402,
+          "value": 24
+        },
+        {
+          "attr": 502,
+          "value": 24
+        },
+        {
+          "attr": 762,
+          "value": 24
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Pain",
+    "slug": "pain",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boost Physical Defense by 48% and reduces Magic Defense by 16%.",
+      "attrs": [
+        {
+          "attr": 402,
+          "value": 48
+        },
+        {
+          "attr": 502,
+          "value": -16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Penetration",
+    "slug": "penetration",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack by 20% and ignores 12% of the target's Physical Defense and Magic Defense when attacking. (Defense Ignore effect can stack up to 40%)",
+      "attrs": [
+        {
+          "attr": 102,
+          "value": 20
+        },
+        {
+          "attr": 430,
+          "value": 12
+        },
+        {
+          "attr": 530,
+          "value": 12
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Physical Defense",
+    "slug": "physical_defense",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Physical Defense by 15%",
+      "attrs": [
+        {
+          "attr": 402,
+          "value": 15
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Purge",
+    "slug": "purge",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Magic Defense by 24% and Healing received by 12%.",
+      "attrs": [
+        {
+          "attr": 502,
+          "value": 24
+        },
+        {
+          "attr": 701,
+          "value": 12
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Rage",
+    "slug": "rage",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Boosts Attack Speed by 20% and Rage Regen Efficiency by 25%.",
+      "attrs": [
+        {
+          "attr": 151,
+          "value": 20
+        },
+        {
+          "attr": 964,
+          "value": 25
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Redemption",
+    "slug": "redemption",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Healing effect by 16% and Shield efficiency by 16%.",
+      "attrs": [
+        {
+          "attr": 703,
+          "value": 16
+        },
+        {
+          "attr": 722,
+          "value": 16
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Resilience",
+    "slug": "resilience",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Block by 240 and Shield Efficiency by 12%.",
+      "attrs": [
+        {
+          "attr": 621,
+          "value": 240
+        },
+        {
+          "attr": 722,
+          "value": 12
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Swift Strike",
+    "slug": "swift_strike",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Attack Speed by 32% and reduces Attack by 20%.",
+      "attrs": [
+        {
+          "attr": 151,
+          "value": 32
+        },
+        {
+          "attr": 102,
+          "value": -20
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Thorns",
+    "slug": "thorns",
+    "set_bonus": {
+      "quantity": 1,
+      "description": "Boosts Physical Defense by 24% and Counter Damage by 8%.",
+      "attrs": [
+        {
+          "attr": 402,
+          "value": 24
+        },
+        {
+          "attr": 711,
+          "value": 8
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  },
+  {
+    "name": "Wild",
+    "slug": "wild",
+    "set_bonus": {
+      "quantity": 2,
+      "description": "Increases HP by 10%, recovers 1.5% of max HP per second.",
+      "attrs": [
+        {
+          "attr": 302,
+          "value": 10
+        }
+      ]
+    },
+    "last_updated": 1797470727
+  }
+]

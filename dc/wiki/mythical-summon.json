@@ -1,0 +1,129 @@
+[
+  {
+    "name": "Mythical Summon",
+    "slug": "mythical_summon",
+    "cost": {
+      "resource_slug": "mythic_summoning_ticket",
+      "quantity": 1
+    },
+    "shard_drops": [
+      {
+        "quantity": 5,
+        "chance": 7.0
+      },
+      {
+        "quantity": 3,
+        "chance": 13.0
+      },
+      {
+        "quantity": 2,
+        "chance": 6.0
+      },
+      {
+        "quantity": 1,
+        "chance": 14.0
+      }
+    ],
+    "item_drops": [
+      {
+        "resource_slug": "wishing_lily",
+        "quantity": 30,
+        "chance": 1.5
+      },
+      {
+        "resource_slug": "wishing_lily",
+        "quantity": 25,
+        "chance": 5.0
+      },
+      {
+        "resource_slug": "wishing_lily",
+        "quantity": 10,
+        "chance": 10.0
+      },
+      {
+        "resource_slug": "wishing_lily",
+        "quantity": 5,
+        "chance": 3.5
+      },
+      {
+        "resource_slug": "6_star_substitute_doll_fragment",
+        "quantity": 10,
+        "chance": 2.0
+      },
+      {
+        "resource_slug": "6_star_substitute_doll_fragment",
+        "quantity": 8,
+        "chance": 10.0
+      },
+      {
+        "resource_slug": "6_star_substitute_doll_fragment",
+        "quantity": 5,
+        "chance": 27.3
+      },
+      {
+        "resource_slug": "diamond",
+        "quantity": 30000,
+        "chance": 0.01
+      },
+      {
+        "resource_slug": "diamond",
+        "quantity": 8888,
+        "chance": 0.1
+      },
+      {
+        "resource_slug": "diamond",
+        "quantity": 3000,
+        "chance": 0.59
+      }
+    ],
+    "guaranteed_shard_drops": [
+      {
+        "quantity": 5,
+        "chance": 17.5
+      },
+      {
+        "quantity": 3,
+        "chance": 32.5
+      },
+      {
+        "quantity": 2,
+        "chance": 15.0
+      },
+      {
+        "quantity": 1,
+        "chance": 35.0
+      }
+    ],
+    "milestones": [
+      {
+        "summons": 10,
+        "shards": 2
+      },
+      {
+        "summons": 30,
+        "shards": 3
+      },
+      {
+        "summons": 60,
+        "shards": 4
+      },
+      {
+        "summons": 90,
+        "shards": 6
+      },
+      {
+        "summons": 150,
+        "shards": 10
+      },
+      {
+        "summons": 240,
+        "shards": 15
+      },
+      {
+        "summons": 300,
+        "shards": 20
+      }
+    ],
+    "last_updated": 1797205638
+  }
+]

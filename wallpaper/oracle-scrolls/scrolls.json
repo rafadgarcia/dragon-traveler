@@ -1,0 +1,168 @@
+[
+  {
+    "name": "Loki",
+    "slug": "royal-routine",
+    "poses": [
+      {
+        "n": 1,
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      },
+      {
+        "n": 4,
+        "video": "idle4.mp4"
+      },
+      {
+        "n": 5,
+        "video": "idle5.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Venus",
+    "slug": "shrine-of-the-love-goddess",
+    "poses": [
+      {
+        "n": 1,
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      },
+      {
+        "n": 4,
+        "video": "idle4.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Cleopatra",
+    "slug": "cleopatras-leisure-time",
+    "poses": [
+      {
+        "n": 1,
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Himiko",
+    "slug": "mikos-exorcism-ritual",
+    "poses": [
+      {
+        "n": 1,
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      },
+      {
+        "n": 4,
+        "video": "idle4.mp4"
+      },
+      {
+        "n": 5,
+        "video": "idle5.mp4"
+      },
+      {
+        "n": 6,
+        "video": "idle6.mp4"
+      },
+      {
+        "n": 7,
+        "video": "idle7.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Prometheus",
+    "slug": "the-fire-thiefs-punishment",
+    "poses": [
+      {
+        "n": "Abertura",
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 1,
+        "video": "idle1.mp4"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      },
+      {
+        "n": 4,
+        "video": "idle4.mp4"
+      },
+      {
+        "n": 5,
+        "video": "idle5.mp4"
+      }
+    ]
+  },
+  {
+    "name": "Gaia",
+    "slug": "gift-of-the-earth-mother",
+    "poses": [
+      {
+        "n": 1,
+        "video": "figure.mp4",
+        "still": "figure.webp"
+      },
+      {
+        "n": 2,
+        "video": "idle2.mp4"
+      },
+      {
+        "n": 3,
+        "video": "idle3.mp4"
+      },
+      {
+        "n": 4,
+        "video": "idle4.mp4"
+      },
+      {
+        "n": 5,
+        "video": "idle5.mp4"
+      },
+      {
+        "n": 6,
+        "video": "idle6.mp4"
+      }
+    ]
+  }
+]

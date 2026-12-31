@@ -1,0 +1,2137 @@
+[
+  {
+    "name": "Royal Guard",
+    "slug": "royal_guard",
+    "class": "guardian",
+    "tier": 1,
+    "bonuses": [
+      "PDEF +6%",
+      "MDEF +6%"
+    ],
+    "effect": "When HP first falls below 30%, restores HP equal to 9-15% of own dual defenses per second. (This effect lasts for 8s)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 6,
+        "per_level": 1
+      },
+      {
+        "attr": 505,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 1.2,
+        "per_level": 0.2
+      },
+      {
+        "attr": 505,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Shield Guard",
+    "slug": "shield_guard",
+    "class": "guardian",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "In battle, increases Physical Defense and Magic Defense by 6-10%.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Centurion",
+    "slug": "centurion",
+    "class": "guardian",
+    "tier": 2,
+    "bonuses": [
+      "MDEF +16.5%"
+    ],
+    "effect": "For each Buff Status on self, increases own dual defense by 6-10.5%. (Up to 24-42% dual defense increase)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 505,
+        "value": 16.5,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 505,
+        "value": 3.3,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Martyr",
+    "slug": "martyr",
+    "class": "guardian",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "When receiving fatal damage, reduces the Attack of all enemies by 10-19%, and applies an additional {attack_stat_debuff} to the damage source. (The Full Attack Reduction effect lasts for 8s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Standard Bearer",
+    "slug": "standard_bearer",
+    "class": "guardian",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "In battle, increases own and nearby allies' dual defenses by 6-11.4%. (This effect cannot stack if carried by multiple Luminaries)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Veteran",
+    "slug": "veteran",
+    "class": "guardian",
+    "tier": 2,
+    "bonuses": [
+      "PDEF +16.5%"
+    ],
+    "effect": "When applying any control status, there is a 32-50% chance to increase own 300-480 Critical Resistance and gain 1 random {defense_stat_buff}. (The Critical Resistance increase effect lasts for 3s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 16.5,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 3.3,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Avenger",
+    "slug": "avenger",
+    "class": "guardian",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "HP +8%"
+    ],
+    "effect": "When dealing Damage, additionally inflicts {adaptive_damage} equal to 4.5-8.1% of the bearer's Max HP.\n(The bearer's Physical and Magical Defense, as well as Damage Reduction, are reduced by 10% in battle)\n(DoT damage cannot trigger this effect)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Guardian",
+    "slug": "guardian",
+    "class": "guardian",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "Damage Reduction +8%"
+    ],
+    "effect": "When the HP of an Other Luminary first falls below 20%, immediately consumes 20% of current HP to grant it a Shield equal to 28-40.6% of self's max HP for 8s. (This effect can trigger up to 3 times per battle)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 901,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 901,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Lionheart Knight",
+    "slug": "lionheart_knight",
+    "class": "guardian",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "When applying any control status, additionally reduces the controlled target's 21-30% Attack. (This effect lasts for 10s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Templar",
+    "slug": "templar",
+    "class": "guardian",
+    "tier": 3,
+    "bonuses": [
+      "PDEF +16%",
+      "MDEF +16%"
+    ],
+    "effect": "After accumulating damage equal to 70-52% of max HP, immediately gains 2 {defense_stat_buff}.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Vanguard Warrior",
+    "slug": "vanguard_warrior",
+    "class": "guardian",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "When there are no allied melee Luminaries nearby, Physical and Magic Defense increases by 20-30.8%.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Acolyte",
+    "slug": "acolyte",
+    "class": "priest",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "At the start of battle, gain 1 Overdrive Point and increase Max HP by 1-2%.\n(Energy Recovery Subclass effects do not stack when carried by multiple Luminaries)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Believer",
+    "slug": "believer",
+    "class": "priest",
+    "tier": 1,
+    "bonuses": [
+      "MDEF +9%"
+    ],
+    "effect": "Reduces enemy Overdrive Point Recovery Speed by 0.08-0.12point(s)/s.\n(Energy Reduction Subclass effects do not stack if carried by multiple Luminaries)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 505,
+        "value": 9,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 505,
+        "value": 1.8,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Medic",
+    "slug": "medic",
+    "class": "priest",
+    "tier": 1,
+    "bonuses": [
+      "PDEF +9%"
+    ],
+    "effect": "Increases Healing effects by 14-20%.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 9,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 1.8,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Cleric",
+    "slug": "cleric",
+    "class": "priest",
+    "tier": 2,
+    "bonuses": [
+      "PDEF +16.5%"
+    ],
+    "effect": "When healing a target below 50% HP, generates a shield equal to 11-20% of own Max HP for 4s.\n(Can only trigger once per target every 6s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 16.5,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 3.3,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Fanatic",
+    "slug": "fanatic",
+    "class": "priest",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "At the start of battle, reduces enemy Overdrive Point Recovery Speed by 0.16-0.34 point(s)/s for 10s.\n(Energy Reduction Subclass effects do not stack if possessed by multiple Luminaries.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Friar",
+    "slug": "friar",
+    "class": "priest",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "Increases allied Overdrive Point Recovery Speed by 0.1-0.19 point(s)/s.\n(Energy Recovery Subclass effects do not stack if carried by multiple Luminaries)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Hermit",
+    "slug": "hermit",
+    "class": "priest",
+    "tier": 2,
+    "bonuses": [
+      "MDEF +16.5%"
+    ],
+    "effect": "Heals the Luminary ally with lowest HP, restoring 3-5.7% of their Max HP per second.\n(Triggers every 10s and lasts 3s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 505,
+        "value": 16.5,
+        "per_level": 1.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 505,
+        "value": 3.3,
+        "per_level": 0.3
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Preacher",
+    "slug": "preacher",
+    "class": "priest",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "When an Overdrive is unleashed, increases Critical Hit by 300-525 for all frontline Luminary allies.\n(Lasts 6s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Bishop",
+    "slug": "bishop",
+    "class": "priest",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "Healing +8%"
+    ],
+    "effect": "Heals all allied Luminaries with Buffs every second, restoring 1-1.9% of their Max HP.\nFor each Buff the target has, this healing is increased by 25% (up to 100%).",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 703,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 703,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Divine Officer",
+    "slug": "divine_officer",
+    "class": "priest",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "When healing an allied unit, randomly grants an additional {stat_buff}.\n(Can only trigger once per target every 12-7.5s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Executor",
+    "slug": "executor",
+    "class": "priest",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "HP +8%"
+    ],
+    "effect": "At the start of battle, reduces enemy Overdrive Point Recovery Speed by 0.35-0.53 point(s)/s for 8s.\n(Energy Reduction Subclass effects do not stack if possessed by multiple Luminaries.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "High Priest",
+    "slug": "high_priest",
+    "class": "priest",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "PDEF +16%"
+    ],
+    "effect": "Gains 1 Overdrive Point every 9.5-6.8s.\n(At the start of battle, gains 1 Overdrive Point.)\n(Energy Recovery Subclass effects do not stack if possessed by multiple Luminaries.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Inquisitor",
+    "slug": "inquisitor",
+    "class": "priest",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "HP +8%"
+    ],
+    "effect": "Inflicts random {stat_debuff} with each instance of damage dealt to enemy units. (Can only trigger once per target every 12-7.5s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Rogue",
+    "slug": "rogue",
+    "class": "assassin",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "After every 7 basic attacks or skills used, the next attack deals additional damage equal to 100-148% of own Attack.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Thief",
+    "slug": "thief",
+    "class": "assassin",
+    "tier": 1,
+    "bonuses": [
+      "ATK +6%"
+    ],
+    "effect": "After 4 critical hits, the next attack deals additional damage equal to 80-120% of own Attack.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Marauder",
+    "slug": "marauder",
+    "class": "assassin",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "When using basic attacks, consumes 3-4.8% of current HP to deal additional physical damage equal to 12-19.2% of own current HP to the target.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Nightblade",
+    "slug": "nightblade",
+    "class": "assassin",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "For each enemy unit defeated, Attack increases by 13-20.2%.\n(Stacks up to 3 times.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Scoundrel",
+    "slug": "scoundrel",
+    "class": "assassin",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "When landing a critical hit, Attack increases by 1.8-2.7%.\n(Stacks up to 15 times.)\n(Loses 1 stack when failing to land a critical hit within 3s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Spy",
+    "slug": "spy",
+    "class": "assassin",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "When dealing damage to a Luminary, Attack increases by 5-7.7%.\n(Max Attack Increase: 25-38.5%.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Executioner",
+    "slug": "executioner",
+    "class": "assassin",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "MDEF +16%"
+    ],
+    "effect": "For each enemy unit defeated, gain 14-21.2% Attack and 6-8.7% Critical Damage (stacks up to 3 times).",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Forest Bandit",
+    "slug": "forest_bandit",
+    "class": "assassin",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "PDEF +16%"
+    ],
+    "effect": "Each time you deal damage, your Attack increases by 1.2-1.92%.\n(Stacks up to 20 times)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Masked Thief",
+    "slug": "masked_thief",
+    "class": "assassin",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "Crit +120"
+    ],
+    "effect": "Each time you cast an Overdrive, gain 250-385 Critical Hit rate.\n(Stacks up to 4 times)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 601,
+        "value": 120,
+        "per_level": 20
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 601,
+        "value": 24,
+        "per_level": 4
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Outlaw",
+    "slug": "outlaw",
+    "class": "assassin",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "For each enemy Luminary below 60% HP, Attack Speed is increased by 36-54%.\n(Max Attack Speed Increase: 108-162%)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Shadow Dancer",
+    "slug": "shadow_dancer",
+    "class": "assassin",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "After using any skill, the next 3 basic attacks deal 78-118.5% bonus damage.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Fighter",
+    "slug": "fighter",
+    "class": "warrior",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "When HP drops below 60%, gains 9-15% Lifesteal",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Swordsman",
+    "slug": "swordsman",
+    "class": "warrior",
+    "tier": 1,
+    "bonuses": [
+      "ATK +6%"
+    ],
+    "effect": "When dealing damage, ignores 6-10% of target's defenses. (Can stack up to 40%)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Arcane Duelist",
+    "slug": "arcane_duelist",
+    "class": "warrior",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "Increases Attack by 6-10.5% per buff. (Up to 24-42%)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Champion",
+    "slug": "champion",
+    "class": "warrior",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "When dealing Damage, inflicts an Additional Attack equal to 26-44% of Attack as {adaptive_damage}.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Gladiator",
+    "slug": "gladiator",
+    "class": "warrior",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "When attacking, reduce target's Defense and Special Defense by 9-18%.\n(If other Luminaries have this equipped, it does not stack)\n(Doesn't stack with Sword Master)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Knight",
+    "slug": "knight",
+    "class": "warrior",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "After taking cumulative damage equal to 50-36.5% of max HP, immediately gains a random Attack Stat Buff.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Berserker",
+    "slug": "berserker",
+    "class": "warrior",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "PDEF +16%"
+    ],
+    "effect": "When dealing damage, additionally inflicts {adaptive_damage} equal to 3.6-5.4% of self maximum HP.\n(DOT effects cannot trigger this effect)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Crusader",
+    "slug": "crusader",
+    "class": "warrior",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "Break +120"
+    ],
+    "effect": "Each time a skill is used, there is a 32-50% chance to increase Break by 300-480 and gain a random {attack_stat_buff}.\n(The Break increase lasts for 6s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 622,
+        "value": 120,
+        "per_level": 20
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 622,
+        "value": 24,
+        "per_level": 4
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Lord",
+    "slug": "lord",
+    "class": "warrior",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "MDEF +16%"
+    ],
+    "effect": "Gains 30-39% Overdrive Damage Boost for each buff on self when unleashing an Overdrive.\n(All of own buffs are consumed when Overdrive ends.)\n(Max: 120-156% Overdrive Damage Boost)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1798076235
+  },
+  {
+    "name": "Sword Master",
+    "slug": "sword_master",
+    "class": "warrior",
+    "tier": 3,
+    "bonuses": [
+      "PDEF +16%",
+      "MDEF +16%"
+    ],
+    "effect": "Each Basic Attack or skill reduces target's Defense and Resistance by 1.8-2.7%\n(Max reduction: 18-27%)\n(Effect clears when switching targets)\n(Cannot stack with Gladiator)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Vanguard",
+    "slug": "vanguard",
+    "class": "warrior",
+    "tier": 3,
+    "bonuses": [
+      "PDEF +16%",
+      "MDEF +16%"
+    ],
+    "effect": "For each enemy Luminary damaged, increases Physical and Magic Defense by 6-8.7% (up to 30-43.5%)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Arrowslinger",
+    "slug": "arrowslinger",
+    "class": "archer",
+    "tier": 1,
+    "bonuses": [
+      "ATK +6%"
+    ],
+    "effect": "After every 5 Basic Attacks or skills, deal additional Damage equal to 65-105% of own Attack to the current target.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Tracker",
+    "slug": "tracker",
+    "class": "archer",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "When landing a critical hit, Attack increases by 1-1.4%.\n(Stacks up to 15 times.)\n(Loses 1 stack when failing to land a critical hit within 3s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Guerrilla",
+    "slug": "guerrilla",
+    "class": "archer",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "Upon landing a Basic Attack, deal additional physical Damage equal to 8-13.4% of the target's current HP.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Hunter",
+    "slug": "hunter",
+    "class": "archer",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "Each time you deal damage, your Attack increases by 0.8-1.25%.\n(Stacks up to 20 times)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Ranger",
+    "slug": "ranger",
+    "class": "archer",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "For every 15 critical hits landed, boosts Attack by 20-47% and inflicts a random {defense_stat_debuff} on the current target. Attack boost lasts 3s.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Scout",
+    "slug": "scout",
+    "class": "archer",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "During combat, increases your Attack Speed by 65-83%.\n(ST takes 30% less Basic Attack Damage)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Bloodhunter",
+    "slug": "bloodhunter",
+    "class": "archer",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "Each time a buff is gained, Attack increases by 3-4.8%. (Max 10 stacks.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Bounty Hunter",
+    "slug": "bounty_hunter",
+    "class": "archer",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "Gains Frenzy, increasing Attack Speed by 160-187% but consumes 2% of Max HP per second and inflicts {silence} on self. (This effect triggers once every 30s, lasting for 10s each time.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Light Ranger",
+    "slug": "light_ranger",
+    "class": "archer",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "When landing a critical hit, fires a light arrow at the target dealing 80-125% of own Attack as damage.\n(Can only trigger once every 0.3s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Sharpshooter",
+    "slug": "sharpshooter",
+    "class": "archer",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "Attack Speed +16%"
+    ],
+    "effect": "After performing 5 basic attacks, the next basic attack gains 1,500 Critical Hit and 90-144% Critical Damage.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 151,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 151,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Sniper",
+    "slug": "sniper",
+    "class": "archer",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "When there are no enemy units nearby, gains a random {attack_stat_buff} every 10-5.5s.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Fortune Teller",
+    "slug": "fortune_teller",
+    "class": "mage",
+    "tier": 1,
+    "bonuses": [
+      "ATK +6%"
+    ],
+    "effect": "Each Overdrive boosts its damage by 11-15%\n(Stacks up to 3 times)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Scholar",
+    "slug": "scholar",
+    "class": "mage",
+    "tier": 1,
+    "bonuses": [
+      "HP +6%"
+    ],
+    "effect": "All non-Overdrive abilities deal 30-38% more Damage.\n(Overdrive ability deals 20% less Damage)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Wizard",
+    "slug": "wizard",
+    "class": "mage",
+    "tier": 1,
+    "bonuses": [
+      "ATK +6%"
+    ],
+    "effect": "First Overdrive costs 1 less Energy and deals 6-14% more damage.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 6,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Arcane Master",
+    "slug": "arcane_master",
+    "class": "mage",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "Each skill cast increases damage dealt by 2.2-3.1%\n(Stacks up to 10 times)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Elemental Mage",
+    "slug": "elemental_mage",
+    "class": "mage",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "For each debuff inflicted, the Luminary's attack increases by 2-2.9%\n(Max 10 stacks)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Magister",
+    "slug": "magister",
+    "class": "mage",
+    "tier": 2,
+    "bonuses": [
+      "ATK +11%"
+    ],
+    "effect": "After scoring a Critical Hit, the next attack deals 14-23% more damage.",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Sorcerer",
+    "slug": "sorcerer",
+    "class": "mage",
+    "tier": 2,
+    "bonuses": [
+      "HP +11%"
+    ],
+    "effect": "When dealing Overdrive damage, 10-19% chance to inflict a random {stat_debuff} on targets. (Can only trigger once per target every 6s.)",
+    "max_level": 5,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 11,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 2.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Astrologer",
+    "slug": "astrologer",
+    "class": "mage",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "Haste +8"
+    ],
+    "effect": "The Luminary's Haste increases by 16-25, but skills deal 20% less damage.",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 730,
+        "value": 8,
+        "per_level": 0.5
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 730,
+        "value": 1.6,
+        "per_level": 0.1
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Elementalist",
+    "slug": "elementalist",
+    "class": "mage",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "For each debuff on the target, deal additional damage equal to 26-35% of your Attack power.\n(Max additional damage: 130-175% of Attack)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Grand Archmage",
+    "slug": "grand_archmage",
+    "class": "mage",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "MDEF +16%"
+    ],
+    "effect": "When landing a critical hit, Attack increases by 2.1-3%.\n(Stacks up to 15 times.)\n(Loses 1 stack when failing to land a critical hit within 3s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Potion Master",
+    "slug": "potion_master",
+    "class": "mage",
+    "tier": 3,
+    "bonuses": [
+      "HP +8%",
+      "MDEF +16%"
+    ],
+    "effect": "When dealing damage, has a 15-24% chance to inflict a random {stat_debuff} on the target.\n(Can only trigger once per target every 4s.)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 305,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 505,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 305,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 505,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Rune Mage",
+    "slug": "rune_mage",
+    "class": "mage",
+    "tier": 3,
+    "bonuses": [
+      "ATK +8%",
+      "PDEF +16%"
+    ],
+    "effect": "For each buff on self, damage increases by 8-11%.\n(Up to a 32-44% damage increase)",
+    "max_level": 10,
+    "subclass_bonus": [
+      {
+        "attr": 105,
+        "value": 8,
+        "per_level": 0.5
+      },
+      {
+        "attr": 405,
+        "value": 16,
+        "per_level": 1
+      }
+    ],
+    "class_bonus": [
+      {
+        "attr": 105,
+        "value": 1.6,
+        "per_level": 0.1
+      },
+      {
+        "attr": 405,
+        "value": 3.2,
+        "per_level": 0.2
+      }
+    ],
+    "last_updated": 1797471607
+  }
+]

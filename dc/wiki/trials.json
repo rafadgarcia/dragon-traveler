@@ -1,0 +1,1279 @@
+[
+  {
+    "name": "Wyrmbone Ruins",
+    "slug": "wyrmbone_ruins",
+    "kind": "ruins",
+    "areas": [
+      {
+        "name": "Wild Nest"
+      },
+      {
+        "name": "Duskglen Cave"
+      },
+      {
+        "name": "Lost Ruins"
+      },
+      {
+        "name": "City of Oblivion"
+      },
+      {
+        "name": "Hush Land"
+      },
+      {
+        "name": "Dragon Slumber Nest"
+      },
+      {
+        "name": "Shadow Cave"
+      },
+      {
+        "name": "Secret Valley"
+      },
+      {
+        "name": "Miasma Labyrinth"
+      },
+      {
+        "name": "Bridge of Phosphorescence"
+      },
+      {
+        "name": "Shadowed Causeway"
+      },
+      {
+        "name": "Canyon of the Lost"
+      },
+      {
+        "name": "Rift of Everlasting Night"
+      },
+      {
+        "name": "Phased Labyrinth"
+      },
+      {
+        "name": "Wyrmbone Corridor"
+      },
+      {
+        "name": "Endless Swamp"
+      },
+      {
+        "name": "Starfall Valley"
+      },
+      {
+        "name": "Dragon Spirit Sanctuary"
+      },
+      {
+        "name": "Dragonbone Cavern"
+      },
+      {
+        "name": "Garden of Yore"
+      },
+      {
+        "name": "The Voiceless Vortex"
+      },
+      {
+        "name": "The Well of Souls"
+      },
+      {
+        "name": "The Murmuring Thicket"
+      },
+      {
+        "name": "The Wailing Grotto"
+      },
+      {
+        "name": "The Withering Court"
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Elemental Trial",
+    "slug": "elemental_trial",
+    "kind": "trial",
+    "faction_slug": "elemental_echo",
+    "open_days": [
+      "monday",
+      "thursday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp1",
+    "areas": [
+      {
+        "name": "Elemental Berserk",
+        "description": "Berserk Elemental Power fills the entire area, but perhaps you can try to harness it.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1101"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, 3 random characters on the battlefield each gain a random Elemental effect.",
+            "icon": "towericon_2101"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Harmony",
+        "description": "The Elemental Power here contains extraordinary potential, and a small amount of Magic Power can often generate immense Energy.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field triggers an Elemental reaction against enemies, recover 10% of max HP",
+            "icon": "towericon_2102"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Imbalance",
+        "description": "The Elemental power has begun to destabilize and must be controlled with Pinpoint Strike.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, 3 random characters on the battlefield each gain a random Elemental effect.",
+            "icon": "towericon_2101"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field triggers an Elemental reaction against enemies, recover 10% of max HP",
+            "icon": "towericon_2102"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Rupture",
+        "description": "The originally stable Elemental structure is gradually disintegrating, and careless spellcasters will be torn to Shards by the turbulence.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1101"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, 3 random characters on the battlefield each gain a random Elemental effect.",
+            "icon": "towericon_2101"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Chaos",
+        "description": "The Law's mark is being chaotically eroded and twisted—fire turns to water, and light condenses into ice.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field triggers an Elemental reaction against enemies, recover 10% of max HP",
+            "icon": "towericon_2102"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Tide",
+        "description": "The caster must grasp its rhythm, guiding strength at the crest and accumulating energy in the trough.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, 3 random characters on the battlefield each gain a random Elemental effect.",
+            "icon": "towericon_2101"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Echo",
+        "description": "Even the slightest elemental fluctuation affects the elemental power within the space, creating unpredictable consequences in unknown places.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, 3 random characters on the battlefield each gain a random Elemental effect.",
+            "icon": "towericon_2101"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field triggers an Elemental reaction against enemies, recover 10% of max HP",
+            "icon": "towericon_2102"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Storm",
+        "description": "An ancient elemental consciousness awakens here. Approach it with caution, lest it seize all your strength.",
+        "fates": [
+          {
+            "name": "Elemental Power",
+            "kind": "faction_lock",
+            "effect": "Only Elemental Echo faction Luminaries may be deployed",
+            "faction_slug": "elemental_echo",
+            "icon": "towericon_1102"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The effects of Elemental Reactions are increased by 3 times.",
+            "icon": "towericon_2100"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field triggers an Elemental reaction against enemies, recover 10% of max HP",
+            "icon": "towericon_2102"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Wild Trial",
+    "slug": "wild_trial",
+    "kind": "trial",
+    "faction_slug": "wild_spirit",
+    "open_days": [
+      "tuesday",
+      "friday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp2",
+    "areas": [
+      {
+        "name": "Guardian Spirit",
+        "description": "The secret realm seems to have developed some intelligence, protecting all creatures within equally.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1201"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field lose 10% of their current HP every 5s.",
+            "icon": "towericon_2201"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Life",
+        "description": "Here, the nearly infinite essence of life blooms like flowers, making life more resilient.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased damage for 6s after receiving a healing effect.",
+            "icon": "towericon_2202"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Creation",
+        "description": "All life originates from a small cradle, it's just a matter of who becomes the nourishment.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field lose 10% of their current HP every 5s.",
+            "icon": "towericon_2201"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased damage for 6s after receiving a healing effect.",
+            "icon": "towericon_2202"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Azure",
+        "description": "We come from the ocean, we are born from amniotic fluid, oh water that nurtures life!",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1201"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field lose 10% of their current HP every 5s.",
+            "icon": "towericon_2201"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Decay",
+        "description": "Decay is the ultimate fate of all life, but now it is no longer content to appear only on the dead.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased damage for 6s after receiving a healing effect.",
+            "icon": "towericon_2202"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Annihilation",
+        "description": "No matter how resilient, life is as fleeting as morning dew; only silence endures as the eternal undertone.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field lose 10% of their current HP every 5s.",
+            "icon": "towericon_2201"
+          }
+        ]
+      },
+      {
+        "name": "Dreamweaver Spirit",
+        "description": "The dreams of living beings seep outward, weaving themselves into tangible landscapes. Those who drown in sweet dreams lose their way home forever.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field lose 10% of their current HP every 5s.",
+            "icon": "towericon_2201"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased damage for 6s after receiving a healing effect.",
+            "icon": "towericon_2202"
+          }
+        ]
+      },
+      {
+        "name": "Spirit of Oblivion",
+        "description": "The passage of time manifests here as erosion. Not only memory, but even the traces of existence are slowly worn away.",
+        "fates": [
+          {
+            "name": "Wild Spirit",
+            "kind": "faction_lock",
+            "effect": "Only Wild Spirit faction Luminaries may be deployed",
+            "faction_slug": "wild_spirit",
+            "icon": "towericon_1202"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased Attack while under the [Wild] status.",
+            "icon": "towericon_2200"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field gain 30% increased damage for 6s after receiving a healing effect.",
+            "icon": "towericon_2202"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Arcane Trial",
+    "slug": "arcane_trial",
+    "kind": "trial",
+    "faction_slug": "arcane_wisdom",
+    "open_days": [
+      "wednesday",
+      "saturday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp3",
+    "areas": [
+      {
+        "name": "Arcane Domain",
+        "description": "The dense Magic Power fills the entire space, which is not only your advantage but also the enemy's...",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1301"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field releases an Overdrive, it provides all allies with a 5% Buff and Damage Immunity, stacking up to 10 times.",
+            "icon": "towericon_2301"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Rush",
+        "description": "The Magic Power here does not dissipate directly, but escapes like a torrent, seeking a place to reside.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the Energy Consumption of the next Overdrive of a random ally Luminary is reduced by 1.",
+            "icon": "towericon_2302"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Surge",
+        "description": "Magic Power surges like tidal waves, and a slight mistake might lead to being overwhelmed.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field releases an Overdrive, it provides all allies with a 5% Buff and Damage Immunity, stacking up to 10 times.",
+            "icon": "towericon_2301"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the Energy Consumption of the next Overdrive of a random ally Luminary is reduced by 1.",
+            "icon": "towericon_2302"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Shift",
+        "description": "The meticulously drawn runes have lost their meaning, yet the nonsensical babble can manipulate Magic Power.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1301"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field releases an Overdrive, it provides all allies with a 5% Buff and Damage Immunity, stacking up to 10 times.",
+            "icon": "towericon_2301"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Reversion",
+        "description": "You suddenly cannot feel the presence of Magic Power, panicking like a fish helplessly struggling in a suddenly dried-up sea.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the Energy Consumption of the next Overdrive of a random ally Luminary is reduced by 1.",
+            "icon": "towericon_2302"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Famine",
+        "description": "The radiance of magical power appears dim yet precious here, like droplets of water in a desert.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field releases an Overdrive, it provides all allies with a 5% Buff and Damage Immunity, stacking up to 10 times.",
+            "icon": "towericon_2301"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Displacement",
+        "description": "Familiar magical power turns strange; each spell feels like waging war against oneself.",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field releases an Overdrive, it provides all allies with a 5% Buff and Damage Immunity, stacking up to 10 times.",
+            "icon": "towericon_2301"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the Energy Consumption of the next Overdrive of a random ally Luminary is reduced by 1.",
+            "icon": "towericon_2302"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Flood",
+        "description": "Arcane energy surges once more. Its abundance strengthens you, yet overload easily breeds distortion...",
+        "fates": [
+          {
+            "name": "Arcane Power",
+            "kind": "faction_lock",
+            "effect": "Only Arcane Wisdom faction Luminaries may be deployed.",
+            "faction_slug": "arcane_wisdom",
+            "icon": "towericon_1302"
+          },
+          {
+            "kind": "modifier",
+            "effect": "The Overdrive Cooldown of all Luminaries on the field is reduced by 35%.",
+            "icon": "towericon_2300"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the Energy Consumption of the next Overdrive of a random ally Luminary is reduced by 1.",
+            "icon": "towericon_2302"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Sanctum Trial",
+    "slug": "sanctum_trial",
+    "kind": "trial",
+    "faction_slug": "sanctum_glory",
+    "open_days": [
+      "monday",
+      "thursday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp4",
+    "areas": [
+      {
+        "name": "Sanctum Radiance",
+        "description": "Everyone here can receive the favor of the sanctuary's radiance! Bathe in the holy light!",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1401"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Morale Boost] effect.",
+            "icon": "towericon_2401"
+          }
+        ]
+      },
+      {
+        "name": "Glory's Might",
+        "description": "The faith of the sanctuary dominates the realm. In this space, you can only believe in the light.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field increase damage dealt and damage immunity by 20% for each type of Blessing Buff they have.",
+            "icon": "towericon_2402"
+          }
+        ]
+      },
+      {
+        "name": "Devout Sanctuary",
+        "description": "The more devoutly one believes in the light, the more blessings one receives, and the more one forgets doubt.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Morale Boost] effect.",
+            "icon": "towericon_2401"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field increase damage dealt and damage immunity by 20% for each type of Blessing Buff they have.",
+            "icon": "towericon_2402"
+          }
+        ]
+      },
+      {
+        "name": "Icon's True Visage",
+        "description": "The glaze on the face of the holy icon erodes and peels away, revealing the vivid visage of the apostle of the gods, who is watching you.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1401"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Morale Boost] effect.",
+            "icon": "towericon_2401"
+          }
+        ]
+      },
+      {
+        "name": "Cocoon of Devotion",
+        "description": "The Shroud in the silver coffin seeps with blood, and the Martyr offers you a final Blessing.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field increase damage dealt and damage immunity by 20% for each type of Blessing Buff they have.",
+            "icon": "towericon_2402"
+          }
+        ]
+      },
+      {
+        "name": "Hymn Hall",
+        "description": "Devotion transforms into a tangible form here, echoing as an everlasting sacred hymn.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Morale Boost] effect.",
+            "icon": "towericon_2401"
+          }
+        ]
+      },
+      {
+        "name": "Martyr's Path",
+        "description": "A large number of pilgrims to the holy land have fallen here for unknown reasons. Beware the temptation of darkness.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Morale Boost] effect.",
+            "icon": "towericon_2401"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field increase damage dealt and damage immunity by 20% for each type of Blessing Buff they have.",
+            "icon": "towericon_2402"
+          }
+        ]
+      },
+      {
+        "name": "Silent Sanctuary",
+        "description": "Only the purest faith communes with the divine. Any stray thought shatters this sacred stillness and invites punishment.",
+        "fates": [
+          {
+            "name": "Sanctum Power",
+            "kind": "faction_lock",
+            "effect": "Only Sanctum Glory faction Luminaries may be deployed",
+            "faction_slug": "sanctum_glory",
+            "icon": "towericon_1402"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Blessing Buff effects are increased by 2 times",
+            "icon": "towericon_2400"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field increase damage dealt and damage immunity by 20% for each type of Blessing Buff they have.",
+            "icon": "towericon_2402"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Otherworld Trial",
+    "slug": "otherworld_trial",
+    "kind": "trial",
+    "faction_slug": "otherworld_return",
+    "open_days": [
+      "tuesday",
+      "friday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp5",
+    "areas": [
+      {
+        "name": "Otherworld Wanderer",
+        "description": "A large number of wandering spirits float here, they are formless and mindless, only instinctively seeking a host.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1501"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All summoned units on the field have increased damage dealt by 30% and damage immunity by 30%.",
+            "icon": "towericon_2501"
+          }
+        ]
+      },
+      {
+        "name": "Despair Corrosion",
+        "description": "The realm hides a despairing aura that constantly erodes the will of those who dare to intrude.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Demoralized] effect.",
+            "icon": "towericon_2502"
+          }
+        ]
+      },
+      {
+        "name": "Shadows Abound",
+        "description": "Gloomy shadows, ghostly and alluring, fixate on your back, yet you cannot perceive their presence.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All summoned units on the field have increased damage dealt by 30% and damage immunity by 30%.",
+            "icon": "towericon_2501"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Demoralized] effect.",
+            "icon": "towericon_2502"
+          }
+        ]
+      },
+      {
+        "name": "Stygian Undercurrent",
+        "description": "The waters of the River Styx laugh, eager to sweep you into its depths.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1501"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All summoned units on the field have increased damage dealt by 30% and damage immunity by 30%.",
+            "icon": "towericon_2501"
+          }
+        ]
+      },
+      {
+        "name": "Devouring Bones",
+        "description": "Bones crawl out from the ground, craving your living flesh and a new companion.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Demoralized] effect.",
+            "icon": "towericon_2502"
+          }
+        ]
+      },
+      {
+        "name": "Guiding Soulflame",
+        "description": "The flickering spirit-flame guides wandering souls home. Be careful not to choose the wrong path.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All summoned units on the field have increased damage dealt by 30% and damage immunity by 30%.",
+            "icon": "towericon_2501"
+          }
+        ]
+      },
+      {
+        "name": "Lingering Grudge",
+        "description": "Intense feelings of resentment, like thick ink stains, permeate the land and air.",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All summoned units on the field have increased damage dealt by 30% and damage immunity by 30%.",
+            "icon": "towericon_2501"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Demoralized] effect.",
+            "icon": "towericon_2502"
+          }
+        ]
+      },
+      {
+        "name": "Ossuary Dance Hall",
+        "description": "The remains that wait for a dance partner extend an invitation. Do you accept, or refuse?",
+        "fates": [
+          {
+            "name": "Otherworld Power",
+            "kind": "faction_lock",
+            "effect": "Only Otherworld Return faction Luminaries may be deployed",
+            "faction_slug": "otherworld_return",
+            "icon": "towericon_1502"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field casts a summon, it provides 5% Attack, Physical Defense, and Magic Defense to all allies, stacking up to 10 times.",
+            "icon": "towericon_2500"
+          },
+          {
+            "kind": "modifier",
+            "effect": "Every 5s, two random characters on the field gain [Demoralized] effect.",
+            "icon": "towericon_2502"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  },
+  {
+    "name": "Illusion Trial",
+    "slug": "illusion_trial",
+    "kind": "trial",
+    "faction_slug": "illusion_veil",
+    "open_days": [
+      "wednesday",
+      "saturday",
+      "sunday"
+    ],
+    "icon": "Tower_Camp6",
+    "areas": [
+      {
+        "name": "Abyssal Gaze",
+        "description": "In the depths of the abyss, it feels as though eyes are watching, and this tension becomes especially palpable when Magic Power is invoked.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1601"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field have both defenses reduced by 30% for 6s after the Punishment effect is triggered.",
+            "icon": "towericon_2601"
+          }
+        ]
+      },
+      {
+        "name": "Shadow Pressure",
+        "description": "The air here is so heavy that it's hard to breathe, making even the smallest amount of Magic Power difficult to summon.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the next Overdrive Energy Consumption of a Random Luminary on our side is increased by 1.",
+            "icon": "towericon_2602"
+          }
+        ]
+      },
+      {
+        "name": "Annihilation Time Domain",
+        "description": "The bewildering Illusion Veil has no exit, and only when the Countdown ends, can one await the Annihilation to unfold.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field have both defenses reduced by 30% for 6s after the Punishment effect is triggered.",
+            "icon": "towericon_2601"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the next Overdrive Energy Consumption of a Random Luminary on our side is increased by 1.",
+            "icon": "towericon_2602"
+          }
+        ]
+      },
+      {
+        "name": "Shadows Entwined",
+        "description": "Your shadow is always a step behind you, doing its best to mimic you.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1601"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field have both defenses reduced by 30% for 6s after the Punishment effect is triggered.",
+            "icon": "towericon_2601"
+          }
+        ]
+      },
+      {
+        "name": "Ebon Engravings",
+        "description": "The essence of these spells is borrowing from the abyss, and at the right time, debt collectors will come knocking.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the next Overdrive Energy Consumption of a Random Luminary on our side is increased by 1.",
+            "icon": "towericon_2602"
+          }
+        ]
+      },
+      {
+        "name": "Temporal Fold",
+        "description": "With a single step, you may cross several hours—or find yourself trapped in an endless second in some forgotten corner.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field have both defenses reduced by 30% for 6s after the Punishment effect is triggered.",
+            "icon": "towericon_2601"
+          }
+        ]
+      },
+      {
+        "name": "Illusory Snare",
+        "description": "Abundant thoughts may be misled here; perhaps a simpler approach should be attempted.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "All Luminaries on the field have both defenses reduced by 30% for 6s after the Punishment effect is triggered.",
+            "icon": "towericon_2601"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the next Overdrive Energy Consumption of a Random Luminary on our side is increased by 1.",
+            "icon": "towericon_2602"
+          }
+        ]
+      },
+      {
+        "name": "Echoes of Agony",
+        "description": "The pain of one becomes punishment for all. Individual resilience collapses before the fragility of the collective.",
+        "fates": [
+          {
+            "name": "Illusion Power",
+            "kind": "faction_lock",
+            "effect": "Only Illusion Veil faction Luminaries may be deployed.",
+            "faction_slug": "illusion_veil",
+            "icon": "towericon_1602"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When all Luminaries on the field trigger Punishment, they deal Magic Damage equal to 30% of the target's current HP to the current target.",
+            "icon": "towericon_2600"
+          },
+          {
+            "kind": "modifier",
+            "effect": "When any Luminary on the field uses an Overdrive, the next Overdrive Energy Consumption of a Random Luminary on our side is increased by 1.",
+            "icon": "towericon_2602"
+          }
+        ]
+      }
+    ],
+    "last_updated": 1796702524
+  }
+]

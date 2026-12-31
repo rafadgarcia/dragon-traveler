@@ -1,0 +1,7298 @@
+[
+  {
+    "name": "Stellar Tier I",
+    "slug": "stellar_tier_i",
+    "tier": 1,
+    "ranks": [
+      {
+        "rank": 0,
+        "required_stars": 3,
+        "exp": 30,
+        "stats": [],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 60
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 6
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 15,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 150,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "required_stars": 4,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 75,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 750,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 75,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 75,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 60
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 6
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 15,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 150,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "required_stars": 6,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 150,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 1500,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 150,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 150,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 63
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 15,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 150,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "required_stars": 9,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 225,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 2250,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 225,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 225,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 63
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 15,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 150,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier II",
+    "slug": "stellar_tier_ii",
+    "tier": 2,
+    "ranks": [
+      {
+        "rank": 4,
+        "required_stars": 12,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 300,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 3000,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 300,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 300,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 63
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 15,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 150,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 15,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 21
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "required_stars": 15,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 375,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 3750,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 375,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 375,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 66
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 16,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 160,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "required_stars": 18,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 455,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 4550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 455,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 455,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 66
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 16,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 160,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 22
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "required_stars": 20,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 535,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 5350,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 535,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 535,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 69
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 16,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 160,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "required_stars": 22,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 615,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 6150,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 615,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 615,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 69
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 16,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 160,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier III",
+    "slug": "stellar_tier_iii",
+    "tier": 3,
+    "ranks": [
+      {
+        "rank": 9,
+        "required_stars": 24,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 695,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 6950,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 695,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 695,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 69
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 16,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 160,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 16,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 23
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "required_stars": 26,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 775,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 7750,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 775,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 775,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 72
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 17,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 170,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "required_stars": 28,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 860,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 8600,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 860,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 860,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 72
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 17,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 170,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 24
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "required_stars": 30,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 945,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 9450,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 945,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 945,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 17,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 170,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "required_stars": 32,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1030,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 10300,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1030,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1030,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 17,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 170,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "required_stars": 34,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1115,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 11150,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1115,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1115,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_whelpling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 17,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 170,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 17,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 25
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier IV",
+    "slug": "stellar_tier_iv",
+    "tier": 4,
+    "ranks": [
+      {
+        "rank": 15,
+        "required_stars": 36,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1200,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 12000,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1200,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1200,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 81
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 18,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 180,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "required_stars": 38,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1290,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 12900,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1290,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1290,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 81
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 18,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 180,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "required_stars": 40,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1380,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 13800,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1380,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1380,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 81
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 18,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 180,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 18,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 27
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "required_stars": 42,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1470,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 14700,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1470,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1470,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 90
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 19,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 190,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "required_stars": 44,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1565,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 15650,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1565,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1565,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 90
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 19,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 190,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "required_stars": 46,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1660,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 16600,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1660,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1660,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 90
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 19,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 190,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 19,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "required_stars": 48,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1755,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 17550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1755,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1755,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 114
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 20,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 200,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "required_stars": 50,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1855,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 18550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1855,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1855,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 114
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 20,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 200,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 23,
+        "required_stars": 52,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 1955,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 19550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 1955,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 1955,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 114
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 20,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 200,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 20,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 38
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier V",
+    "slug": "stellar_tier_v",
+    "tier": 5,
+    "ranks": [
+      {
+        "rank": 24,
+        "required_stars": 54,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2055,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 20550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2055,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2055,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 138
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 22.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 225,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "required_stars": 56,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2167.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 21675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2167.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2167.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 138
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 22.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 225,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 26,
+        "required_stars": 58,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2280,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 22800,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2280,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2280,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 138
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 18
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 22.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 225,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 22.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 46
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 27,
+        "required_stars": 60,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2392.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 23925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2392.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2392.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 165
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 25,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 250,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 28,
+        "required_stars": 62,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2517.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 25175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2517.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2517.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 165
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 25,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 250,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 29,
+        "required_stars": 64,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2642.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 26425,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2642.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2642.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 165
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 24
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 25,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 250,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 25,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 30,
+        "required_stars": 66,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2767.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 27675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2767.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2767.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 192
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 27.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 275,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 31,
+        "required_stars": 68,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 2905,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 29050,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 2905,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 2905,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 192
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 27.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 275,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 32,
+        "required_stars": 70,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3042.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 30425,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3042.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3042.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 192
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragonling_shards",
+                "quantity": 30
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 27.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 275,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 27.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 64
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier VI",
+    "slug": "stellar_tier_vi",
+    "tier": 6,
+    "ranks": [
+      {
+        "rank": 33,
+        "required_stars": 72,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3180,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 31800,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3180,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3180,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 225
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 6
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 30,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 300,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 34,
+        "required_stars": 74,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3330,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 33300,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3330,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3330,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 225
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 6
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 30,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 300,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 35,
+        "required_stars": 76,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3480,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 34800,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3480,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3480,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 225
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 6
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 30,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 300,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 30,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 75
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 36,
+        "required_stars": 78,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3630,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 36300,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3630,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3630,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 255
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 7
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 32.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 325,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 37,
+        "required_stars": 80,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3792.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 37925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3792.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3792.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 255
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 7
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 32.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 325,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 38,
+        "required_stars": 82,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 3955,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 39550,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 3955,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 3955,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 255
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 7
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 32.5,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 325,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 32.5,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 39,
+        "required_stars": 84,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4117.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 41175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4117.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4117.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 285
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 8
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 40,
+        "required_stars": 85,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4292.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 42925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4292.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4292.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 285
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 8
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 41,
+        "required_stars": 86,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4467.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 44675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4467.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4467.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 285
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 8
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 95
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 42,
+        "required_stars": 87,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4642.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 46425,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4642.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4642.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 315
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 43,
+        "required_stars": 88,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4817.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 48175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4817.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4817.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 315
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "last_updated": 1797471607
+  },
+  {
+    "name": "Stellar Tier VII",
+    "slug": "stellar_tier_vii",
+    "tier": 7,
+    "ranks": [
+      {
+        "rank": 44,
+        "required_stars": 89,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 4992.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 49925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 4992.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 4992.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 315
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 9
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 35,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 350,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 35,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 105
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 45,
+        "required_stars": 90,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 5167.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 51675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 5167.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 5167.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 46,
+        "required_stars": 91,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 5367.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 53675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 5367.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 5367.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 47,
+        "required_stars": 92,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 5567.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 55675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 5567.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 5567.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 10
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 48,
+        "required_stars": 93,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 5767.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 57675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 5767.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 5767.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 11
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 49,
+        "required_stars": 94,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 5967.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 59675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 5967.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 5967.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 11
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 50,
+        "required_stars": 95,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 6167.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 61675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 6167.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 6167.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 378
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 11
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 40,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 400,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 40,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 126
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 51,
+        "required_stars": 96,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 6367.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 63675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 6367.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 6367.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 52,
+        "required_stars": 97,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 6592.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 65925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 6592.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 6592.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 53,
+        "required_stars": 98,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 6817.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 68175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 6817.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 6817.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 12
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 54,
+        "required_stars": 99,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 7042.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 70425,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 7042.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 7042.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 13
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 55,
+        "required_stars": 100,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 7267.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 72675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 7267.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 7267.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 13
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 56,
+        "required_stars": 101,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 7492.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 74925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 7492.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 7492.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 504
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 13
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 45,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 450,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 45,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 168
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 57,
+        "required_stars": 102,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 7717.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 77175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 7717.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 7717.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 14
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 58,
+        "required_stars": 103,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 7967.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 79675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 7967.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 7967.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 14
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 59,
+        "required_stars": 104,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 8217.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 82175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 8217.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 8217.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 14
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 60,
+        "required_stars": 105,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 8467.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 84675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 8467.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 8467.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 61,
+        "required_stars": 106,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 8717.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 87175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 8717.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 8717.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 62,
+        "required_stars": 107,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 8967.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 89675,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 8967.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 8967.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 630
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 15
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 50,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 500,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 50,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 210
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 63,
+        "required_stars": 108,
+        "exp": 30,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 9217.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 92175,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 9217.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 9217.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [
+          {
+            "exp": 10,
+            "resources": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 756
+              }
+            ]
+          },
+          {
+            "exp": 20,
+            "resources": [
+              {
+                "resource_slug": "random_dragon_shards",
+                "quantity": 16
+              }
+            ]
+          }
+        ],
+        "upgrades": [
+          {
+            "name": "ATK",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "ATK",
+                "value": 55,
+                "percent": false,
+                "attr": 111
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 252
+              }
+            ]
+          },
+          {
+            "name": "HP",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "HP",
+                "value": 550,
+                "percent": false,
+                "attr": 311
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 252
+              }
+            ]
+          },
+          {
+            "name": "PDEF & MDEF",
+            "levels": 10,
+            "stats": [
+              {
+                "stat": "PDEF",
+                "value": 55,
+                "percent": false,
+                "attr": 411
+              },
+              {
+                "stat": "MDEF",
+                "value": 55,
+                "percent": false,
+                "attr": 511
+              }
+            ],
+            "cost": [
+              {
+                "resource_slug": "starlight_sigil",
+                "quantity": 252
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 64,
+        "required_stars": 109,
+        "exp": 0,
+        "stats": [
+          {
+            "stat": "ATK",
+            "value": 9492.5,
+            "percent": false,
+            "attr": 111
+          },
+          {
+            "stat": "HP",
+            "value": 94925,
+            "percent": false,
+            "attr": 311
+          },
+          {
+            "stat": "PDEF",
+            "value": 9492.5,
+            "percent": false,
+            "attr": 411
+          },
+          {
+            "stat": "MDEF",
+            "value": 9492.5,
+            "percent": false,
+            "attr": 511
+          }
+        ],
+        "rewards": [],
+        "upgrades": []
+      }
+    ],
+    "last_updated": 1797471607
+  }
+]
